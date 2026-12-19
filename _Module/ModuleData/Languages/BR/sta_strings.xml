@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="Português (BR)" />
+  </tags>
+  <strings>
+    <string id="LS_Fam_Child" text="Eu ficaria orgulhoso em chamá-{?COMPANION.GENDER}la de minha filha{?}lo de meu filho{\?}." />
+    <string id="LS_Fam_ChildOk" text="Então, sou seu, e fico feliz com isso." />
+    <string id="LS_Fam_Clan" text="Quero que você funde seu próprio clã, sob a minha bandeira." />
+    <string id="LS_Fam_ClanOk" text="Eu não vou te decepcionar." />
+    <string id="LS_Fam_Sib" text="A partir de hoje, você é {?COMPANION.GENDER}minha irmã{?}meu irmão{\?}." />
+    <string id="LS_Fam_SibOk" text="Então, somos família." />
+    <string id="LS_Join_No" text="Não, agora não." />
+    <string id="LS_Join_Yes" text="Boas-vindas ao grupo." />
+    <string id="LS_Offer_Busy" text="Acabamos de negociar. Em outra ocasião." />
+    <string id="LS_Promote_Body" text="{NAME} participou de {BATTLES} batalhas e tirou a vida de {KILLS} pessoas sob seu comando. Você gostaria de transformar {NAME} em um companheiro?" />
+    <string id="LS_Promote_Title" text="Promoção" />
+    <string id="LS_Promoted_NoStory" text="Você me conhece, {?PLAYER.GENDER}minha senhora. Eu servi em suas fileiras antes de a senhora me elevar a esta posição{?}meu senhor. Eu servi em suas fileiras antes de ser promovido{\?}." />
+    <string id="LS_Promoted_Story" text="Você me conhece, {?PLAYER.GENDER}minha senhora. Eu servi em suas fileiras antes de a senhora me elevar a esta posição{?}meu senhor. Eu servi em suas fileiras antes de ser promovido{\?}. {STORY}" />
+    <string id="LS_Reason_0" text="bom salário" />
+    <string id="LS_Reason_1" text="uma dívida não paga" />
+    <string id="LS_Reason_2" text="um irmão ou irmã que foi para a guerra" />
+    <string id="LS_Reason_3" text="Terras da família perdidas para saqueadores" />
+    <string id="LS_Reason_4" text="O desejo de conhecer o mundo" />
+    <string id="LS_Reason_5" text="A falta de alimentos" />
+    <string id="LS_Reason_6" text="um serviço a ser prestado a um senhor" />
+    <string id="LS_Reason_7" text="uma discussão em casa" />
+    <string id="LS_Reason_8" text="O desejo de comprar uma fazenda um dia" />
+    <string id="LS_Reason_9" text="sem lar para onde voltar" />
+    <string id="LS_Record" text="Inimigos abatidos: {KILLS}, batalhas travadas: {BATTLES}, ferimentos sofridos: {WOUNDS}." />
+    <string id="LS_Record_More" text="E mais {COUNT}." />
+    <string id="LS_Story" text="Profissão anterior: {TRADE}. Origem: {PLACE}. Motivo para se tornar soldado: {REASON}." />
+    <string id="LS_Story_NoPlace" text="Profissão anterior: {TRADE}. Motivo para se tornar soldado: {REASON}." />
+    <string id="LS_Talk_Bye" text="Continue, soldado." />
+    <string id="LS_Talk_Greeting_0" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}! Meu nome é {NAME}. Ainda não participei de uma batalha de verdade, mas estou pronto quando precisar de mim." />
+    <string id="LS_Talk_Greeting_1" text="Meu nome é {NAME}. Em que posso ser útil, senhor?" />
+    <string id="LS_Talk_Greeting_2" text="{?PLAYER.GENDER}Oh. Meu nome é {NAME}, senhora{?}Ah. Meu nome é {NAME}, senhor{\?}. Em que posso ajudar?" />
+    <string id="LS_Talk_Greeting_3" text="Eu sou {NAME}! É {?PLAYER.GENDER}um prazer revê-la, minha senhora{?}bom vê-lo, senhor{\?}. Os homens estão de bom humor." />
+    <string id="LS_Talk_Greeting_4" text="Sou {NAME}, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Ainda estou de pé, mais ou menos." />
+    <string id="LS_Talk_Greeting_5" text="Eu sou {NAME}. Precisa de algo? Tenho algumas cicatrizes a mais do que quando entrei para o serviço, mas estou aqui." />
+    <string id="LS_Talk_Home_0" text="Eu trabalhava nos campos perto de {PLACE}. Acordava antes do amanhecer e ficava curvado até o anoitecer. Marchar é mais fácil para as costas, acredite se quiser." />
+    <string id="LS_Talk_Home_1" text="Eu cuidava de ovelhas nas colinas perto de {PLACE}. Era um trabalho tranquilo. Aprendi a observar a linha das árvores para detectar lobos. Agora, observo para detectar homens." />
+    <string id="LS_Talk_Home_2" text="Fui aprendiz do ferreiro em {PLACE}. Consigo distinguir aço de boa qualidade de aço ruim pelo som que ele emite. A maior parte do que carregamos é de qualidade inferior, {?PLAYER.GENDER}senhora{?}senhor{\?}." />
+    <string id="LS_Talk_Home_3" text="Eu vivia de pesca na minha terra natal, {PLACE}. Até hoje, em dias chuvosos, ainda sinto o cheiro de peixe nas minhas mãos, juro." />
+    <string id="LS_Talk_Home_4" text="Minha família administrava o moinho em {PLACE}. Todo mundo precisa de farinha, então todos nos conheciam. Aqui, ninguém conhece ninguém." />
+    <string id="LS_Talk_Home_5" text="Eu costumava dirigir carroças para dentro e para fora de {PLACE}. Conheço cada buraco e cada hospedaria naquela estrada. Agora, isso não me serve de muita utilidade." />
+    <string id="LS_Talk_Home_6" text="Eu caçava nas florestas perto de {PLACE}. Consigo rastrear um veado por um dia inteiro. Prefiro caçar um veado a um homem. Um veado nunca te persegue de volta." />
+    <string id="LS_Talk_Home_7" text="Eu fazia vasos em {PLACE}. Tigelas, jarros, de tudo. É estranho, passar de criar coisas para destruí-las." />
+    <string id="LS_Talk_Home_8" text="Eu limpei estábulos em {PLACE}. Eu conheço cavalos melhor do que pessoas. Cavalos são, na maioria das vezes, mais gentis." />
+    <string id="LS_Talk_Home_9" text="Eu cortava lenha na floresta perto de {PLACE}. Ainda olho para as árvores, onde quer que acampemos, e penso no que eu levaria primeiro." />
+    <string id="LS_Talk_Home_10" text="Eu trabalhei nas bateias de curtimento em {PLACE}. Não quero que saiba o cheiro que tinha ali. Este acampamento é um jardim de flores perto daquilo." />
+    <string id="LS_Talk_Home_11" text="Eu trabalhei com pedra em {PLACE}. Principalmente, construindo muros. Hoje em dia, não consigo passar por um muro sem procurar por imperfeições." />
+    <string id="LS_Talk_Home_12" text="Eu fazia cerveja em {PLACE}. Uma cerveja boa, diga-se de passagem. A cerveja que servem aqui no acampamento envergonharia o meu antigo senhor." />
+    <string id="LS_Talk_Home_13" text="Eu já protegi caravanas que saíam de {PLACE}. Enfrentei bandidos, o calor e água de má qualidade. Este é o mesmo trabalho, mas com uma companhia melhor." />
+    <string id="LS_Talk_Home_14" text="{?PLAYER.GENDER}Senhora, eu mendiguei em {PLACE}{?}Eu mendiguei em {PLACE}, senhor{\?}. Não há vergonha em dizer isso. Aqui, eu tenho um lugar, e ninguém me despreza." />
+    <string id="LS_Talk_Home_15" text="Eu era carpinteiro em {PLACE}. Consertei quase todos os telhados da cidade. Até hoje, quando vejo uma carroça, sinto vontade de consertar as juntas." />
+    <string id="LS_Talk_Why_0" text="Resposta sincera? O pagamento. Um camponês consegue apenas algumas moedas por estação. Aqui, o pagamento chega toda semana, desde que você viva para recebê-lo." />
+    <string id="LS_Talk_Why_1" text="Devi dinheiro para a pessoa errada. Entrar para o exército foi o único lugar onde ele não podia me encontrar. Não conte para ninguém." />
+    <string id="LS_Talk_Why_2" text="Meu irmão se alistou primeiro. Alguém precisava mantê-lo longe de problemas. Ainda estou tentando." />
+    <string id="LS_Talk_Why_3" text="Bandidos incendiaram nossa aldeia. Tomaram a terra, os animais, tudo. Gostaria de encontrá-los novamente, mas desta vez com um grupo ao meu lado." />
+    <string id="LS_Talk_Why_4" text="Eu queria conhecer o mundo, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Não há nada mais a dizer." />
+    <string id="LS_Talk_Why_5" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}, a verdade é simples: eu estava com fome. Disseram que o exército me alimentaria." />
+    <string id="LS_Talk_Why_6" text="Minha família devia serviços a um senhor, e eu fui aquele que eles puderam dispensar. Então, aqui estou eu." />
+    <string id="LS_Talk_Why_7" text="Houve uma desavença em casa. Foram proferidas palavras que não podem ser desditas. Era mais fácil partir do que ficar." />
+    <string id="LS_Talk_Why_8" text="Estou economizando. Um dia, comprarei um pedaço de terra para ser meu, com um poço e algumas cabras." />
+    <string id="LS_Talk_Why_9" text="Eu não tinha nada para onde voltar. Esta companhia é o lugar que mais se parece com um lar para mim." />
+    <string id="LS_Talk_Future_0" text="Eu, suponho que vou gastar tudo. Uma cama quentinha, um ganso gordo e ninguém gritando ordens ao amanhecer." />
+    <string id="LS_Talk_Future_1" text="Eu vou para um lugar distante, com outro nome. Um lugar que ele nunca ouviu falar." />
+    <string id="LS_Talk_Future_2" text="Eu vou garantir que meu irmão volte para casa são e salvo. Depois disso, eu pensarei em mim." />
+    <string id="LS_Talk_Future_3" text="Eu vou recuperar o que é nosso e replantar tudo de novo. Talvez seja uma tolice, mas é o que me faz seguir em frente." />
+    <string id="LS_Talk_Future_4" text="Acho que vou continuar. Sempre há outro caminho. Talvez eu escreva algumas coisas, se eu aprender a ler e escrever." />
+    <string id="LS_Talk_Future_5" text="Eu nunca mais passarei fome. É todo o plano, {?PLAYER.GENDER}minha senhora{?}senhor{\?}." />
+    <string id="LS_Talk_Future_6" text="Eu vou cumprir meu serviço e voltar para casa com a cabeça erguida. Isso já é o suficiente para mim." />
+    <string id="LS_Talk_Future_7" text="Voltarei para casa e tentarei consertar as coisas, se me aceitarem de volta. Ou então, descobrirei que não serei mais bem-vindo." />
+    <string id="LS_Talk_Future_8" text="A fazenda. Um poço, algumas cabras, um telhado que não vaze. Eu já planejei tudo, até o último poste da cerca." />
+    <string id="LS_Talk_Future_9" text="Eu ficarei, se o senhor me quiser. Não sei o que mais eu faria." />
+    <string id="LS_Talk_Regret_0" text="Pergunte-me isso depois da minha primeira batalha de verdade, {?PLAYER.GENDER}senhora. Por enquanto, tudo o que eu quero saber é se vou me manter firme ou se{?}senhor. Por enquanto, só quero saber se vou me manter firme ou{\?} vou fugir." />
+    <string id="LS_Talk_Regret_1" text="Às vezes, durante a noite. Mas então a manhã chega, e há trabalho a ser feito, e eu paro de pensar nisso." />
+    <string id="LS_Talk_Regret_2" text="Não. Eu conquistei o meu lugar aqui. Todo homem desta companhia conhece o meu nome." />
+    <string id="LS_Talk_Regret_3" text="Eu derramei sangue por isso mais do que imaginei. Me arrependo? Não. Mas eu penso sobre isso." />
+    <string id="LS_Talk_Holding_0" text="Estou bem, {?PLAYER.GENDER}minha senhora. As minhas botas estão em bom estado{?}senhor. As minhas botas estão aguentando{\?} e minhas costas não doem. Não posso pedir mais do que isso." />
+    <string id="LS_Talk_Holding_1" text="Fui atingido uma ou duas vezes. O médico disse que vou manter tudo o que já tinha, então isso é algo positivo." />
+    <string id="LS_Talk_Holding_2" text="Fui curado tantas vezes quanto um casaco de camponês. Tudo dói. Mas ainda posso fazer a minha parte." />
+    <string id="LS_Talk_Holding_3" text="Com fome, {?PLAYER.GENDER}senhora{?}senhor{\?}, para ser sincero. Todos nós estamos. As reservas estão acabando." />
+    <string id="LS_Talk_Holding_4" text="Cansado. Todos nós estamos. Alguns dos soldados andam falando muito sobre suas casas. Isso nunca é um bom sinal." />
+    <string id="LS_Talk_Fighting_0" text="Ainda não participei de uma batalha de verdade. Mas treinei bastante. Conheço os sinais e sei onde devo me posicionar." />
+    <string id="LS_Talk_Fighting_1" text="Eu participei de {?MANY_BATTLES}{BATTLES} batalhas, mas ainda não matei nenhum inimigo. Meu sargento diz que isso vai mudar{?}uma batalha, mas ainda não matei nenhum inimigo. Meu sargento diz que isso vai acontecer{\?}." />
+    <string id="LS_Talk_Fighting_2" text="{?MANY_BATTLES}Participei de {BATTLES} batalhas e matei {?MANY_KILLS}{KILLS} inimigos. Ainda estou aprendendo, mas aprendo rápido{?}um inimigo. Ainda estou aprendendo, mas estou progredindo rapidamente{\?}{?}Eu já participei de uma batalha e matei {?MANY_KILLS}{KILLS} inimigos{?}um inimigo{\?}. Ainda estou aprendendo, mas estou progredindo rapidamente{\?}." />
+    <string id="LS_Talk_Fighting_3" text="{?MANY_BATTLES}Participei de {BATTLES} batalhas e matei {?MANY_KILLS}{KILLS} inimigos. Não faço isso por vaidade. Conto{?}um inimigo. Não as conto por vaidade. As conto{\?}{?}Eu participei de uma batalha e matei {?MANY_KILLS}{KILLS} inimigos. Não os conto por vaidade. Conto-os{?}um inimigo. Não faço isso por vaidade. Faço isso{\?}{\?} para não esquecer." />
+    <string id="LS_Talk_Men_0" text="Eles estão muito animados, {?PLAYER.GENDER}minha senhora. Barulhentos à noite e ágeis pela manhã. Eles seguiriam você para qualquer lugar neste momento{?}senhor. Barulhentos à noite e ágeis pela manhã. Agora mesmo, eles o seguiriam para qualquer lugar{\?}." />
+    <string id="LS_Talk_Men_1" text="As reclamações de sempre. As botas, o clima, o sargento... Nada que uma boa vitória não resolva." />
+    <string id="LS_Talk_Men_2" text="Eles estão preocupados, {?PLAYER.GENDER}minha senhora. Tiveram muitos dias difíceis, e pouco a mostrar por isso. Uma palavra sua seria de grande ajuda{?}senhor. Tiveram muitos dias difíceis, e os resultados não foram os esperados. Uma palavra sua seria muito útil{\?}." />
+    <string id="LS_Talk_Men_3" text="Eles estão falando sobre a comida. Ou, melhor dizendo, sobre a falta dela. Homens com fome têm ideias... nem sempre boas." />
+    <string id="LS_Talk_Greeting_0_1" text="Sou {NAME}, {?PLAYER.GENDER}minha senhora. Ainda não participei de nenhuma batalha. Há algum problema, ou a senhora{?}senhor. Ainda não participei de nenhuma batalha. Algo está errado, ou o senhor{\?} está apenas nos observando?" />
+    <string id="LS_Talk_Greeting_0_2" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}. Meu nome é {NAME}. Verifiquei meu equipamento três vezes hoje e não utilizei nada." />
+    <string id="LS_Talk_Greeting_0_3" text="{?PLAYER.GENDER}Senhora, sabe o meu nome? Bem, eu sou{?}Senhor, o senhor conhece meu nome? Bem, eu me chamo{\?} {NAME}, caso não soubesse. Ainda estou esperando para participar da minha primeira batalha." />
+    <string id="LS_Talk_Greeting_0_4" text="Sou {NAME}, apresento-me para o serviço. Os veteranos vivem contando como é, mas prefiro descobrir por mim mesmo." />
+    <string id="LS_Talk_Greeting_1_1" text="Sim, {?PLAYER.GENDER}senhora{?}senhor{\?}? Sou {NAME}, à sua disposição." />
+    <string id="LS_Talk_Greeting_1_2" text="Sou {NAME}, {?PLAYER.GENDER}minha senhora. Não tenho nada a relatar, o que me agrada{?}senhor. Não tenho nada a relatar, o que me deixa satisfeito{\?}." />
+    <string id="LS_Talk_Greeting_1_3" text="Bom dia, {?PLAYER.GENDER}minha senhora, ou seja como for a hora. Meu nome é {NAME}. A senhora{?}senhor, ou seja, a hora que for. Meu nome é {NAME}. O senhor{\?} me chamou?" />
+    <string id="LS_Talk_Greeting_1_4" text="{?PLAYER.GENDER}Senhora. Meu nome é {NAME}. Eu estava apenas cuidando dos meus pertences{?}Senhor. Meu nome é {NAME}. Eu estava apenas cuidando dos meus equipamentos{\?}. Pode passar." />
+    <string id="LS_Talk_Greeting_2_1" text="Eu sou {NAME}. Se for mais marcha, prefiro nem ouvir falar." />
+    <string id="LS_Talk_Greeting_2_2" text="{?PLAYER.GENDER}Senhora. Meu nome é {NAME}, e estou tão cansado que mal consigo fazer uma saudação adequada{?}Senhor. Meu nome é {NAME}, e estou tão cansado que mal consigo prestar as devidas honras{\?}." />
+    <string id="LS_Talk_Greeting_2_3" text="O que faremos agora? Desculpe, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Meu nome é {NAME}. Tem sido um período difícil." />
+    <string id="LS_Talk_Greeting_2_4" text="Sou {NAME}, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Ainda estou aqui. Nem todos acham que isso seja uma boa ideia." />
+    <string id="LS_Talk_Greeting_3_1" text="{?PLAYER.GENDER}Senhora! Sou {NAME}. Sente-se um pouco, se desejar{?}Senhor! Sou {NAME}. Se desejar, sente-se um pouco{\?}. Há um clima agradável ao redor das fogueiras." />
+    <string id="LS_Talk_Greeting_3_2" text="Sou {?PLAYER.GENDER}{NAME}, minha senhora! Alguém estava cantando sobre a senhora{?}o {NAME}, senhor! Alguém estava cantando sobre o senhor{\?} ontem à noite. A maioria das canções eram elogiosas." />
+    <string id="LS_Talk_Greeting_3_3" text="É um prazer estar sob {?PLAYER.GENDER}suas ordens, minha senhora{?}seu comando, senhor{\?}. Meu nome é {NAME}, caso estivesse se perguntando." />
+    <string id="LS_Talk_Greeting_3_4" text="Aqui está, {?PLAYER.GENDER}minha senhora{?}senhor{\?}! Sou {NAME}. Estávamos justamente comentando que aceitaríamos qualquer desafio nesta semana." />
+    <string id="LS_Talk_Greeting_4_1" text="Sou {NAME}, {?PLAYER.GENDER}minha senhora. Peço desculpas se não me levanto imediatamente{?}senhor. Peço desculpas se não me levanto rapidamente{\?}." />
+    <string id="LS_Talk_Greeting_4_2" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}. Meu nome é {NAME}. A cicatriz parece pior do que realmente é." />
+    <string id="LS_Talk_Greeting_4_3" text="Sou {?PLAYER.GENDER}{NAME}, minha senhora{?}o {NAME}, senhor{\?}. Um pouco mais lento do que antes, mas estou de pé." />
+    <string id="LS_Talk_Greeting_4_4" text="{?PLAYER.GENDER}Sou {NAME}. Me recuperei bem, senhora{?}Eu sou {NAME}. Estou bem, senhor, me recuperei o suficiente{\?}, caso essa seja a sua pergunta." />
+    <string id="LS_Talk_Greeting_5_1" text="Sou {NAME}, {?PLAYER.GENDER}minha senhora. Por favor, diga o que precisa{?}senhor. Seja breve{\?}, antes que algo mais comece a doer." />
+    <string id="LS_Talk_Greeting_5_2" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}. Meu nome é {NAME}. O cirurgião me cumprimenta pelo nome ultimamente." />
+    <string id="LS_Talk_Greeting_5_3" text="Sou ainda {NAME}, {?PLAYER.GENDER}minha senhora{?}senhor{\?}, embora fique um pouco menor a cada estação." />
+    <string id="LS_Talk_Greeting_5_4" text="Eu sou {NAME}. Eles continuam me ferindo, mas eu sempre volto. Em que posso ajudar, senhor?" />
+    <string id="LS_Talk_Home_0_1" text="Cultivávamos cevada nos arredores de {PLACE}. Um verão ruim e você acaba comendo a própria semente. Não sinto falta dessa situação." />
+    <string id="LS_Talk_Home_0_2" text="Campos, de {PLACE}. Eram do meu pai, e do pai dele. Ainda hoje, quando vejo um solo fértil, penso no que eu plantaria ali." />
+    <string id="LS_Talk_Home_1_1" text="Ovelhas, lá em cima, perto de {PLACE}. Eu conhecia cada uma pelo rosto. As pessoas riem, mas vocês também iriam." />
+    <string id="LS_Talk_Home_1_2" text="Eu tinha um rebanho perto de {PLACE} e um cão que valia o preço de dois homens. Sinto falta do cão." />
+    <string id="LS_Talk_Home_2_1" text="Eu trabalhava na forja em {PLACE}, operando o fole. Nunca senti frio até entrar no exército." />
+    <string id="LS_Talk_Home_2_2" text="Em {PLACE}, eu trabalhava em uma forja. Eu era bom em fazer pregos. Ninguém canta sobre pregos, mas tente construir um portão sem eles." />
+    <string id="LS_Talk_Home_3_1" text="Eu tinha uma parte em um barco em {PLACE}. A água dá e a água leva. Dizem que a guerra também faz o mesmo." />
+    <string id="LS_Talk_Home_3_2" text="Redes e sal, era o que {PLACE} produzia. Eu sei consertar redes, até no escuro. Mas ninguém me pediu para fazer isso ainda." />
+    <string id="LS_Talk_Home_4_1" text="Cresci em {PLACE}, sob o peso de muitas dificuldades. Ainda consigo dormir mesmo com muito barulho. Isso é útil, em um acampamento." />
+    <string id="LS_Talk_Home_4_2" text="Nós tínhamos o moinho em {PLACE}. As pessoas diziam que meu pai manipulava as medidas. E ele fazia, um pouco." />
+    <string id="LS_Talk_Home_5_1" text="Eu transportava mercadorias para o mercado em {PLACE}. O boi fazia o trabalho. Eu era quem reclamava." />
+    <string id="LS_Talk_Home_5_2" text="Transportava mercadorias, de {PLACE} para qualquer lugar que pagasse bem. Dormi mais vezes embaixo de uma carroça do que sob um telhado." />
+    <string id="LS_Talk_Home_6_1" text="Coloquei armadilhas ao redor de {PLACE}. Aprende-se a ficar imóvel por horas. Foi o melhor treinamento que já tive para serviço de guarda." />
+    <string id="LS_Talk_Home_6_2" text="Eu vivia dos recursos da floresta perto de {PLACE}. Algumas áreas eram até mesmo minhas, onde eu podia caçar." />
+    <string id="LS_Talk_Home_7_1" text="Eu tinha uma roda e um forno em {PLACE}. Aposto que há um dos meus jarros em metade das mesas por lá." />
+    <string id="LS_Talk_Home_7_2" text="Com a argila até os cotovelos, em {PLACE}. As minhas mãos eram mais macias naquela época, se me permitirem acreditar." />
+    <string id="LS_Talk_Home_8_1" text="Dormi em cima dos cavalos em {PLACE}. Pelo menos, estava quente. Conseguia identificar quem estava montado pelos sons dos cascos." />
+    <string id="LS_Talk_Home_8_2" text="Eu era quem carregava o balde e a pá nos estábulos de {PLACE}. Ninguém menospreza um soldado como menosprezavam aquela pá." />
+    <string id="LS_Talk_Home_9_1" text="Eu derrubei árvores perto de {PLACE}. Aprende-se a ouvir para saber para onde uma árvore vai cair, e a estar em um lugar seguro." />
+    <string id="LS_Talk_Home_9_2" text="Madeira, lá perto de {PLACE}. Manhãs frias, trabalho duro, ninguém falando. Eu gostava mais do que imaginava." />
+    <string id="LS_Talk_Home_10_1" text="Eu trabalhava curtindo peles em {PLACE}. Pelo menos, eu sei se uma bota vai durar." />
+    <string id="LS_Talk_Home_10_2" text="A curtume de {PLACE}. Nós morávamos a favor do vento, e todos se certificavam disso." />
+    <string id="LS_Talk_Home_11_1" text="Eu era pedreiro em {PLACE}{?PLAYER.GENDER}. Há um pedaço de muro ali que vai durar muito mais tempo do que nós dois, senhora{?}, senhor. Há um pedaço de muro ali que vai durar muito mais tempo do que nós dois{\?}." />
+    <string id="LS_Talk_Home_11_2" text="Eu era pedreiro em {PLACE}. Mostre-me uma muralha de castelo e eu lhe mostrarei onde a grana acabou." />
+    <string id="LS_Talk_Home_12_1" text="Eu consegui os tonéis em uma taverna em {PLACE}. Eu era amigo de todos até que o barril ficou vazio." />
+    <string id="LS_Talk_Home_12_2" text="Na cidade de {PLACE}, eu fazia cerveja. Meus dedos conhecem o lúpulo melhor do que qualquer espada. Dê-lhes tempo." />
+    <string id="LS_Talk_Home_13_1" text="Eu caminhei ao lado das mercadorias de outras pessoas, vindas de {PLACE}. Eles ficaram ricos. Eu, apenas desenvolvi calosidades." />
+    <string id="LS_Talk_Home_13_2" text="Caravanas, vindas de {PLACE}. Aprende-se a dormir com um olho aberto e uma mão no bolso." />
+    <string id="LS_Talk_Home_14_1" text="Eu fiquei sentado perto do portão em {PLACE}, com uma tigela na mão. De lá de baixo, a gente vê como as pessoas realmente são." />
+    <string id="LS_Talk_Home_14_2" text="Em {PLACE}, dormi onde me permitiram, {?PLAYER.GENDER}minha senhora. Na primeira noite, tive uma tenda{?}senhor. Na primeira noite, tive uma barraca{\?}, mas não consegui me acostumar." />
+    <string id="LS_Talk_Home_15_1" text="Construí portas e mesas em {PLACE}. Uma porta bem feita, que se encaixa perfeitamente, é algo valioso, e mais raro do que se imagina." />
+    <string id="LS_Talk_Home_15_2" text="Em {PLACE}, eu tinha um banco de trabalho e um bom conjunto de ferramentas. Vendi as ferramentas para poder chegar até aqui. Ainda sinto falta delas." />
+    <string id="LS_Talk_Why_0_1" text="Dinheiro, {?PLAYER.GENDER}senhora. Não vou enrolear. Eu gosto de ser pago, e a senhora{?}senhor. Não vou me alongar. Eu gosto de receber, e o senhor{\?} paga." />
+    <string id="LS_Talk_Why_0_2" text="Eu calculei quanto eu ganharia em casa em um ano, e depois quanto eu ganharia aqui. Não foi uma conta muito complicada." />
+    <string id="LS_Talk_Why_1_1" text="Há um homem com o meu nome registrado em seus livros. Não acredito que ele consulte as listas de recrutamento." />
+    <string id="LS_Talk_Why_1_2" text="Dívidas, {?PLAYER.GENDER}senhora{?}senhor{\?}. Um exército se desloca constantemente. Isso tem suas vantagens." />
+    <string id="LS_Talk_Why_2_1" text="Prometi à nossa mãe que cuidaria do meu irmão. Ela nunca perguntou o quão longe eu teria que ir." />
+    <string id="LS_Talk_Why_2_2" text="Meu irmão voltou para casa vestindo um manto de soldado, e eu pensei: &quot;Por que não eu também?&quot;" />
+    <string id="LS_Talk_Why_3_1" text="Eles chegaram durante a colheita, com tochas. Eu estava fora, no mercado. Pensei nisso todos os dias." />
+    <string id="LS_Talk_Why_3_2" text="Alguém incendiou minha casa e foi embora rindo. Por isso, me juntei à primeira companhia que persegue homens como esse." />
+    <string id="LS_Talk_Why_4_1" text="Eu nunca tinha ido mais longe que a aldeia vizinha. Uma manhã, continuei andando." />
+    <string id="LS_Talk_Why_4_2" text="Eu costumava observar os viajantes que passavam e me perguntava para onde aquela estrada levava. Então, decidi descobrir." />
+    <string id="LS_Talk_Why_5_1" text="Foi um inverno rigoroso, e então apareceu um recrutador com um pote de ensopado. Não sou um sujeito complicado." />
+    <string id="LS_Talk_Why_5_2" text="Eu assinei o contrato pelo pão, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Existem motivos piores." />
+    <string id="LS_Talk_Why_6_1" text="O emissário do senhor chegou com uma lista, e nossa casa teve que indicar alguém. Eu me ofereci para ir." />
+    <string id="LS_Talk_Why_6_2" text="Uma dívida de serviço, {?PLAYER.GENDER}senhora{?}senhor{\?}. A dívida era da minha família, não a minha. Mas, de qualquer forma, fui eu quem a pagou." />
+    <string id="LS_Talk_Why_7_1" text="Eu disse algo ao meu pai que não devia ter dito. Ele respondeu com algo que eu não esperava. Até o anoitecer, eu já estava pronto para partir." />
+    <string id="LS_Talk_Why_7_2" text="Problemas familiares. Descobri que dá para superar a maioria das coisas com determinação. Mas ainda não consegui superar essa." />
+    <string id="LS_Talk_Why_8_1" text="Há um pedaço de terra que eu tenho interesse em adquirir. Custa, aproximadamente, o equivalente a quatro anos do meu salário." />
+    <string id="LS_Talk_Why_8_2" text="Eu quero ser dono da terra em que piso. A vida de soldado é o caminho mais curto para isso que eu encontrei." />
+    <string id="LS_Talk_Why_9_1" text="Ninguém esperava por mim em lugar nenhum. Aqui, se eu atraso para o chamado, alguém pergunta onde eu estava." />
+    <string id="LS_Talk_Why_9_2" text="Eu já havia perdido tudo o que era importante para mim. Depois, encontrei vocês." />
+    <string id="LS_Talk_Future_0_1" text="Eu vou dormir até o meio-dia, com uma boa quantia de dinheiro escondida embaixo do travesseiro. Depois disso, não tenho nenhum plano." />
+    <string id="LS_Talk_Future_0_2" text="Eu vou comprar uma rodada para todos aqueles que disseram que eu não chegaria a nada. E depois, vou comprar uma para mim." />
+    <string id="LS_Talk_Future_1_1" text="Eu pretendo continuar seguindo em frente, imagino. Ele tem uma memória longa e braços ainda mais longos." />
+    <string id="LS_Talk_Future_1_2" text="Talvez eu quite a dívida que tenho com ele, e até mesmo acrescente um pouco. Imagine a cara dele." />
+    <string id="LS_Talk_Future_2_1" text="Eu levarei meu irmão até a porta da nossa mãe, e nunca mais deixarei que nenhum dos dois me convença a fazer nada." />
+    <string id="LS_Talk_Future_2_2" text="Independentemente do que meu irmão decidir, suponho. Eu o acompanhei até aqui, então..." />
+    <string id="LS_Talk_Future_3_1" text="Eu vou reconstruir. Desta vez, usarei pedra, não palha." />
+    <string id="LS_Talk_Future_3_2" text="Eu vou encontrar aqueles que fizeram isso, se eles ainda estiverem vivos. Depois, talvez eu possa pensar em plantar algo." />
+    <string id="LS_Talk_Future_4_1" text="Eu vou ver o mar do outro lado. Tem que haver outro lado." />
+    <string id="LS_Talk_Future_4_2" text="Eu vou para casa por uma semana, vou contar tudo para eles e partirei novamente antes que eles parem de acreditar em mim." />
+    <string id="LS_Talk_Future_5_1" text="Eu vou manter uma despensa. Uma grande, com uma fechadura, e vou verificar o que tem nela todas as noites." />
+    <string id="LS_Talk_Future_5_2" text="Eu vou cozinhar, talvez. Gostaria de ser eu quem estiver segurando a concha." />
+    <string id="LS_Talk_Future_6_1" text="Eu vou entrar pelos nossos portões e dizer a eles que tudo acabou. A dívida foi paga." />
+    <string id="LS_Talk_Future_6_2" text="Eu voltarei para casa sem dívidas com ninguém. Poucos podem dizer o mesmo." />
+    <string id="LS_Talk_Future_7_1" text="Eu vou bater na porta. É até onde eu pensei. Ainda não sei o que dizer." />
+    <string id="LS_Talk_Future_7_2" text="Talvez eu envie uma carta primeiro, e veja o que me respondem." />
+    <string id="LS_Talk_Future_8_1" text="Já escolhi o lugar. A encosta sul, perto da água. Não precisa comprar, {?PLAYER.GENDER}senhora{?}senhor{\?}." />
+    <string id="LS_Talk_Future_8_2" text="Eu vou sentar na minha própria porta e observar outras pessoas passando em marcha." />
+    <string id="LS_Talk_Future_9_1" text="Se isso algum dia terminar, {?PLAYER.GENDER}eu gostaria que a senhora me encontrasse{?}senhor, eu gostaria que o senhor me ajudasse a encontrar{\?} algo para fazer. Não sou bom em ficar sozinho." />
+    <string id="LS_Talk_Future_9_2" text="Eu seguirei quem quer que reste, para onde quer que eles vão. Afinal, isso é família, não é?" />
+    <string id="LS_Talk_Regret_0_1" text="Ainda não fiz o suficiente para que eu me arrependa de nada disso, {?PLAYER.GENDER}minha senhora{?}senhor{\?}." />
+    <string id="LS_Talk_Regret_0_2" text="Não, não muito. Mas, até agora, tem sido só caminhada e cavar." />
+    <string id="LS_Talk_Regret_0_3" text="Dê-me uma batalha e eu lhe darei uma resposta sincera." />
+    <string id="LS_Talk_Regret_0_4" text="Apenas as botas, {?PLAYER.GENDER}senhora{?}senhor{\?}. Eu deveria ter comprado botas melhores." />
+    <string id="LS_Talk_Regret_1_1" text="Às vezes, quando chove. Mas passa quando o sol aparece." />
+    <string id="LS_Talk_Regret_1_2" text="Eu tento não me fazer essa pergunta antes de uma batalha, {?PLAYER.GENDER}senhora{?}senhor{\?}. Nem depois." />
+    <string id="LS_Talk_Regret_1_3" text="Um pouco. Acho que eu me arrependeria mais de ter ficado para trás." />
+    <string id="LS_Talk_Regret_1_4" text="Alguns dias. Mas, então, alguém precisa de algo, e eu acabo esquecendo disso." />
+    <string id="LS_Talk_Regret_2_1" text="Nem por um instante. Antes, eu era ninguém. Agora, eles me fazem um lugar perto do fogo." />
+    <string id="LS_Talk_Regret_2_2" text="Me arrependo? Eu descobri em que sou bom. Poucas pessoas têm essa oportunidade." />
+    <string id="LS_Talk_Regret_2_3" text="Não, {?PLAYER.GENDER}senhora{?}senhor{\?}. Durmo mal, mas durmo com orgulho." />
+    <string id="LS_Talk_Regret_2_4" text="Lamento algumas das pessoas que conheci. Mas nunca me arrependo da minha escolha." />
+    <string id="LS_Talk_Regret_3_1" text="Meus joelhos, sim. Mas o resto do meu corpo assinaria de novo." />
+    <string id="LS_Talk_Regret_3_2" text="Sempre que o tempo muda, as velhas feridas voltam a doer. Mas isso passa." />
+    <string id="LS_Talk_Regret_3_3" text="{?PLAYER.GENDER}Senhora, já derramei muito sangue{?}Deixei um rastro considerável de sangue, senhor{\?}. Gostaria que tudo isso tivesse valido a pena." />
+    <string id="LS_Talk_Regret_3_4" text="Pergunte ao médico. Ele me conhece melhor do que eu mesmo. Não, não acho que me arrependa." />
+    <string id="LS_Talk_Holding_0_1" text="Não tenho do que reclamar, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Eu tento, mas ninguém me ouve." />
+    <string id="LS_Talk_Holding_0_2" text="Estou bem, descansado. Se todas as semanas fossem assim, eu faria isso por metade do salário. Mas não contem com isso." />
+    <string id="LS_Talk_Holding_0_3" text="{?PLAYER.GENDER}Bem, minha senhora{?}Tudo bem, senhor{\?}. Até consegui dormir ontem à noite." />
+    <string id="LS_Talk_Holding_0_4" text="Estou bem, ileso, e com os pés secos. Você se surpreenderia com o quanto isso faz diferença." />
+    <string id="LS_Talk_Holding_1_1" text="A velha ferida só dói quando eu rio, e as piadas daqui não são das melhores." />
+    <string id="LS_Talk_Holding_1_2" text="Um pouco dolorido por causa das costuras, {?PLAYER.GENDER}senhora{?}senhor{\?}, mas estou fazendo o meu trabalho." />
+    <string id="LS_Talk_Holding_1_3" text="Agora tenho uma cicatriz para mostrar. Dizem que ela vai impressionar na taverna." />
+    <string id="LS_Talk_Holding_1_4" text="Fui atingido, mas ainda estou aqui. Tive sorte, e sei disso." />
+    <string id="LS_Talk_Holding_2_1" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}, em alguns lugares, há mais pontos de costura do que pele. Mas ainda estou de pé." />
+    <string id="LS_Talk_Holding_2_2" text="Eu sei que tipo de tempo está por vir, pelas dores que sinto. Acho que vai chover amanhã." />
+    <string id="LS_Talk_Holding_2_3" text="Lento para levantar e lento para deitar. No meio disso tudo, consigo me virar." />
+    <string id="LS_Talk_Holding_2_4" text="Estou bem, {?PLAYER.GENDER}minha senhora. Já estive em situações piores{?}senhor. Já estive pior{\?}, e isso já aconteceu algumas vezes." />
+    <string id="LS_Talk_Holding_3_1" text="Estou aguentando, mas já apertei este cinto duas vezes nesta semana. Não tem mais como apertar, acabou os furos." />
+    <string id="LS_Talk_Holding_3_2" text="{?PLAYER.GENDER}Vazia, senhora{?}Vazio, senhor{\?}. Sonhei com pão ontem à noite. Apenas com pão. Foi um sonho bom." />
+    <string id="LS_Talk_Holding_3_3" text="Estamos fervendo coisas que prefiro não mencionar. Teremos comida em breve, se conseguir." />
+    <string id="LS_Talk_Holding_3_4" text="É difícil marchar sobre a água e promessas, {?PLAYER.GENDER}minha senhora{?}senhor{\?}." />
+    <string id="LS_Talk_Holding_4_1" text="{?PLAYER.GENDER}Minhas forças estão diminuindo, senhora. Seria uma mentira se eu{?}Meu ânimo está baixo, senhor. Estaria mentindo se{\?} dissesse o contrário." />
+    <string id="LS_Talk_Holding_4_2" text="Eu levanto, eu marcho, eu me deito. Não me peça para fazer mais do que isso hoje." />
+    <string id="LS_Talk_Holding_4_3" text="À noite, perto das fogueiras, tudo fica em silêncio. Não gosto quando está tão quieto." />
+    <string id="LS_Talk_Holding_4_4" text="Eu precisaria de uma vitória, ou de um descanso. Qualquer um dos dois seria útil." />
+    <string id="LS_Talk_Fighting_0_1" text="Que combate, {?PLAYER.GENDER}minha senhora{?}senhor{\?}? Até agora, lutei contra piolhos e um poste de barraca." />
+    <string id="LS_Talk_Fighting_0_2" text="Ainda não participei de nenhuma batalha. Mas fico me perguntando o que farei quando chegar a minha vez." />
+    <string id="LS_Talk_Fighting_0_3" text="Eu só participei de lutas nos treinos, se isso conta alguma coisa." />
+    <string id="LS_Talk_Fighting_0_4" text="Ainda não fui testado em combate. Quando chegar a hora, coloque-me ao lado de alguém experiente e confiável." />
+    <string id="LS_Talk_Fighting_1_1" text="Eu participei de {?MANY_BATTLES}{BATTLES} batalhas e não matei ninguém. Mas cumpri meu dever, mantive minha posição. Era isso que{?}uma batalha e não matei ninguém. Mas eu mantive minha posição, como{\?} me foi ordenado." />
+    <string id="LS_Talk_Fighting_1_2" text="{?MANY_BATTLES}{?PLAYER.GENDER}Senhora, participei de {BATTLES} batalhas. Na maioria das vezes, eu apenas esperava por{?}Senhor, participei de {BATTLES} batalhas. Na maioria das vezes, apenas aguardava{\?} ordens e mantinha{?}{?PLAYER.GENDER}Senhora{?}Senhor{\?}, participei de uma batalha. A maior parte do tempo, fiquei atento às ordens e mantive{\?} a cabeça baixa." />
+    <string id="LS_Talk_Fighting_1_3" text="Até agora, participei de {?MANY_BATTLES}{BATTLES} batalhas{?}uma batalha{\?}, e nenhum inimigo teve motivos para se lembrar de mim." />
+    <string id="LS_Talk_Fighting_1_4" text="Eu participei de {?MANY_BATTLES}{BATTLES} batalhas e não matei ninguém. Não tenho certeza se sinto algum remorso por isso{?}uma batalha e não matei ninguém. Não tenho certeza se me arrependo disso{\?}." />
+    <string id="LS_Talk_Fighting_2_1" text="{?MANY_KILLS}{?MANY_BATTLES}Matei {KILLS} inimigos em {BATTLES} batalhas. Ainda me lembro do primeiro. Dizem que isso passa{?}Em uma única batalha, eu matei {KILLS} inimigos. O primeiro deles, ainda consigo visualizar. Dizem que isso vai passando{\?} com o tempo{?}{?MANY_BATTLES}Em {BATTLES} batalhas, matei um inimigo. Ainda me lembro dele. Dizem que com o tempo, a lembrança desaparece{?}Eu matei um inimigo em uma batalha. Ainda consigo ver o primeiro que matei. Dizem que isso vai passando com o tempo{\?}{\?}." />
+    <string id="LS_Talk_Fighting_2_2" text="Estou começando a pegar o jeito. Já participei de {?MANY_BATTLES}{BATTLES} batalhas e matei {?MANY_KILLS}{KILLS} inimigos. Já não fecho mais{?}um inimigo. E já parei de fechar{\?}{?}uma batalha e matei {?MANY_KILLS}{KILLS} inimigos{?}um inimigo{\?}. E já parei de fechar{\?} os olhos." />
+    <string id="LS_Talk_Fighting_2_3" text="{?MANY_BATTLES}{?PLAYER.GENDER}Senhora, já participei de {BATTLES} batalhas e matei {?MANY_KILLS}{KILLS} inimigos{?}um inimigo{\?}. Fiquei doente após a{?}Senhor, já participei de {BATTLES} batalhas e matei {?MANY_KILLS}{KILLS} inimigos. Fiquei doente após a{?}um inimigo. Fiquei doente depois da{\?}{\?}{?}{?PLAYER.GENDER}Senhora{?}Senhor{\?}, já participei de uma batalha e matei {?MANY_KILLS}{KILLS} inimigos{?}um inimigo{\?}. Fiquei doente depois da{\?} primeira. Não me importo que saiba disso." />
+    <string id="LS_Talk_Fighting_2_4" text="Está {?MANY_BATTLES}mais rápido do que eu imaginava. Já participei de {BATTLES} batalhas e matei {?MANY_KILLS}{KILLS} inimigos, e mal consigo descrever como metade dessas coisas aconteceram{?}um inimigo, e mal consigo descrever como foi metade disso{\?}{?}{?MANY_KILLS}mais rápido do que eu imaginava. Já participei de uma batalha e matei {KILLS} inimigos{?}sendo mais rápido do que eu imaginava. Já participei de uma batalha e matei um inimigo{\?}, e mal consigo descrever como tudo aconteceu{\?}." />
+    <string id="LS_Talk_Fighting_3_1" text="{?MANY_KILLS}{?MANY_BATTLES}{?PLAYER.GENDER}Matei {KILLS} inimigos em {BATTLES} batalhas, senhora. Os soldados mais novos{?}Senhor, já eliminei {KILLS} inimigos em {BATTLES} batalhas. Os novos soldados{\?} me perguntam como faço{?}Matei {KILLS} inimigos em uma única batalha, {?PLAYER.GENDER}senhora{?}senhor{\?}. Os soldados mais novos me perguntam como consegui{\?}. Eu digo para eles{?}{?MANY_BATTLES}{?PLAYER.GENDER}Mattei um inimigo em {BATTLES} batalhas, senhora. Os soldados mais novos me perguntam como consegui{?}Senhor, já matei um inimigo em {BATTLES} batalhas. Os soldados mais novos me perguntam como eu faço{\?}. Eu digo para eles{?}{?PLAYER.GENDER}Mattei um inimigo em uma batalha, senhora. Os soldados mais novos me perguntam como fiz isso. Eu digo a eles para{?}Matei um inimigo em uma batalha, senhor. Os soldados novatos me perguntam como fiz. Eu digo para eles{\?}{\?}{\?} manterem a calma." />
+    <string id="LS_Talk_Fighting_3_2" text="{?MANY_BATTLES}{?MANY_KILLS}Eu já não gosto mais de contar essa história. Participei de {BATTLES} batalhas e matei {KILLS} inimigos. O comandante pode confirmar isso{?}Não gosto mais de contar essa história. Participei de {BATTLES} batalhas e matei um inimigo. O conde pode falar por mim{\?}{?}{?MANY_KILLS}Não gosto mais de contar essa história. Participei de uma batalha e matei {KILLS} inimigos. O comandante pode confirmar o que digo{?}Eu já não gosto mais de contar essa história. Eu participei de uma batalha e matei um inimigo. O conde pode falar por mim{\?}{\?}." />
+    <string id="LS_Talk_Fighting_3_3" text="{?MANY_BATTLES}{?MANY_KILLS}{?PLAYER.GENDER}Participei de {BATTLES} batalhas e matei {KILLS} inimigos. Sou bom nisso, senhora{?}Eu participei de {BATTLES} batalhas e matei {KILLS} inimigos. Sou bom nisso, senhor{\?}{?}{?PLAYER.GENDER}Participei de {BATTLES} batalhas e matei um inimigo. Sou bom nisso, senhora{?}Eu participei de {BATTLES} batalhas e matei um inimigo. Sou bom nisso, senhor{\?}{\?}{?}Eu participei de uma batalha e matei {?MANY_KILLS}{KILLS} inimigos{?}um inimigo{\?}. Sou bom nisso, {?PLAYER.GENDER}senhora{?}senhor{\?}{\?}. Tento não pensar muito a respeito." />
+    <string id="LS_Talk_Fighting_3_4" text="Os outros estão observando o que eu faço agora. Eles fazem isso porque eu {?MANY_KILLS}já eliminei {KILLS} inimigos{?}matei um inimigo{\?}." />
+    <string id="LS_Talk_Men_0_1" text="Há uma aposta entre os homens sobre quem vai pagar a primeira rodada de bebidas após a próxima vitória, {?PLAYER.GENDER}minha senhora. Eu disse que seria a senhora{?}senhor. Eu disse que seria o senhor{\?}." />
+    <string id="LS_Talk_Men_0_2" text="Está tudo bem. Eles estão discutindo sobre quem ficará mais perto de você na próxima batalha." />
+    <string id="LS_Talk_Men_0_3" text="Eles estão rindo até dormindo, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Nunca vi um acampamento tão animado." />
+    <string id="LS_Talk_Men_0_4" text="Eles dizem que o senhor tem sorte. Os soldados perdoam qualquer coisa em um comandante que tem sorte." />
+    <string id="LS_Talk_Men_1_1" text="Alguém roubou a colher de alguém. Essa é a grande questão do dia, {?PLAYER.GENDER}minha senhora{?}senhor{\?}." />
+    <string id="LS_Talk_Men_1_2" text="Eles estão firmes. Eles reclamam, mas reclamam enquanto trabalham." />
+    <string id="LS_Talk_Men_1_3" text="Eles estão falando sobre o pagamento, sobre suas casas, sobre quem terá que cavar o próximo buraco. É um acampamento, {?PLAYER.GENDER}minha senhora{?}senhor{\?}." />
+    <string id="LS_Talk_Men_1_4" text="Não há nada que cause grande preocupação. São apenas jogos de dados, e algumas discussões sobre quem está trapaceando." />
+    <string id="LS_Talk_Men_2_1" text="Eles ficam quietos quando um oficial passa. {?PLAYER.GENDER}A senhora deveria saber{?}O senhor deve estar ciente{\?} disso." />
+    <string id="LS_Talk_Men_2_2" text="Alguns estão perguntando qual a distância até a fronteira mais próxima. Não diria que é apenas curiosidade." />
+    <string id="LS_Talk_Men_2_3" text="Eles estão perdendo a esperança. Paguem-nos, alimentem-nos ou deem-lhes algo para comemorar." />
+    <string id="LS_Talk_Men_2_4" text="Eles ainda lutam por você, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Eles apenas pararam de cantar sobre isso." />
+    <string id="LS_Talk_Men_3_1" text="Ouvi dois deles descrevendo um ganso assado por uma hora inteira. Foi cruel ter que ouvir aquilo." />
+    <string id="LS_Talk_Men_3_2" text="Eles estão observando os animais de carga, {?PLAYER.GENDER}minha senhora. Os animais já{?}senhor. Os animais{\?} perceberam." />
+    <string id="LS_Talk_Men_3_3" text="Comida. É a única palavra que se ouve no acampamento. Encontre comida e eles voltarão a te amar." />
+    <string id="LS_Talk_Men_3_4" text="Eles dividem o pouco que têm, que é quase nada. Isso não vai durar muito." />
+    <string id="LS_Talk_Ask_Home" text="De onde você vem?" />
+    <string id="LS_Talk_Ask_Why" text="Por que você pegou em armas?" />
+    <string id="LS_Talk_Ask_Regret" text="Você se arrepende?" />
+    <string id="LS_Talk_Ask_Other" text="Vamos falar sobre outra coisa." />
+    <string id="LS_Talk_Ask_Future" text="O que você pretende fazer quando tudo isso acabar?" />
+    <string id="LS_Talk_Ask_Holding" text="Como você está?" />
+    <string id="LS_Talk_Ask_Fighting" text="Como tem sido a luta para você?" />
+    <string id="LS_Talk_Ask_Men" text="O que os homens estão dizendo?" />
+    <string id="LS_Talk_More" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}?" />
+    <string id="LS_Talk_BackHome" text="minha aldeia" />
+    <string id="LS_Talk_Meet_0" text="{?PLAYER.GENDER}Senhora! Ainda não tivemos a oportunidade de nos apresentar{?}Senhor! Ainda não tivemos a oportunidade de conversar{\?}. Permita-me apresentar-me. Sou {NAME}, e ainda não participei de nenhuma batalha." />
+    <string id="LS_Talk_Meet_0_1" text="{?PLAYER.GENDER}Acho que ainda não tivemos o prazer de nos conhecer, minha senhora{?}Senhor, acho que ainda não tivemos o prazer de nos conhecer{\?}. Meu nome é {NAME}. Ainda não participei de nenhuma batalha." />
+    <string id="LS_Talk_Meet_0_2" text="{?PLAYER.GENDER}Senhora, a senhora é a comandante. Quer dizer, é claro que é{?}Você é o comandante. Quer dizer, é claro que é, senhor{\?}. Meu nome é {NAME}. Ainda não participei de nenhuma batalha." />
+    <string id="LS_Talk_Meet_0_3" text="{?PLAYER.GENDER}Esperava que a senhora{?}Senhor, esperava que o senhor{\?} aparecesse. Meu nome é {NAME}. Ainda não tive a oportunidade de lutar ao seu lado." />
+    <string id="LS_Talk_Meet_0_4" text="{?PLAYER.GENDER}Perdoe-me, minha senhora, ninguém{?}Com licença, senhor. Ninguém{\?} me apresentou. Sou {NAME}, e ainda não fui testado sob sua bandeira." />
+    <string id="LS_Talk_Meet_1" text="{?PLAYER.GENDER}Combati sob sua bandeira, minha senhora{?}Eu lutei sob sua bandeira, senhor{\?}, mas nunca tivemos a oportunidade de conversar. Permita-me apresentar-me. Meu nome é {NAME}." />
+    <string id="LS_Talk_Meet_1_1" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}, servi-vos com dedicação, mas nunca revelei meu nome. Meu nome é {NAME}." />
+    <string id="LS_Talk_Meet_1_2" text="Lutei por você, {?PLAYER.GENDER}minha senhora{?}senhor{\?}, e agora estou aqui para conversar. Meu nome é {NAME}." />
+    <string id="LS_Talk_Meet_1_3" text="{?PLAYER.GENDER}Senhora. Sirvo sob sua bandeira sem que tenhamos trocado uma palavra{?}Senhor. Sirvo sob sua bandeira sem que haja sequer uma palavra entre nós{\?}. Sou {NAME}, à sua disposição." />
+    <string id="LS_Talk_Meet_1_4" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}, sempre me perguntei quando teríamos a oportunidade de conversar. Meu nome é {NAME}. Já lutei por você antes." />
+    <string id="LS_Talk_Meet_2" text="{?PLAYER.GENDER}Senhora, talvez{?}Senhor, talvez o senhor{\?} conheça o meu trabalho, mas não o meu rosto. Sou {NAME}. Já matei {KILLS} de seus inimigos." />
+    <string id="LS_Talk_Meet_2_1" text="{?PLAYER.GENDER}Toda essa luta sob sua bandeira, e nunca nos apresentamos. Meu nome é {NAME}, minha senhora{?}Tivemos tantas batalhas lado a lado sob sua bandeira, e nunca nos apresentamos. Meu nome é {NAME}, senhor{\?}." />
+    <string id="LS_Talk_Meet_2_2" text="Permita-me apresentar-me devidamente, {?PLAYER.GENDER}minha senhora. Meu nome é {NAME}. Os outros poderão contar o restante para você{?}senhor. Meu nome é {NAME}. Os outros poderão contar o restante para o senhor{\?}." />
+    <string id="LS_Talk_Meet_2_3" text="{?MANY_BATTLES}Combati em {BATTLES} batalhas{?}Lutei em uma batalha{\?} por você, {?PLAYER.GENDER}senhora{?}senhor{\?}, e esta é a nossa primeira conversa. Meu nome é {NAME}." />
+    <string id="LS_Talk_Meet_2_4" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}. Meu nome é {NAME}. Deixei que meu trabalho falasse por mim até agora." />
+    <string id="LS_Talk_MeetHome_0" text="Antes disso, eu era um trabalhador rural em {PLACE}." />
+    <string id="LS_Talk_MeetHome_0_1" text="Eu venho das terras próximas a {PLACE}." />
+    <string id="LS_Talk_MeetHome_1" text="Eu já fui pastor, perto de {PLACE}." />
+    <string id="LS_Talk_MeetHome_1_1" text="Antes de me alistar, eu cuidava de um rebanho perto de {PLACE}." />
+    <string id="LS_Talk_MeetHome_2" text="Aprendi a usar o martelo com um ferreiro em {PLACE}." />
+    <string id="LS_Talk_MeetHome_2_1" text="Eu era aprendiz de ferreiro em {PLACE}, e não era o pior que ele já teve." />
+    <string id="LS_Talk_MeetHome_3" text="Eu trabalhei como ajudante de pescador em {PLACE}." />
+    <string id="LS_Talk_MeetHome_3_1" text="Redes e água fria em {PLACE}, era assim que eu vivia." />
+    <string id="LS_Talk_MeetHome_4" text="Eu sou filho de um moleiro de {PLACE}." />
+    <string id="LS_Talk_MeetHome_4_1" text="Eu cresci ouvindo o barulho da moenda em {PLACE}." />
+    <string id="LS_Talk_MeetHome_5" text="Eu transportava cargas em carroças por {PLACE}." />
+    <string id="LS_Talk_MeetHome_5_1" text="Eu era um carroceiro de {PLACE}, sempre em alguma estrada." />
+    <string id="LS_Talk_MeetHome_6" text="Eu fui caçar para conseguir o jantar perto de {PLACE}." />
+    <string id="LS_Talk_MeetHome_6_1" text="As florestas de {PLACE} me garantiram alimento." />
+    <string id="LS_Talk_MeetHome_7" text="Eu era um oleiro em {PLACE}, se você puder acreditar." />
+    <string id="LS_Talk_MeetHome_7_1" text="Eu trabalhei com argila em {PLACE} antes de me alistar como soldado." />
+    <string id="LS_Talk_MeetHome_8" text="Eu cuidei dos cavalos em {PLACE}." />
+    <string id="LS_Talk_MeetHome_8_1" text="Eu era um tratador de cavalos em {PLACE}. Ainda durmo melhor perto de palha." />
+    <string id="LS_Talk_MeetHome_9" text="Eu derrubei árvores perto de {PLACE}." />
+    <string id="LS_Talk_MeetHome_9_1" text="Eu era lenhador de {PLACE}, por isso tenho esses ombros largos." />
+    <string id="LS_Talk_MeetHome_10" text="Eu era curtidor em {PLACE}. A gente se acostuma com o cheiro." />
+    <string id="LS_Talk_MeetHome_10_1" text="Eu trabalhava em {PLACE}, curtindo peles para sobreviver." />
+    <string id="LS_Talk_MeetHome_11" text="Eu era pedreiro em {PLACE}." />
+    <string id="LS_Talk_MeetHome_11_1" text="Eu construí muros em {PLACE}, e alguns ainda estão de pé." />
+    <string id="LS_Talk_MeetHome_12" text="Eu era cervejeiro em {PLACE}, e sinto falta disso quase todas as noites." />
+    <string id="LS_Talk_MeetHome_12_1" text="Eu preparei a cerveja que eles bebem em {PLACE}." />
+    <string id="LS_Talk_MeetHome_13" text="Eu viajei com caravanas que saíam de {PLACE}." />
+    <string id="LS_Talk_MeetHome_13_1" text="Eu era um guarda de caravanas de {PLACE}, então não sou estranho a problemas." />
+    <string id="LS_Talk_MeetHome_14" text="{?PLAYER.GENDER}Senhora, eu não tinha profissão. Eu pedia esmola{?}Não tinha profissão, senhor. Mendigava{\?} nas ruas de {PLACE}." />
+    <string id="LS_Talk_MeetHome_14_1" text="Eu vim das ruas mais humildes de {PLACE}." />
+    <string id="LS_Talk_MeetHome_15" text="Eu era carpinteiro em {PLACE}." />
+    <string id="LS_Talk_MeetHome_15_1" text="Eu trabalhei com madeira em {PLACE}. Fazia portas, vigas, e talvez alguns berços." />
+    <string id="LS_Talk_MeetWhy_0" text="O pagamento me trouxe até aqui. Não vou fingir que é diferente." />
+    <string id="LS_Talk_MeetWhy_0_1" text="Eu ouvi que o senhor pagou em dia, então eu aceitei o serviço." />
+    <string id="LS_Talk_MeetWhy_1" text="Deixei o acampamento devendo dinheiro, e prefiro não dizer a quem." />
+    <string id="LS_Talk_MeetWhy_1_1" text="Uma dívida me perseguiu e me forçou a fugir, e eu corri na direção de vocês." />
+    <string id="LS_Talk_MeetWhy_2" text="Eu tinha um irmão que foi para a guerra, então eu também fui." />
+    <string id="LS_Talk_MeetWhy_2_1" text="Eu segui meu irmão para esta vida." />
+    <string id="LS_Talk_MeetWhy_3" text="Invasores tomaram nossas terras, e eu peguei em armas." />
+    <string id="LS_Talk_MeetWhy_3_1" text="Depois que os saqueadores chegaram, minha família não ficou com nada." />
+    <string id="LS_Talk_MeetWhy_4" text="Eu queria ver o que havia além da próxima colina." />
+    <string id="LS_Talk_MeetWhy_4_1" text="Eu passei a vida inteira vendo apenas um lugar, e queria conhecer o resto do mundo." />
+    <string id="LS_Talk_MeetWhy_5" text="Eu estava com fome, e me disseram que os soldados sempre recebem comida." />
+    <string id="LS_Talk_MeetWhy_5_1" text="Um estômago vazio torna qualquer um um recrutamento fácil." />
+    <string id="LS_Talk_MeetWhy_6" text="Minha família devia serviços a um senhor, e eu fui enviado para cumprir essa obrigação." />
+    <string id="LS_Talk_MeetWhy_6_1" text="Fui colocado a serviço para quitar as dívidas da minha família." />
+    <string id="LS_Talk_MeetWhy_7" text="Eu discuti com meus familiares e saí de casa." />
+    <string id="LS_Talk_MeetWhy_7_1" text="Houve palavras duras em casa, e eu não fiquei para ouvir o fim da discussão." />
+    <string id="LS_Talk_MeetWhy_8" text="Eu quero ganhar dinheiro suficiente para comprar uma fazenda para ser meu." />
+    <string id="LS_Talk_MeetWhy_8_1" text="Existe um pedaço de terra que eu desejo, e é assim que eu vou adquiri-lo." />
+    <string id="LS_Talk_MeetWhy_9" text="Não há ninguém me esperando ali." />
+    <string id="LS_Talk_MeetWhy_9_1" text="Não deixei nada para trás, então viajo com o mínimo possível." />
+    <string id="LS_Talk_MeetThanks_0" text="Obrigado, {?PLAYER.GENDER}minha senhora. Não a{?}senhor. Não o{\?} decepcionarei." />
+    <string id="LS_Talk_MeetThanks_0_1" text="Isso significa muito mais do que você imagina, {?PLAYER.GENDER}minha senhora{?}senhor{\?}." />
+    <string id="LS_Talk_MeetThanks_0_2" text="Muito gentil{?PLAYER.GENDER} da sua parte, senhora. Havia mais{?}, senhor. Mais{\?} alguma coisa?" />
+    <string id="LS_Talk_MeetThanks_0_3" text="Eu vou avisar os outros sobre o que você disse. Eles não vão acreditar em mim." />
+    <string id="LS_Talk_MeetThanks_0_4" text="Fico feliz que tenhamos conversado, {?PLAYER.GENDER}minha senhora{?}senhor{\?}." />
+    <string id="LS_Talk_MeetThanks_0_5" text="Eu {?PLAYER.GENDER}tinha ouvido dizer que a senhora era justa{?}ouvi dizer que o senhor é justo, senhor{\?}. Agora posso afirmar isso por mim mesmo." />
+    <string id="LS_Talk_MeetThanks_0_6" text="Muito bem. Seria terrível ter dito tudo isso para a pessoa errada." />
+    <string id="LS_Talk_Ask_Meet" text="Conte-me sobre você." />
+    <string id="LS_Talk_Ask_Skip" text="Vamos direto ao ponto, sem rodeios." />
+    <string id="LS_Talk_Welcome" text="Fico feliz em ter você conosco." />
+    <string id="LS_Talk_Remember" text="Eu vou lembrar do seu nome." />
+    <string id="LS_Pick_Title" text="Com quem você gostaria de falar?" />
+    <string id="LS_Pick_Man" text="{NAME}: Inimigos eliminados: {KILLS}, Batalhas travadas: {BATTLES}" />
+    <string id="LS_Pick_Talk" text="Conversar" />
+    <string id="LS_S_Meet" text="Soldados se apresentam" />
+    <string id="LS_S_Meet_H" text="Um soldado informa o nome dele na primeira vez que vocês conversam. Quando essa opção é desativada, o soldado o cumprimenta como se vocês já se conhecessem. Padrão: ativado." />
+    <string id="LS_S_Pick" text="Escolha com qual soldado você quer conversar" />
+    <string id="LS_S_Pick_H" text="O botão &quot;Conversar&quot; na tela das tropas pergunta qual soldado da tropa você deseja conversar. Quando essa opção está desativada, cada toque seleciona o próximo soldado para conversar. Padrão: ativado." />
+    <string id="LS_Trade_0" text="lavrador" />
+    <string id="LS_Trade_1" text="Pastor" />
+    <string id="LS_Trade_10" text="curtidor" />
+    <string id="LS_Trade_11" text="pedreiro" />
+    <string id="LS_Trade_12" text="Cervejeiro" />
+    <string id="LS_Trade_13" text="guarda de caravana" />
+    <string id="LS_Trade_14" text="Mendigo" />
+    <string id="LS_Trade_15" text="Marceneiro" />
+    <string id="LS_Trade_2" text="Aprendiz de ferreiro" />
+    <string id="LS_Trade_3" text="Pescador" />
+    <string id="LS_Trade_4" text="moleiro" />
+    <string id="LS_Trade_5" text="carregador" />
+    <string id="LS_Trade_6" text="Caçador" />
+    <string id="LS_Trade_7" text="oleiro" />
+    <string id="LS_Trade_8" text="ajudante de estábulo" />
+    <string id="LS_Trade_9" text="Lenhador" />
+    <string id="LS_Type_Infantry" text="Infantaria" />
+    <string id="LS_Type_Ranged" text="À distância" />
+    <string id="LS_Type_Cavalry" text="Cavalaria" />
+    <string id="LS_Type_HorseArcher" text="Arqueiro a cavalo" />
+    <string id="LS_G_Soldiers" text="Soldados" />
+    <string id="LS_S_Names" text="Nomes de soldados" />
+    <string id="LS_S_Names_H" text="Cada soldado do seu clã recebe um nome, uma história de vida e um registro, que são exibidos durante as batalhas e na lista de eliminações. Quando essa opção é desativada, os soldados não terão nomes. Padrão: ativado." />
+    <string id="LS_S_Female" text="Percentual de Soldados Mulheres" />
+    <string id="LS_S_Female_H" text="Porcentagem de soldados recém-nomeados que são mulheres, com nomes, corpos e vozes femininas. Em 0%, todos são homens. Padrão: 33." />
+    <string id="LS_G_FemCult" text="Participação feminina por cultura" />
+    <string id="LS_S_FemEmpire" text="Participação feminina: Empire" />
+    <string id="LS_S_FemSturgia" text="Participação feminina: Sturgia" />
+    <string id="LS_S_FemAserai" text="Participação feminina: Aserai" />
+    <string id="LS_S_FemVlandia" text="Participação feminina: Vlandia" />
+    <string id="LS_S_FemBattania" text="Participação feminina: Battania" />
+    <string id="LS_S_FemKhuzait" text="Participação feminina: Khuzait" />
+    <string id="LS_S_FemNord" text="Participação feminina: Nord" />
+    <string id="LS_S_FemCult_H" text="Porcentagem de soldados recém-nomeados desta cultura que são mulheres. Em -1, a cultura utiliza o parâmetro &quot;Proporção de Soldados Mulheres&quot;. Padrão: -1." />
+    <string id="LS_S_Fallen" text="Comunicado sobre o falecimento de soldados experientes" />
+    <string id="LS_S_Fallen_H" text="Quando um soldado experiente morre, uma mensagem exibe o nome do soldado, as batalhas em que ele lutou e os inimigos que ele derrotou. Padrão: ativado." />
+    <string id="LS_S_Veteran" text="Número de batalhas que contam para ser considerado um soldado experiente" />
+    <string id="LS_S_Veteran_H" text="O número de batalhas que um soldado deve ter participado para que sua morte seja anunciada publicamente, mencionando seu nome. Padrão: 5." />
+    <string id="LS_S_Captured" text="Soldados capturados mantêm seus registros" />
+    <string id="LS_S_Captured_H" text="Um soldado capturado recupera seu nome e histórico de serviço quando retorna ao seu clã. Padrão: ativado." />
+    <string id="LS_G_PartyScreen" text="Tela que exibe suas tropas" />
+    <string id="LS_S_TroopTip" text="Exibir os nomes dos soldados em uma unidade" />
+    <string id="LS_S_TroopTip_H" text="Quando você seleciona um grupo de soldados na tela de unidades, os nomes dos soldados que o compõem são exibidos. Padrão: ativado." />
+    <string id="LS_S_Shown" text="Número de soldados identificados listados por tropa" />
+    <string id="LS_S_Shown_H" text="O número máximo de soldados identificados que são exibidos quando você seleciona uma unidade. Os soldados mais experientes aparecem primeiro. Padrão: 10." />
+    <string id="LS_S_RoleTip" text="Mostre o papel de um herói em batalha" />
+    <string id="LS_S_RoleTip_H" text="Ao passar o cursor sobre um herói na ordem de batalha, é possível verificar se ele luta como infantaria, a distância, a cavalo ou como arqueiro montado. Padrão: ativado." />
+    <string id="LS_G_Talk" text="Conversas com Soldados" />
+    <string id="LS_S_Talk" text="Converse com os soldados" />
+    <string id="LS_S_Talk_H" text="Converse com seus soldados na tela de tropa e em cenas pacíficas. Padrão: ativado." />
+    <string id="LS_S_Garrison" text="Converse com os soldados que protegem seus castelos" />
+    <string id="LS_S_Garrison_H" text="Converse com os soldados da guarnição que você encontrar nas cidades e castelos do seu clã. Padrão: ativado." />
+    <string id="LS_G_Promotion" text="Promoções" />
+    <string id="LS_S_Promote" text="Soldados podem se tornar companheiros" />
+    <string id="LS_S_Promote_H" text="Após uma batalha, você é questionado sobre se um soldado que a mereceu deve se tornar um companheiro. Padrão: ativado." />
+    <string id="LS_S_Kills" text="Número de inimigos mortos para se tornar um companheiro" />
+    <string id="LS_S_Kills_H" text="O número de inimigos que um soldado deve eliminar antes de você ser convidado a transformá-lo em um companheiro. Padrão: 10." />
+    <string id="LS_S_Battles" text="Número de batalhas necessárias para se tornar um companheiro" />
+    <string id="LS_S_Battles_H" text="O número de batalhas que um soldado deve participar antes de ser considerado para se tornar um companheiro. Padrão: 5." />
+    <string id="LS_S_PerBattle" text="Número de soldados oferecidos para promoção a cada batalha" />
+    <string id="LS_S_PerBattle_H" text="O maior número de soldados que podem ser oferecidos a você para promoção após uma batalha. Quando o valor é 0, nenhum soldado é oferecido. Padrão: 1." />
+    <string id="LS_G_Companions" text="Companheiros" />
+    <string id="LS_S_Slots" text="Espaços adicionais para companheiros por nível de clã" />
+    <string id="LS_S_Slots_H" text="Adiciona este número de espaços para companheiros para cada nível de clã. Quando definido como 0, o limite é o estabelecido pelo próprio jogo. Padrão: 0." />
+    <string id="LS_S_Shared" text="Relação adquirida nas batalhas travadas em conjunto" />
+    <string id="LS_S_Shared_H" text="Companheiros que lutam ao seu lado ganham pontos de relacionamento com você. Padrão: ativado." />
+    <string id="LS_S_RelBattle" text="Relação conquistada a cada batalha travada em conjunto" />
+    <string id="LS_S_RelBattle_H" text="A relação de um companheiro com você se fortalece a cada batalha travada ao seu lado. Padrão: 1." />
+    <string id="LS_S_Family" text="Família e clãs" />
+    <string id="LS_S_Family_H" text="Adote um herói que o sirva como um filho, escolha um para ser seu irmão ou irmã, ou permita que um deles crie um novo clã em seu reino. Padrão: ativado." />
+    <string id="LS_S_Relation" text="Relação mínima necessária para adotar alguém ou criar um novo clã" />
+    <string id="LS_S_Relation_H" text="Um herói pode ser adotado ou pode fundar um novo clã somente se o nível de relacionamento dele com você for pelo menos este número. Em -100, qualquer herói pode. Padrão: -100." />
+    <string id="LS_S_AgeGap" text="Diferença mínima de idade para adoção" />
+    <string id="LS_S_AgeGap_H" text="O número mínimo de anos de diferença entre a sua idade e a idade da pessoa que você pretende adotar. Padrão: 16." />
+    <string id="LS_S_ClanFam" text="Familiares entram no novo clã" />
+    <string id="LS_S_ClanFam_H" text="Um companheiro que funda um clã traz a família para ele: pais, irmãos, irmãs, tios, tias e primos. O cônjuge e os filhos que fazem parte do seu clã também entram. Um clã fundado anteriormente, cujo líder está sozinho, recebe esses membros em até um dia. Padrão: ativado." />
+    <string id="LS_S_ClanRel" text="Parentes em um novo clã" />
+    <string id="LS_S_ClanRel_H" text="O número de parentes que um herói traz para o novo clã que ele cria. Os pais vêm em primeiro lugar. Padrão: 6." />
+    <string id="LS_S_Offers" text="Ofereça moedas de ouro aos heróis" />
+    <string id="LS_S_Offers_H" text="Ofereça ouro a seus companheiros e viajantes, assim como faria com nobres. Padrão: ativado." />
+    <string id="LS_S_Growth" text="Desenvolvimento de habilidades através de batalhas" />
+    <string id="LS_S_Growth_H" text="Todo herói que luta em uma batalha adquire experiência e aprimora suas habilidades. Padrão: ativado." />
+    <string id="LS_S_Xp" text="Experiência em habilidades por batalha" />
+    <string id="LS_S_Xp_H" text="A experiência que um herói adquire após uma batalha é distribuída entre suas três melhores habilidades de combate. Padrão: 600." />
+    <string id="LS_G_Wanderers" text="Heróis Errantes" />
+    <string id="LS_S_More" text="Mais heróis errantes nas cidades" />
+    <string id="LS_S_More_H" text="Mantém o número de heróis itinerantes em cada cidade dentro de um intervalo mínimo e máximo. Quando essa opção está desativada, o jogo determina o número. Padrão: ativado." />
+    <string id="LS_S_WMin" text="Número mínimo de heróis itinerantes por cidade" />
+    <string id="LS_S_WMin_H" text="Ao chegar, você encontrará, no mínimo, este número de heróis disponíveis que ainda não foram contratados por ninguém na cidade. Padrão: 1." />
+    <string id="LS_S_WMax" text="Número máximo de heróis itinerantes por cidade" />
+    <string id="LS_S_WMax_H" text="Novos heróis errantes são adicionados a uma cidade apenas enquanto ela tiver um número de heróis errantes menor do que o especificado. O número nunca será inferior ao mínimo estabelecido. Padrão: 3." />
+    <string id="LS_S_Center" text="Probabilidade de que um herói errante esteja esperando no centro da cidade" />
+    <string id="LS_S_Center_H" text="A probabilidade, em porcentagem, de que, a cada dia, um herói errante que ninguém contratou esteja localizado no centro da cidade e não na taverna. Quando o valor é 0, todos eles permanecem na taverna. Padrão: 50." />
+    <string id="LS_S_Join" text="Heróis Errantes Pedem para se Juntarem a Você" />
+    <string id="LS_S_Join_H" text="Viajantes podem solicitar para se juntar a você gratuitamente, desde que você tenha uma vaga disponível para um companheiro e espaço em sua tropa de guerra. Padrão: ativado." />
+    <string id="LS_S_JoinBase" text="Probabilidade de um herói errante pedir para se juntar a você" />
+    <string id="LS_S_JoinBase_H" text="A probabilidade, em porcentagem, de que um herói errante peça para se juntar a você, a cada dia. Sua reputação aumenta essa probabilidade. Um herói que você ainda não conheceu primeiro contará sua história e, em seguida, fará o pedido. Padrão: 10." />
+    <string id="LS_S_JoinMax" text="Maior probabilidade de que um herói errante peça para se juntar a você" />
+    <string id="LS_S_JoinMax_H" text="A probabilidade nunca ultrapassa esse valor, independentemente da sua fama. A cada 100 pontos de fama, a probabilidade aumenta em 1. Padrão: 60." />
+    <string id="LS_S_Skilled" text="Porcentagem de heróis errantes que nunca se juntam de graça" />
+    <string id="LS_S_Skilled_H" text="Esta porcentagem de heróis errantes, os mais habilidosos, só podem ser contratados mediante pagamento. Os demais podem solicitar que você os aceite em sua equipe gratuitamente. Padrão: 30." />
+    <string id="LS_S_Seek" text="Heróis Errantes Pedem para Conversar com Você" />
+    <string id="LS_S_Seek_H" text="Quando sua reputação é alta e você entra em uma cidade, um herói viajante que está presente pede para conversar com você. Padrão: ativado." />
+    <string id="LS_S_SeekRenown" text="Renome necessário para que heróis errantes procurem você" />
+    <string id="LS_S_SeekRenown_H" text="A reputação mínima que seu clã precisa ter para que heróis viajantes solicitem uma conversa com você. Padrão: 300." />
+    <string id="LS_S_Update" text="Aviso de atualização" />
+    <string id="LS_S_Update_H" text="Uma vez a cada início do jogo, consulta alkeari.com para saber qual é a versão mais recente do Living Soldiers e mostra uma mensagem quando há uma mais nova. Não envia nada sobre você ou seu jogo. Padrão: ativado." />
+    <string id="LS_Update" text="Living Soldiers {NEWER} foi lançado. Você está usando a versão {CURRENT}." />
+    <string id="LS_Fallen" text="{NAME} tombou em combate, após {BATTLES} batalhas e {KILLS} inimigos mortos sob o seu estandarte." />
+    <string id="LS_Seek_Body" text="{NAME} soube que você está em {TOWN} e gostaria de conversar com você." />
+    <string id="LS_Seek_Title" text="Um andarilho procura por você" />
+    <string id="LS_Seek_Yes" text="Concordar em conversar" />
+    <string id="LS_Seek_No" text="Recusar-se a falar" />
+    <string id="LS_L_Recognize_0" text="Você é {PLAYER.NAME}, de {CLAN}, certo?" />
+    <string id="LS_L_Recognize_1" text="{PLAYER.NAME}! Se não me engano, é de {CLAN}." />
+    <string id="LS_L_Recognize_2" text="Eu reconheço esse estandarte. {CLAN}. E você deve ser {PLAYER.NAME}." />
+    <string id="LS_L_Recognize_3" text="Então você é {?PLAYER.GENDER}a mulher{?}o homem{\?} que chamam de {PLAYER.NAME}. {CLAN}, certo?" />
+    <string id="LS_L_Recognize_4" text="Com licença, mas o seu nome é {PLAYER.NAME}? Você é do clã {CLAN}?" />
+    <string id="LS_L_Recognize_5" text="Disseram que {PLAYER.NAME}, do clã {CLAN}, havia chegado à cidade. Eu esperava que fosse verdade." />
+    <string id="LS_L_Recognize_6" text="{CLAN}. Eu reconheceria essas cores em qualquer lugar. {PLAYER.NAME}, é isso?" />
+    <string id="LS_L_Recognize_7" text="Saudações, {PLAYER.NAME} de {CLAN}. Sua fama o precede." />
+    <string id="LS_L_Victory_0" text="Ouvi dizer que você derrotou {ENEMY} em combate há menos de {DAYS} dias." />
+    <string id="LS_L_Victory_1" text="Ainda estão comentando sobre como você derrotou {ENEMY}." />
+    <string id="LS_L_Victory_2" text="Eu ouvi o que você fez com {ENEMY}. E não fui o único aqui na taverna que ouviu." />
+    <string id="LS_L_Victory_3" text="Um homem chegou trazendo notícias sobre {ENEMY}. Ele disse que foi derrotado, e por você." />
+    <string id="LS_L_Tournament_0" text="Eu vi você vencer o torneio em {PLACE}. Ou, pelo menos, ouvi falar sobre isso, de várias pessoas." />
+    <string id="LS_L_Tournament_1" text="Quem venceu o torneio de {PLACE} está bem aqui, na minha frente." />
+    <string id="LS_L_Tournament_2" text="Dizem que ninguém conseguia te alcançar nos torneios em {PLACE}." />
+    <string id="LS_L_Tournament_3" text="Sua vitória no torneio de {PLACE} foi o assunto de todos." />
+    <string id="LS_L_Conquest_0" text="Você capturou {PLACE}. Isso não é algo trivial." />
+    <string id="LS_L_Conquest_1" text="Dizem que a bandeira sobre {PLACE} agora é sua." />
+    <string id="LS_L_Conquest_2" text="Dizem que as muralhas de {PLACE} não resistiram a você." />
+    <string id="LS_L_Conquest_3" text="{PLACE} caiu sob seu comando. As pessoas notam esse tipo de coisa." />
+    <string id="LS_L_Renown_0" text="Ouvi histórias maravilhosas sobre o seu clã." />
+    <string id="LS_L_Renown_1" text="Seu nome é mencionado em todas as tavernas, daqui até a costa." />
+    <string id="LS_L_Renown_2" text="Canções estão sendo compostas sobre o seu clã. A maioria delas, devo dizer, não são muito elogiosas, mas são canções, afinal." />
+    <string id="LS_L_Renown_3" text="As pessoas falam do seu clã com respeito. Algumas, com medo." />
+    <string id="LS_L_Renown_4" text="Até os mercadores conhecem seu nome, e eles se importam apenas com dinheiro." />
+    <string id="LS_L_Equal_0" text="Eu já lutei minhas próprias batalhas. Acho que nos daríamos muito bem lutando juntos." />
+    <string id="LS_L_Equal_1" text="Eu não sou um novato. Eu ficaria ao seu lado, não atrás de você." />
+    <string id="LS_L_Equal_2" text="Acho que nós dois trilhamos caminhos semelhantes. Vamos trilhar este juntos." />
+    <string id="LS_L_Equal_3" text="Eu não preciso de um mestre. Eu gostaria de encontrar um parceiro que realmente valha a pena." />
+    <string id="LS_L_Superior_0" text="Seria uma honra servir sob sua liderança." />
+    <string id="LS_L_Superior_1" text="Eu sei o meu lugar, e gostaria que ele fosse ao seu lado." />
+    <string id="LS_L_Superior_2" text="Servir alguém como você seria a oportunidade que eu precisava para prosperar." />
+    <string id="LS_L_Superior_3" text="Dê-me um lugar entre o seu povo e eu provarei o meu valor." />
+    <string id="LS_L_Ticket_0" text="Estou nesta cidade há tempo demais. Você parece ser a minha saída daqui." />
+    <string id="LS_L_Ticket_1" text="Não importa para onde você esteja indo, certamente será mais interessante do que ficar aqui." />
+    <string id="LS_L_Ticket_2" text="Eu quero conhecer o mundo, e você parece ter visto tudo o que ele tem a oferecer." />
+    <string id="LS_L_Ticket_3" text="Histórias sempre o acompanham. Gostaria de estar presente em algumas delas." />
+    <string id="LS_L_Promise_0" text="Posso me juntar a vocês? Prometo que não vou atrapalhar." />
+    <string id="LS_L_Promise_1" text="Leve-me com você. Não cobro nada por isso." />
+    <string id="LS_L_Promise_2" text="Deixe-me ir com você. Você não vai se arrepender." />
+    <string id="LS_L_Promise_3" text="Eu gostaria de me juntar a vocês, se for possível. Não preciso de pagamento." />
+    <string id="LS_L_Promise_4" text="Vocês têm espaço para mais um? Eu posso ajudar em troca de abrigo." />
+    <string id="LS_L_Promise_5" text="Diga a palavra e eu sou seu. Não peço nada além de um lugar." />
+    <string id="LS_L_SoldierDeed_0" text="{?PLAYER.GENDER}Nós derrotamos {ENEMY}, minha senhora{?}Senhor, nós derrotamos {ENEMY}{\?}. Os soldados não param de falar sobre isso." />
+    <string id="LS_L_SoldierDeed_1" text="Depois do {ENEMY}, eu o seguiria até por uma muralha." />
+    <string id="LS_L_SoldierDeed_2" text="Ainda sinto os efeitos da luta com {ENEMY}. Mas valeu a pena, no fim das contas." />
+    <string id="LS_L_SoldierDeed_3" text="Eu {?PLAYER.GENDER}a vi nos torneios em {PLACE}, minha senhora{?}o vi nos torneios em {PLACE}, senhor{\?}. Metade da companhia apostou em você. A metade mais inteligente." />
+    <string id="LS_L_SoldierDeed_4" text="Vitória no torneio de {PLACE}! Os homens têm orgulho de marchar atrás de você." />
+    <string id="LS_L_SoldierDeed_5" text="{PLACE} agora é nossa. Nunca pensei que chegaria o dia em que eu estaria em pé nessas muralhas." />
+    <string id="LS_L_SoldierDeed_6" text="É difícil acreditar que conquistamos {PLACE}. Não paro de olhar para a bandeira." />
+    <string id="LS_Talk_Greeting_6" text="Sou {?PLAYER.GENDER}{NAME}, minha senhora. A senhora{?}o {NAME}, senhor. O senhor{\?} trouxe algum pão?" />
+    <string id="LS_Talk_Greeting_6_1" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}. Meu nome é {NAME}. Peço desculpas pelo barulho. É o meu estômago." />
+    <string id="LS_Talk_Greeting_6_2" text="Eu sou {NAME}. Se isso se refere ao jantar, {?PLAYER.GENDER}minha senhora{?}senhor{\?}, estou ouvindo." />
+    <string id="LS_Talk_Greeting_6_3" text="Sou {NAME}, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Eu ficaria mais ereto se tivesse comido." />
+    <string id="LS_Talk_Greeting_6_4" text="Sou {?PLAYER.GENDER}{NAME}, minha senhora{?}o {NAME}, senhor{\?}. Estamos todos um pouco tensos hoje. Falta comida, e os ânimos estão exaltados." />
+    <string id="LS_Talk_Arm_0" text="Dizem que, quando as linhas se encontram, só se vê ombros e pés." />
+    <string id="LS_Talk_Arm_0_1" text="Me colocaram na linha de frente, no meio, onde os soldados mais experientes podem me agarrar pelo colarinho." />
+    <string id="LS_Talk_Arm_0_2" text="Dizem que, no combate a pé, o segredo é não ser o primeiro a recuar." />
+    <string id="LS_Talk_Arm_0_3" text="Eu vou avançando, {?PLAYER.GENDER}senhora{?}senhor{\?}. Isso lhe dá tempo para pensar. Tempo demais." />
+    <string id="LS_Talk_Arm_0_4" text="Nós treinamos incessantemente para fechar a distância, até que minhas pernas começam a tremer." />
+    <string id="LS_Talk_Arm_1" text="Na confusão da batalha, mal se consegue levantar os braços, quanto mais derrubar alguém." />
+    <string id="LS_Talk_Arm_1_1" text="Eu avanço, eles empurram de volta. É basicamente isso, quando se luta a pé." />
+    <string id="LS_Talk_Arm_1_2" text="Sempre tem alguém à minha esquerda que chega primeiro." />
+    <string id="LS_Talk_Arm_1_3" text="Eu ataco, eles se movem. Eu vou aprender." />
+    <string id="LS_Talk_Arm_1_4" text="A pé, você vê a parte de trás de um capacete e o branco dos olhos de um homem." />
+    <string id="LS_Talk_Arm_2" text="É um combate corpo a corpo, a pé. Você sente o cheiro deles antes mesmo de alcançá-los." />
+    <string id="LS_Talk_Arm_2_1" text="Mantenha-se perto de quem está ao seu lado, e que ele se mantenha perto de você. É tudo o que eu sei." />
+    <string id="LS_Talk_Arm_2_2" text="A pé, quem ainda tem fôlego é quem vence." />
+    <string id="LS_Talk_Arm_2_3" text="Os cavaleiros recebem as canções. Nós, a pé, recebemos o chão." />
+    <string id="LS_Talk_Arm_2_4" text="Quando eles atacam, você planta os pés no chão e se inclina. Depois disso, tudo depende da sorte e do barulho." />
+    <string id="LS_Talk_Arm_3" text="Nos campos de treino, eu acerto o que miro. Nos campos de treino, os alvos não se movem." />
+    <string id="LS_Talk_Arm_3_1" text="Dizem para expirar e, em seguida, atirar. Mas eu geralmente esqueço de respirar." />
+    <string id="LS_Talk_Arm_3_2" text="Vou ficar posicionado atrás da linha e atirar por cima dela. Espero, sinceramente, não acertar a própria linha." />
+    <string id="LS_Talk_Arm_3_3" text="Tenho praticado minha pontaria. O sargento parou de se abaixar." />
+    <string id="LS_Talk_Arm_3_4" text="Agora, eu calculo a distância de tudo contando passos. Acredito que aquela árvore esteja a cerca de oitenta passos de distância." />
+    <string id="LS_Talk_Arm_4" text="Eu atiro, eles se movem." />
+    <string id="LS_Talk_Arm_4_1" text="Eu já atirei muitas vezes perto de pessoas, {?PLAYER.GENDER}senhora{?}senhor{\?}. Muito perto." />
+    <string id="LS_Talk_Arm_4_2" text="Com todo mundo atirando ao mesmo tempo, como saber qual tiro foi o meu? Infelizmente, não tenho como saber." />
+    <string id="LS_Talk_Arm_4_3" text="Eu atiro muito cedo. Todos fazem isso, me dizem, quando o chão começa a tremer." />
+    <string id="LS_Talk_Arm_4_4" text="O vento levou a maioria das minhas flechas. Culpo o vento." />
+    <string id="LS_Talk_Arm_5" text="Você escolhe uma pessoa na multidão, e então ela desaparece. É uma forma estranha de conhecer gente." />
+    <string id="LS_Talk_Arm_5_1" text="De lá de trás, você consegue ver todo o campo de batalha. Algumas vezes, eu preferiria não ver." />
+    <string id="LS_Talk_Arm_5_2" text="Mire onde ele vai, nunca onde ele está. Demorou um tempo para eu entender isso." />
+    <string id="LS_Talk_Arm_5_3" text="É um trabalho silencioso até que eles cheguem até nós. Mas, a partir daí, tudo muda." />
+    <string id="LS_Talk_Arm_5_4" text="Com {?PLAYER.GENDER}um pouco de terreno elevado e uma boa visão, senhora, eu mostrarei do que sou capaz e merecerei{?}licença, senhor, preciso de uma posição um pouco mais elevada e com boa visibilidade. Assim, poderei cumprir meu dever e justificar{\?} meu pagamento." />
+    <string id="LS_Talk_Arm_6" text="Meu cavalo tem mais juízo do que eu. Vou deixar o primeiro ataque para ele." />
+    <string id="LS_Talk_Arm_6_1" text="Eu consigo cavalgar o dia todo. Mas, dizem, atacar alguém montado é outra coisa." />
+    <string id="LS_Talk_Arm_6_2" text="Nós treinamos a investida sempre que podemos. O difícil é conseguir parar." />
+    <string id="LS_Talk_Arm_6_3" text="Para ser sincero, me preocupo mais com o cavalo do que comigo mesmo." />
+    <string id="LS_Talk_Arm_6_4" text="Dizem para eu manter os calcanhares baixos e não olhar para o chão." />
+    <string id="LS_Talk_Arm_7" text="Em um galope, você tem apenas uma chance de atingir um inimigo, e logo estará passando por ele." />
+    <string id="LS_Talk_Arm_7_1" text="Eu já passei por entre eles e não toquei em ninguém. Meu cavalo derrubou mais pessoas do que eu." />
+    <string id="LS_Talk_Arm_7_2" text="Quando consigo virar o cavalo, os outros já fizeram o trabalho." />
+    <string id="LS_Talk_Arm_7_3" text="Eu chego muito rápido, {?PLAYER.GENDER}senhora{?}senhor{\?}. O cavalo gosta disso. Mas a minha mira, não." />
+    <string id="LS_Talk_Arm_7_4" text="Eu permaneci montado. Isso já vale alguma coisa." />
+    <string id="LS_Talk_Arm_8" text="Atacem, avancem a cavalo, virem, repitam. Nunca parem no meio. É aí que os cavaleiros morrem." />
+    <string id="LS_Talk_Arm_8_1" text="O chão treme e eles sabem que estamos chegando. Metade da batalha já está ganha com isso." />
+    <string id="LS_Talk_Arm_8_2" text="Meu cavalo faz metade do trabalho. Eu só preciso indicar o caminho." />
+    <string id="LS_Talk_Arm_8_3" text="Preciso de um terreno plano e seco, {?PLAYER.GENDER}senhora{?}senhor{\?}. O barro já matou mais cavaleiros do que qualquer inimigo." />
+    <string id="LS_Talk_Arm_8_4" text="Em um galope, você não ouve muito. Apenas o som dos cascos e a sua própria respiração." />
+    <string id="LS_Talk_Arm_9" text="Dizem que se deve montar e atirar ao mesmo tempo, como se um homem tivesse quatro braços." />
+    <string id="LS_Talk_Arm_9_1" text="Eu sei montar e sei atirar. Ainda preciso aprimorar a combinação de ambas as habilidades." />
+    <string id="LS_Talk_Arm_9_2" text="Meu cavalo detesta os treinos de combate. Acho que cheguei a encostar a lança na orelha dele uma vez." />
+    <string id="LS_Talk_Arm_9_3" text="Dizem que nós cavalgamos perto, atiramos e corremos. A parte de correr, eu já dominei." />
+    <string id="LS_Talk_Arm_9_4" text="Você atira quando todos os quatro cascos estão no ar. Eu ainda estou contando os cascos." />
+    <string id="LS_Talk_Arm_10" text="Tudo está em movimento, {?PLAYER.GENDER}senhora. Eu, o cavalo, eles. Meus disparos vão{?}senhor. Eu, o cavalo, eles. Meus tiros vão parar{\?} em algum lugar no meio disso tudo." />
+    <string id="LS_Talk_Arm_10_1" text="Eu já persigui homens por todo o campo de batalha, mas só consegui assustá-los." />
+    <string id="LS_Talk_Arm_10_2" text="Eu atiro bem quando estou parado. Mas o cavalo nunca ficou parado sequer uma vez." />
+    <string id="LS_Talk_Arm_10_3" text="Nós os mantivemos girando em círculos. Mas foram outros que os derrubaram." />
+    <string id="LS_Talk_Arm_10_4" text="Durante metade da batalha, fico procurando espaço para manobrar." />
+    <string id="LS_Talk_Arm_11" text="Eles nos perseguem, nós corremos, e atiramos enquanto corremos. Eles nunca aprendem." />
+    <string id="LS_Talk_Arm_11_1" text="Mantenha-se sempre fora do alcance e provoque-os. Homens irritados criam brechas." />
+    <string id="LS_Talk_Arm_11_2" text="Tudo se resume ao cavalo. O meu mantém o equilíbrio, e eu cuido do resto." />
+    <string id="LS_Talk_Arm_11_3" text="A pior coisa são as árvores, {?PLAYER.GENDER}senhora. Dêem-me um terreno aberto e{?}senhor. Prefiro campos abertos, e então{\?} ninguém nos tocará." />
+    <string id="LS_Talk_Arm_11_4" text="Deixo que os soldados a pé os imobilizem. Então, eu vou contornando por trás." />
+    <string id="LS_Talk_Camp_0" text="O equipamento completo pesa o dobro quando se está com o estômago vazio." />
+    <string id="LS_Talk_Camp_0_1" text="Aqueles que estão a pé sentem primeiro, nas pernas." />
+    <string id="LS_Talk_Camp_0_2" text="Eu daria metade do meu equipamento por um pão, e ficaria mais leve por isso." />
+    <string id="LS_Talk_Camp_0_3" text="É impossível manter a posição quando os joelhos tremem de fome." />
+    <string id="LS_Talk_Camp_1" text="É um dia longo, em que ficamos de pé o tempo todo e ninguém fala." />
+    <string id="LS_Talk_Camp_1_1" text="Nós, que andamos, estamos lentos. O senhor deve ter notado." />
+    <string id="LS_Talk_Camp_1_2" text="Meus pés já não aguentam mais, e meu coração também está cansado." />
+    <string id="LS_Talk_Camp_1_3" text="Quando os soldados de infantaria pararem de reclamar, {?PLAYER.GENDER}senhora{?}senhor{\?}, aí é que devemos nos preocupar." />
+    <string id="LS_Talk_Camp_2" text="Meus pés ficaram duros como cascos, e eu me orgulho disso." />
+    <string id="LS_Talk_Camp_2_1" text="O sargento está nos mantendo em formação e metade de nós até gosta disso." />
+    <string id="LS_Talk_Camp_2_2" text="Tenho homens bons ao meu lado, em ambos os flancos. É tudo o que um soldado precisa." />
+    <string id="LS_Talk_Camp_2_3" text="Encontrei botas que me servem. Lutar contra o mundo inteiro por essas botas seria um prazer." />
+    <string id="LS_Talk_Camp_3" text="As minhas mãos tremem quando não como, e mãos que tremem não conseguem mirar com precisão." />
+    <string id="LS_Talk_Camp_3_1" text="Esta manhã, tentei caçar uma lebre. Errei o tiro, e desde então não consigo pensar em mais nada." />
+    <string id="LS_Talk_Camp_3_2" text="A fome se reflete nos seus olhos. Agora, eu fico com os olhos semicerrados, observando tudo." />
+    <string id="LS_Talk_Camp_3_3" text="Os arqueiros foram enviados para procurar animais. Nós encontramos um corvo." />
+    <string id="LS_Talk_Camp_4" text="Eu fico aqui, verificando meu equipamento, repetidamente. É melhor do que pensar." />
+    <string id="LS_Talk_Camp_4_1" text="Ultimamente, não consigo me concentrar em um alvo." />
+    <string id="LS_Talk_Camp_4_2" text="Ultimamente, nós, arqueiros, estamos mais reservados. Poucas pessoas têm algo a dizer." />
+    <string id="LS_Talk_Camp_4_3" text="Minha mira falha quando meu coração não está naquilo, e neste momento, não está." />
+    <string id="LS_Talk_Camp_5" text="Minhas mãos estão firmes e meus olhos estão atentos. Um arqueiro não pode pedir nada melhor." />
+    <string id="LS_Talk_Camp_5_1" text="Os arqueiros estão tendo uma competição pela manhã. E eu não estou por último." />
+    <string id="LS_Talk_Camp_5_2" text="Meu equipamento está limpo e pronto. Você se surpreenderia com o quanto isso me conforta." />
+    <string id="LS_Talk_Camp_5_3" text="Estou dormindo bem e minha visão está perfeita. É tudo o que é preciso para um bom arqueiro." />
+    <string id="LS_Talk_Camp_6" text="Ofereci a última maçã que tinha ao meu cavalo. Ele ainda me olhava como se eu tivesse roubado algo dele." />
+    <string id="LS_Talk_Camp_6_1" text="Os cavalos, pelo menos, encontram grama. Comecei a sentir inveja deles." />
+    <string id="LS_Talk_Camp_6_2" text="Alguns dos outros {?PLAYER.GENDER}estão olhando para o meu cavalo de um jeito que não me agrada, minha senhora{?}soldados estão olhando para o meu cavalo de um jeito que não me agrada, senhor{\?}." />
+    <string id="LS_Talk_Camp_6_3" text="Um cavaleiro faminto sente-se mal na sela, e o cavalo percebe isso." />
+    <string id="LS_Talk_Camp_7" text="Meu cavalo está cabisbaixo. Eles estão nos roubando." />
+    <string id="LS_Talk_Camp_7_1" text="Ultimamente, tenho conversado mais com o cavalo do que com os homens." />
+    <string id="LS_Talk_Camp_7_2" text="Eu o escovo duas vezes por dia, só para ter a certeza de que algo está sendo feito corretamente." />
+    <string id="LS_Talk_Camp_7_3" text="Eu me peguei olhando para a estrada, e tenho um cavalo rápido. Estou apenas sendo sincero." />
+    <string id="LS_Talk_Camp_8" text="Meu cavalo está em perfeito estado e eu também, e isso é o que importa." />
+    <string id="LS_Talk_Camp_8_1" text="Novas botas para o cavalo, palha seca, um pouco de sol. É uma vida boa." />
+    <string id="LS_Talk_Camp_8_2" text="Ele está se alimentando bem e chutando os outros. É um cavalo contente." />
+    <string id="LS_Talk_Camp_8_3" text="Eu o levei a galope esta manhã, sem motivo algum." />
+    <string id="LS_Talk_Camp_9" text="É difícil montar a cavalo e mirar em algo quando a fome aperta." />
+    <string id="LS_Talk_Camp_9_1" text="Saímos para a caçada, mas voltamos com um cavalo cansado e mais nada." />
+    <string id="LS_Talk_Camp_9_2" text="O cavalo come grama. E eu fico aqui para vê-lo comer." />
+    <string id="LS_Talk_Camp_9_3" text="Atirei em um pássaro enquanto estava montado. O pássaro está bem. Eu, não." />
+    <string id="LS_Talk_Camp_10" text="Às noites, saio sozinho para cavalgar. É mais fácil do que ficar acampado." />
+    <string id="LS_Talk_Camp_10_1" text="O cavalo sente quando estou tenso, através dos meus joelhos, e então ele não consegue correr em linha reta." />
+    <string id="LS_Talk_Camp_10_2" text="Costumávamos competir, nós, os cavaleiros. Faz tempo que ninguém pergunta sobre isso." />
+    <string id="LS_Talk_Camp_10_3" text="Eu cuido do cavalo e dos meus equipamentos, e mantenho a discrição." />
+    <string id="LS_Talk_Camp_11" text="O cavalo está descansado e minha pontaria está boa. Encontre alguém para eu importunar." />
+    <string id="LS_Talk_Camp_11_1" text="Corremos esta manhã, e eu acertei o alvo em trote. Pergunte a qualquer um." />
+    <string id="LS_Talk_Camp_11_2" text="{?PLAYER.GENDER}Uma montaria forte e uma mão firme, minha senhora. Hoje, eu tenho ambas{?}Um cavalo forte e uma mão firme, senhor. Hoje, eu tenho os dois{\?}." />
+    <string id="LS_Talk_Camp_11_3" text="Eu poderia cavalgar daqui até o mar e atirar nas gaivotas quando chegasse lá." />
+    <string id="LS_Talk_Food_0" text="Eles notaram que as reservas estão diminuindo. Acho que faltam mais alguns dias." />
+    <string id="LS_Talk_Food_0_1" text="Eles estão contando os sacos também. Já está quase tudo pronto." />
+    <string id="LS_Talk_Food_0_2" text="O cozinheiro está calculando as porções agora. Ninguém ainda disse isso em voz alta." />
+    <string id="LS_Talk_Food_0_3" text="{?PLAYER.GENDER}Senhora, em breve precisaremos comprar comida. O cozinheiro me disse isso pessoalmente{?}Senhor, em breve precisaremos comprar comida. O próprio cozinheiro me disse isso{\?}." />
+    <string id="LS_Talk_Food_1" text="Há comida suficiente, embora seja sempre a mesma coisa todas as noites." />
+    <string id="LS_Talk_Food_1_1" text="A comida te sustenta. Ninguém espera que ela faça mais do que isso." />
+    <string id="LS_Talk_Food_1_2" text="O cozinheiro diz que variedade é um luxo para os nobres. Os soldados fazem comentários sobre o cozinheiro." />
+    <string id="LS_Talk_Food_1_3" text="Eles gostariam de {?PLAYER.GENDER}experimentar algo diferente na refeição, minha senhora. Qualquer coisa serve{?}algo diferente na refeição, senhor. Qualquer coisa serviria{\?}." />
+    <string id="LS_Talk_Food_2" text="E a comida é boa. Quase todas as noites, temos algo diferente no prato." />
+    <string id="LS_Talk_Food_2_1" text="Eles até começaram a elogiar o cozinheiro. Ele nem sabe o que fazer com tanta atenção." />
+    <string id="LS_Talk_Food_2_2" text="Não ouvi ninguém reclamar do jantar, e eu estive prestando atenção." />
+    <string id="LS_Talk_Food_2_3" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}, nós comemos melhor do que em algumas cidades. Os homens sabem a quem agradecer." />
+    <string id="LS_Talk_Food_3" text="Eles estão alimentados, e ninguém tem nada a reclamar do cozinheiro." />
+    <string id="LS_Talk_Food_3_1" text="A comida é razoável, então eles tiveram que encontrar outras coisas para reclamar." />
+    <string id="LS_Talk_Food_3_2" text="Eles comem e não reclamam. Isso é quase um elogio." />
+    <string id="LS_Talk_Food_3_3" text="Ninguém vai dormir com fome, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Isso ajuda a manter a calma." />
+    <string id="LS_Talk_Mood_0" text="E seus corações estão tão vazios quanto suas barrigas. Tenha cuidado, {?PLAYER.GENDER}senhora{?}senhor{\?}." />
+    <string id="LS_Talk_Mood_0_1" text="Tenho ouvido falar que alguns planejam escapar durante a noite." />
+    <string id="LS_Talk_Mood_0_2" text="Ninguém está brincando com isso. É assim que eu sei que a situação é grave." />
+    <string id="LS_Talk_Mood_0_3" text="Eles já não têm mais paciência para suportar a fome." />
+    <string id="LS_Talk_Mood_1" text="Eles aguentarão por um tempo. Mas não para sempre." />
+    <string id="LS_Talk_Mood_1_1" text="Eles reclamam, mas ainda estão em seus postos." />
+    <string id="LS_Talk_Mood_1_2" text="A situação ainda não se tornou crítica. Eu cuidaria disso antes que chegasse a esse ponto." />
+    <string id="LS_Talk_Mood_1_3" text="A maioria deles acha que você tem um plano. Eu disse que tem." />
+    <string id="LS_Talk_Mood_2" text="Eles estão reagindo bem, posso dizer isso. Eles confiam em você." />
+    <string id="LS_Talk_Mood_2_1" text="Ainda assim, eles fazem piadas sobre isso. Bons homens." />
+    <string id="LS_Talk_Mood_2_2" text="Qualquer outro comandante já teria perdido metade deles até agora. Mas eles estão resistindo." />
+    <string id="LS_Talk_Mood_2_3" text="Dizem que preferem passar fome ao seu lado do que comer com outro qualquer." />
+    <string id="LS_Talk_World_0" text="Eu ainda vi muito pouco disso." />
+    <string id="LS_Talk_World_0_1" text="Para ser sincero, eu esperava que já houvesse mais disso até agora." />
+    <string id="LS_Talk_World_0_2" text="Até agora, o mundo parece muito parecido com nosso lar, só que com mais lama." />
+    <string id="LS_Talk_World_0_3" text="Ainda não aconteceu muito. Posso esperar." />
+    <string id="LS_Talk_World_1" text="Já vi um pouco. Gostaria de ver o restante." />
+    <string id="LS_Talk_World_1_1" text="E estou conseguindo o que vim buscar, um trecho de estrada de cada vez." />
+    <string id="LS_Talk_World_1_2" text="Cada caminho é novo para mim, e isso me alegra." />
+    <string id="LS_Talk_World_1_3" text="É maior do que eu imaginava, e nós só vimos uma pequena parte." />
+    <string id="LS_Talk_World_2" text="E eu sim. Já perdi a conta de quantas estradas percorri." />
+    <string id="LS_Talk_World_2_1" text="{?PLAYER.GENDER}Vossa Senhoria{?}Senhor, o senhor{\?} cumpriu sua parte. Eu vi coisas que não posso descrever." />
+    <string id="LS_Talk_World_2_2" text="Nós percorremos um longo caminho, e eu não recuaria um passo." />
+    <string id="LS_Talk_World_2_3" text="Ninguém em casa vai acreditar em metade do que aconteceu." />
+    <string id="LS_Talk_Travel_0" text="Ainda não, {?PLAYER.GENDER}minha senhora{?}senhor{\?}. Minhas botas ainda estão limpas." />
+    <string id="LS_Talk_Travel_0_1" text="Muito pouco. Quase não saímos daqui desde que me juntei a vocês." />
+    <string id="LS_Talk_Travel_0_2" text="Um pequeno trecho de estrada, e pouco mais." />
+    <string id="LS_Talk_Travel_0_3" text="Pergunte-me novamente mais tarde. Ainda não há muito o que contar." />
+    <string id="LS_Talk_Travel_0_4" text="Até agora, quase nada. Não me importo." />
+    <string id="LS_Talk_Travel_1" text="Uma quantia considerável, para alguém como eu." />
+    <string id="LS_Talk_Travel_1_1" text="O suficiente para desgastar um par de botas." />
+    <string id="LS_Talk_Travel_1_2" text="Mais do que eu esperava. Estou tentando me lembrar dos nomes." />
+    <string id="LS_Talk_Travel_1_3" text="Existem algumas estradas boas, mas também algumas ruins. A maioria delas é ruim." />
+    <string id="LS_Talk_Travel_1_4" text="Algumas partes da estrada eu percorrer novamente, e outras, não." />
+    <string id="LS_Talk_Travel_2" text="{?PLAYER.GENDER}Senhora{?}Senhor{\?}, são mais cidades do que consigo manter em ordem. As cidades se confundem umas com as outras." />
+    <string id="LS_Talk_Travel_2_1" text="Perdi a conta de quantas estradas percorremos. Meus pés, no entanto, não." />
+    <string id="LS_Talk_Travel_2_2" text="Eu conseguiria desenhar um mapa de cor, se soubesse desenhar." />
+    <string id="LS_Talk_Travel_2_3" text="Parece que a metade de Calradia está assim, e a maior parte sob a chuva." />
+    <string id="LS_Talk_Travel_2_4" text="Nós nunca ficamos em lugar nenhum por muito tempo, não é? Acabei gostando daqui." />
+    <string id="LS_Talk_Travel_3" text="Nunca contei, {?PLAYER.GENDER}senhora{?}senhor{\?}. Eu sigo onde a companhia vai." />
+    <string id="LS_Talk_Travel_3_1" text="Eu não faço contas. Um dia de viagem, e depois o próximo." />
+    <string id="LS_Talk_Travel_3_2" text="Não sei dizer. Nunca fui bom com mapas." />
+    <string id="LS_Talk_Travel_3_3" text="Normalmente, eu observo o caminho à minha frente." />
+    <string id="LS_Talk_Travel_3_4" text="Você sabe melhor do que eu. A escolha do caminho é sua." />
+    <string id="LS_Talk_Been_0" text="Eu fui a {WHERE} com a companhia, e esta é a lista." />
+    <string id="LS_Talk_Been_0_1" text="{WHERE} é o único lugar que consigo mencionar." />
+    <string id="LS_Talk_Been_0_2" text="Eu vi {WHERE}. Foi algo impressionante." />
+    <string id="LS_Talk_Been_0_3" text="Nós fomos a {WHERE}. Eu me lembro bem disso." />
+    <string id="LS_Talk_Been_1" text="Recentemente, a companhia esteve em {WHERE}." />
+    <string id="LS_Talk_Been_1_1" text="Lembro-me mais de {WHERE}, mas fomos para lá por último." />
+    <string id="LS_Talk_Been_1_2" text="Os últimos lugares que visitamos juntos foram {WHERE}." />
+    <string id="LS_Talk_Been_1_3" text="Mais recentemente, fomos a {WHERE}." />
+    <string id="LS_Talk_HomeSeen_0" text="Estivemos lá desde que entrei no serviço. Parecia menor." />
+    <string id="LS_Talk_HomeSeen_0_1" text="Eu estava ali, com a tropa, sabe? Mantive o capuz cobrindo meu rosto." />
+    <string id="LS_Talk_HomeSeen_0_2" text="Quando paramos ali, um vizinho mais velho perguntou se eu estava se alimentando adequadamente." />
+    <string id="LS_Talk_HomeSeen_0_3" text="Foi estranho ver aquele lugar novamente, com a companhia ao meu redor." />
+    <string id="LS_Talk_HomeSeen_0_4" text="Foi estranho entrar ali como soldado, quando passamos por ali." />
+    <string id="LS_Talk_Ask_Road" text="Quantas partes do país você já viu conosco?" />
+    <string id="LS_Talk_And" text="{FIRST} e {LAST}" />
+    <string id="LS_Talk_Comma" text="{FIRST}, {LAST}" />
+    <string id="LS_Talk_Shared_0" text="Ainda não lutamos lado a lado, {?PLAYER.GENDER}minha senhora{?}meu senhor{\?}. Nossa jornada tem sido tranquila até agora." />
+    <string id="LS_Talk_Shared_0_1" text="Ainda não {?PLAYER.GENDER}tivemos um confronto, minha senhora. Pergunte-me novamente quando tivermos lutado lado a lado{?}tive o prazer de lutar ao seu lado, meu senhor. Pergunte-me novamente quando tivermos lutado juntos{\?}." />
+    <string id="LS_Talk_Shared_0_2" text="Compartilhamos o caminho, não uma batalha. Isso logo mudará." />
+    <string id="LS_Talk_Shared_1" text="Já travamos uma batalha juntos. Lembro-me de cada momento." />
+    <string id="LS_Talk_Shared_1_1" text="Já lutamos juntos uma vez. Uma única vez é suficiente para conhecer um comandante." />
+    <string id="LS_Talk_Shared_1_2" text="Foi só uma batalha contra você até agora, e eu não a esqueci." />
+    <string id="LS_Talk_Shared_2" text="Agora, {BATTLES} batalhas ao meu lado. Cada uma delas me ensinou algo sobre como você luta." />
+    <string id="LS_Talk_Shared_2_1" text="Conto {BATTLES} batalhas travadas com você. Não é um número ruim, considerando o tempo que tivemos juntos." />
+    <string id="LS_Talk_Shared_2_2" text="Lutei ao seu lado em {BATTLES} batalhas, e ainda estou aqui para contar a história." />
+    <string id="LS_Talk_Shared_3" text="{BATTLES} batalhas travadas juntos. Já não penso mais nelas como sendo suas ou minhas. Elas são nossas." />
+    <string id="LS_Talk_Shared_3_1" text="{BATTLES} batalhas ao seu lado. Poucos podem dizer o mesmo." />
+    <string id="LS_Talk_Shared_3_2" text="Eu estive ao seu lado em {BATTLES} batalhas. Não trocaria nenhuma delas por nada." />
+    <string id="LS_Talk_SharedKills_0" text="Ainda não derrotei nenhum inimigo ao seu lado." />
+    <string id="LS_Talk_SharedKills_0_1" text="Até agora, ninguém me cativou como você, devo admitir." />
+    <string id="LS_Talk_SharedKills_0_2" text="Ainda não tirei a vida de ninguém além de você." />
+    <string id="LS_Talk_SharedKills_1" text="Um inimigo caiu sob minha mão, ao seu lado." />
+    <string id="LS_Talk_SharedKills_1_1" text="Eu tirei uma vida ao seu lado. Lembro-me do rosto." />
+    <string id="LS_Talk_SharedKills_1_2" text="Um inimigo caiu perto de mim, ao seu lado." />
+    <string id="LS_Talk_SharedKills_2" text="{KILLS} Meus inimigos caíram sob meus pés, ao seu lado." />
+    <string id="LS_Talk_SharedKills_2_1" text="Eu eliminei {KILLS} inimigos, além daqueles que estavam perto de você." />
+    <string id="LS_Talk_SharedKills_2_2" text="{KILLS} dos inimigos não se levantaram após me enfrentarem." />
+    <string id="LS_Talk_SharedKills_3" text="{KILLS} Meus inimigos caíram sob minhas mãos, ao seu lado. Eu mantenho a contagem para não esquecer nenhum deles." />
+    <string id="LS_Talk_SharedKills_3_1" text="Eu eliminei {KILLS} inimigos, além de você. Mais do que eu gostaria de pensar." />
+    <string id="LS_Talk_SharedKills_3_2" text="{KILLS} Parte da responsabilidade pelo que aconteceu com o inimigo recai sobre mim, e isso me afeta, especialmente em algumas noites. O número de vítimas me perturba." />
+    <string id="LS_Talk_SharedSince_0" text="Desde que comecei a registrar:" />
+    <string id="LS_Talk_SharedSince_0_1" text="Eu só comecei a contar recentemente, então considere isso como parte da história:" />
+    <string id="LS_Court_Open" text="Ultimamente, tenho pensado em você com mais frequência do que um comandante deveria." />
+    <string id="LS_Court_Reply" text="Eu esperava que você dissesse isso. Então, vamos nos conhecer melhor." />
+    <string id="LS_Court_Wed" text="Então, não há mais ninguém a quem perguntar. Vamos nos casar." />
+    <string id="LS_S_Marry" text="Promoção de soldados por Marry" />
+    <string id="LS_S_Marry_H" text="Um soldado que você escolheu como companheiro pode ser cortejado e se casar através das opções de diálogo de relacionamento do jogo, assim como um nobre ou nobre. Casamentos entre pessoas do mesmo sexo ou com múltiplas pessoas exigem um mod que permita essa funcionalidade. Desativado: eles não podem se casar. Padrão: ativado." />
+    <string id="LS_S_Travels" text="Pergunte sobre viagens em conjunto" />
+    <string id="LS_S_Travels_H" text="Você pode perguntar a um companheiro, ou a um nobre ou nobre dama que lutou ao seu lado, sobre suas viagens juntos. Eles contarão quantas batalhas lutaram ao seu lado e quantos inimigos derrotaram. Padrão: ativado." />
+    <string id="LS_Shared_Ask" text="Conte-me sobre nossas viagens juntos." />
+  </strings>
+</base>

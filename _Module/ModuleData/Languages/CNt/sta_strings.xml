@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="繁體中文" />
+  </tags>
+  <strings>
+    <string id="LS_Fam_Child" text="我很榮幸能稱你為我的{?COMPANION.GENDER}女兒{?}兒子{\?}。" />
+    <string id="LS_Fam_ChildOk" text="那麼，我就是您的了，而且我對此感到非常高興。" />
+    <string id="LS_Fam_Clan" text="我希望你能建立一個屬於你自己的家族，並在我的旗幟下效忠。" />
+    <string id="LS_Fam_ClanOk" text="我絕不會讓你失望。" />
+    <string id="LS_Fam_Sib" text="從今天起，你就是我的{?COMPANION.GENDER}姐妹{?}兄弟{\?}。" />
+    <string id="LS_Fam_SibOk" text="我們是家人。" />
+    <string id="LS_Join_No" text="現在不行。" />
+    <string id="LS_Join_Yes" text="歡迎加入。" />
+    <string id="LS_Offer_Busy" text="我們剛剛才談過價錢。下次再說吧。" />
+    <string id="LS_Promote_Body" text="{NAME} 曾為您參與過{BATTLES}場戰鬥，並奪取了{KILLS}條生命。 您想將 {NAME} 設為您的同伴嗎？" />
+    <string id="LS_Promote_Title" text="晉升" />
+    <string id="LS_Promoted_NoStory" text="您認識我，{?PLAYER.GENDER}夫人{?}大人{\?}。在您提拔我之前，我曾是您麾下的一名士兵。" />
+    <string id="LS_Promoted_Story" text="您認識我，{?PLAYER.GENDER}夫人{?}大人{\?}。在您提拔我之前，我曾是您麾下的一名士兵。{STORY}" />
+    <string id="LS_Reason_0" text="薪水優渥" />
+    <string id="LS_Reason_1" text="一筆未償還的債務" />
+    <string id="LS_Reason_2" text="因為有兄弟姐妹參戰" />
+    <string id="LS_Reason_3" text="因被掠奪者奪走家產" />
+    <string id="LS_Reason_4" text="渴望探索世界" />
+    <string id="LS_Reason_5" text="食物短缺" />
+    <string id="LS_Reason_6" text="為了履行對領主的義務" />
+    <string id="LS_Reason_7" text="家庭糾紛" />
+    <string id="LS_Reason_8" text="渴望有一天能買下農場" />
+    <string id="LS_Reason_9" text="無家可歸" />
+    <string id="LS_Record" text="擊殺敵人數：{KILLS}人，參與戰鬥次數：{BATTLES}次，受傷次數：{WOUNDS}次。" />
+    <string id="LS_Record_More" text="還有{COUNT}名士兵。" />
+    <string id="LS_Story" text="原職業：{TRADE}。 籍貫：{PLACE}。 成為士兵的原因：{REASON}。" />
+    <string id="LS_Story_NoPlace" text="先前職業：{TRADE}。 成為士兵的原因：{REASON}。" />
+    <string id="LS_Talk_Bye" text="繼續前進，士兵。" />
+    <string id="LS_Talk_Greeting_0" text="{?PLAYER.GENDER}女士！我是{NAME}，女士{?}大人！我叫{NAME}{\?}。我還沒經歷過真正的戰鬥，但只要您需要，我隨時準備好。" />
+    <string id="LS_Talk_Greeting_1" text="我是{NAME}。請問有什麼我可以為您效勞的嗎？" />
+    <string id="LS_Talk_Greeting_2" text="哦。我{?PLAYER.GENDER}叫{NAME}，女士。請問有什麼事嗎{?}是{NAME}，大人。請問有什麼事{\?}？" />
+    <string id="LS_Talk_Greeting_3" text="我是{NAME}！很高興見到您，{?PLAYER.GENDER}女士{?}大人{\?}。士兵們士氣高昂。" />
+    <string id="LS_Talk_Greeting_4" text="大人，我是{NAME}。我還在站著，雖然情況不太好。" />
+    <string id="LS_Talk_Greeting_5" text="我是{NAME}。您需要什麼嗎？ 我比剛加入軍隊時多了幾道傷痕，但我已經在這裡。" />
+    <string id="LS_Talk_Home_0" text="我原本在{PLACE}附近的田地裡工作。每天天還沒亮就起床，一直工作到天黑。 相比之下，行軍對腰背來說，其實更容易一些，您可能會覺得難以置信。" />
+    <string id="LS_Talk_Home_1" text="我曾在{PLACE}附近的丘陵地带放羊。那是一份安靜的工作。你會學會觀察樹木邊緣，以防狼出現。現在，我觀察的是人。" />
+    <string id="LS_Talk_Home_2" text="大人，我曾在{PLACE}的一家鐵匠鋪當學徒。我能通過聲音分辨出好鋼材和劣質鋼材。{?PLAYER.GENDER}大人，我們現在運送的大部分貨物，其鋼材的品質都不太好{?}我們現在攜帶的大部分貨物，聲音聽起來都比較差勁，大人{\?}。" />
+    <string id="LS_Talk_Home_3" text="我原本在{PLACE}靠捕魚為生。即使現在，在潮溼的日子裡，我的手上仍然會聞到魚的味道，我發誓。" />
+    <string id="LS_Talk_Home_4" text="我的家人在{PLACE}經營一家磨坊。因為每個人都需要麵粉，所以大家都認識我們。但在這裡，沒有人認識任何人。" />
+    <string id="LS_Talk_Home_5" text="我以前在{PLACE}往來運送貨物，開著馬車。我對那條道路上的每一處坑洼、每一家客棧都了如指掌。現在這些經驗對我來說，似乎不太有用了。" />
+    <string id="LS_Talk_Home_6" text="我曾在{PLACE}周邊的森林裡狩獵。我可以追踪鹿一天。我寧願追蹤一隻鹿，也不願追蹤一個人。鹿從來不會追蹤你。" />
+    <string id="LS_Talk_Home_7" text="我在{PLACE}做陶器，各式各樣的東西，包括罐子、碗、水壺等等。真是奇怪，從製作東西到破壞東西，這轉變實在太大了。" />
+    <string id="LS_Talk_Home_8" text="我在{PLACE}清理馬厩。我比了解人更了解馬。通常來說，馬比人更友善。" />
+    <string id="LS_Talk_Home_9" text="我曾在{PLACE}附近的森林裡砍伐木材。無論我們在哪裡駐紮，我總會看著那些樹木，想著如果能回去，我最想先做些什麼。" />
+    <string id="LS_Talk_Home_10" text="我曾在{PLACE}的鞣革工廠工作。您最好不要知道那裡的氣味。相比之下，這個營地簡直就像一個花園。" />
+    <string id="LS_Talk_Home_11" text="我曾在{PLACE}從事石工工作，主要建造城牆。現在我走過任何地方，都會下意識地尋找那些做工粗糙的接縫。" />
+    <string id="LS_Talk_Home_12" text="我在{PLACE}釀造啤酒，而且是好啤酒。 營地裡那些粗劣的酒，簡直是對我以前的主人的一種侮辱。" />
+    <string id="LS_Talk_Home_13" text="我曾經在{PLACE}附近負責護送商隊。那時要面對強盜、酷暑和不乾淨的水源。現在的工作內容相同，但與更好的同伴一起，情況會更好。" />
+    <string id="LS_Talk_Home_14" text="{?PLAYER.GENDER}夫人，我曾在{PLACE}乞討過。說出來並不丟人。現在我在這裡有了一個{?}大人，我曾在{PLACE}乞討過。說出來並不丟人。在這裡，我有了{\?}安身之所，而且沒有人會鄙視我。" />
+    <string id="LS_Talk_Home_15" text="我原本是{PLACE}的一名木匠，曾經修繕過鎮上大半的屋頂。即使現在，我看到馬車，仍然會下意識地想去檢查它的接合處。" />
+    <string id="LS_Talk_Why_0" text="坦誠地說，是因為薪水。一個農民一年可能只能看到幾枚硬幣。而在這裡，只要你還活著，每星期都能拿到報酬。" />
+    <string id="LS_Talk_Why_1" text="我欠了不該欠的人的錢。加入軍隊是唯一他無法追蹤我的地方。請不要告訴任何人。" />
+    <string id="LS_Talk_Why_2" text="我的哥哥先參軍的。總有人要看著他，不讓他惹出麻煩。現在還在努力呢。" />
+    <string id="LS_Talk_Why_3" text="那些掠奪者燒毀了我們的家園，奪走了我們的土地、牲畜，所有的一切。 我希望有一天能再次與他們相遇，但這次我會帶著一支隊伍。" />
+    <string id="LS_Talk_Why_4" text="{?PLAYER.GENDER}夫{?}大{\?}人，我只是想看看這個世界。除此之外，並沒有什麼特別的理由。" />
+    <string id="LS_Talk_Why_5" text="{?PLAYER.GENDER}夫{?}大{\?}人，我只是...很餓。原因很簡單。他們說軍隊會給我食物。" />
+    <string id="LS_Talk_Why_6" text="我的家族向一位領主效忠，而我，是他們能派出來的人。所以，我在這裡。" />
+    <string id="LS_Talk_Why_7" text="家裡發生了一些爭執。 有些話一旦說出口，就再也無法收回。 離開，比留下更容易。" />
+    <string id="LS_Talk_Why_8" text="我正在努力存錢。有一天，我會買一塊屬於自己的土地，上面有一個水井，再養幾隻山羊。" />
+    <string id="LS_Talk_Why_9" text="我沒有任何可以回去的地方。這個部隊對我來說，是目前最接近家的存在。" />
+    <string id="LS_Talk_Future_0" text="我大概會把所有的錢都花光吧。我會找個溫暖的床鋪，吃一隻肥美的鵝，而且再也不會有人在黎明時分對我大喊大叫了。" />
+    <string id="LS_Talk_Future_1" text="我將會去一個遙遠的地方，用另一個名字。去一個他從未聽說過的地方。" />
+    <string id="LS_Talk_Future_2" text="我會把我的兄弟安全地帶回家。 之後，我會考慮我自己。" />
+    <string id="LS_Talk_Future_3" text="我一定會奪回屬於我們的東西，然後重新耕種。也許這很愚蠢，但正是這份信念讓我堅持下去。" />
+    <string id="LS_Talk_Future_4" text="我想我會繼續走下去。總會有另一條道路。也許我會把一些經歷記錄下來，如果我能學會識字的話。" />
+    <string id="LS_Talk_Future_5" text="我再也不會捱餓了。{?PLAYER.GENDER}這是我全部的計劃，女士{?} 先生，這就是我的計劃{\?}。" />
+    <string id="LS_Talk_Future_6" text="我會完成我的服役，然後昂首闊步地回家。這對我來說已經足夠了。" />
+    <string id="LS_Talk_Future_7" text="我打算回家，盡力彌補過往的錯誤，如果他們願意接受我的話。或者，我可能會發現他們根本不願原諒我。" />
+    <string id="LS_Talk_Future_8" text="我打算去農場。那裡有井，幾隻山羊，還有一棟不會漏水的屋子。我已經把一切都計劃好了，連圍欄的每一根木樁都考慮到了。" />
+    <string id="LS_Talk_Future_9" text="如果閣下願意留下我，我就會留下。我不知道還有什麼其他的事情可以做。" />
+    <string id="LS_Talk_Regret_0" text="{?PLAYER.GENDER}夫人，等我经历过真正的战斗再问我是否后悔吧。现在我只想知道我能不能坚守岗位，或者会不会临阵退缩{?}大人，要問我是否後悔，或許等我經歷過真正的戰鬥再來問吧。現在，我只想知道我會是個勇敢的人，還是會逃跑的人{\?}。" />
+    <string id="LS_Talk_Regret_1" text="有些夜晚，我會思考這些事情。但當早晨來臨，還有工作要做，我就不再想這些了。" />
+    <string id="LS_Talk_Regret_2" text="不，我沒有後悔。我靠自己的努力才來到這裡。這支隊伍裡的每一個人都知道我的名字。" />
+    <string id="LS_Talk_Regret_3" text="我為此流血比我想象的還要多。後悔嗎？不。但我會思考這一切。" />
+    <string id="LS_Talk_Holding_0" text="{?PLAYER.GENDER}夫人，我一切都還不錯。我的靴子沒問題，而且我的背也不痛。我還能要求更多什麼呢。{?}大人，我一切都還好。我的靴子沒問題，而且我的背也不痛。我還能要求更多什麼呢？{\?}" />
+    <string id="LS_Talk_Holding_1" text="我可能被擊中了一兩次。 醫生說我應該能保住我原本的樣子，所以這還算不錯。" />
+    <string id="LS_Talk_Holding_2" text="大人，我受了比農夫外套上補丁還多的傷。全身都好痛。但我還能夠盡我的職責。" />
+    <string id="LS_Talk_Holding_3" text="{?PLAYER.GENDER}夫人，老實說，我餓了。我們大家都餓了。糧草已經快要耗盡了{?}大人，如果我坦白說的話，我確實有些餓了。我們大家都一樣。補給正在逐漸減少{\?}。" />
+    <string id="LS_Talk_Holding_4" text="疲憊。我們都感到疲憊。有些士兵總是談論著家鄉，這絕不是一個好兆頭。" />
+    <string id="LS_Talk_Fighting_0" text="我還沒真正參與過戰鬥。不過，我接受過訓練，熟悉各種訊號，也知道應該站在哪裡。" />
+    <string id="LS_Talk_Fighting_1" text="我{?MANY_BATTLES}參加了{BATTLES}{?}曾參與過一{\?}場戰鬥，但至今還沒有殺死過敵人。我的中士說，總有一天會成功的。" />
+    <string id="LS_Talk_Fighting_2" text="我曾參與過{?MANY_BATTLES}{BATTLES}場戰鬥，並{?MANY_KILLS}擊殺了{KILLS}名敵人。我仍在學習，但我的進步非常迅速{?}且擊殺了一名敵人。我還在不斷學習，但我的進步速度很快{\?}{?}一場戰鬥，並{?MANY_KILLS}擊殺了{KILLS}{?}且擊殺了一{\?}名敵人。我還在學習中，但進步很快{\?}。" />
+    <string id="LS_Talk_Fighting_3" text="{BATTLES}{?MANY_BATTLES}場戰鬥{?}場戰鬥{\?}，殺了{KILLS}{?MANY_KILLS}個敵人{?}個敵人{\?}。我記著數目不是為了炫耀，而是為了不忘記。" />
+    <string id="LS_Talk_Men_0" text="{?PLAYER.GENDER}夫{?}大{\?}人，士兵們士氣高昂。晚上他們會大聲喧譁，早上則行動迅速。現在，他們會追隨您到任何地方。" />
+    <string id="LS_Talk_Men_1" text="一如既往的抱怨。他們抱怨的是靴子、天氣、還有中士。不過，一場漂亮的勝利就能解決這些問題。" />
+    <string id="LS_Talk_Men_2" text="{?PLAYER.GENDER}夫{?}大{\?}人，士兵們都很擔心。他們經歷了太多艱苦的日子，但成果卻微乎其微。如果能得到您的指示，或許能讓他們安心一些。" />
+    <string id="LS_Talk_Men_3" text="士兵們正在議論食物，或者說，缺乏食物的問題。 飢餓的人總是會產生各種想法。" />
+    <string id="LS_Talk_Greeting_0_1" text="{?PLAYER.GENDER}夫人，我是{NAME}。我至今尚未參與過任何戰鬥。請問，是有什麼問題嗎？還是您只是在巡視我們{?}大人，我是{NAME}。我至今尚未參與過任何戰鬥。請問，是有什麼問題嗎？還是您只是在檢查我們{\?}？" />
+    <string id="LS_Talk_Greeting_0_2" text="{?PLAYER.GENDER}女士。我是{NAME}。我今天已經檢查過我的裝備三次{?}大人，我叫{NAME}。我今天已經檢查過我的裝備三次了{\?}，但完全沒有使用過任何東西。" />
+    <string id="LS_Talk_Greeting_0_3" text="您知道我的名字嗎，{?PLAYER.GENDER}女士？ 很好。我叫{NAME}，如果您還不知道的話{?}大人？ 很好。如果還沒聽說，我叫{NAME}{\?}。我還在等待我的第一次戰鬥。" />
+    <string id="LS_Talk_Greeting_0_4" text="我是{NAME}，前來報到。那些老兵總是告訴我情況如何。但我更希望自己去親身體驗。" />
+    <string id="LS_Talk_Greeting_1_1" text="是的，{?PLAYER.GENDER}女士？ 我是{NAME}，隨時聽候您的指示{?}閣下。 我是{NAME}，隨時聽候您的差遣{\?}。" />
+    <string id="LS_Talk_Greeting_1_2" text="{?PLAYER.GENDER}大人，我是{NAME}。目前一切安好，沒有什麼需要報告的，這讓我感到很安心{?}我是{NAME}，大人。沒有什麼需要報告的，這對我來說很好{\?}。" />
+    <string id="LS_Talk_Greeting_1_3" text="早上好，{?PLAYER.GENDER}女士，或者現在是什麼時間。我叫{NAME}。您需要{?}大人，或者現在是什麼時間。我叫{NAME}。您找{\?}我嗎？" />
+    <string id="LS_Talk_Greeting_1_4" text="{?PLAYER.GENDER}女士。我叫{?}大人，我是{\?}{NAME}。我只是在整理我的裝備。請您繼續。" />
+    <string id="LS_Talk_Greeting_2_1" text="我是{NAME}。如果又要長途行軍，我實在不太想再聽說了。" />
+    <string id="LS_Talk_Greeting_2_2" text="{?PLAYER.GENDER}女士。我是{NAME}，我實在太累了，沒法好好行{?}大人，我是{NAME}。我實在太累了，沒法像往常一樣敬{\?}禮。" />
+    <string id="LS_Talk_Greeting_2_3" text="現在該怎麼辦？ 抱歉，大人。 我叫{NAME}。 這段時間實在太艱難了。" />
+    <string id="LS_Talk_Greeting_2_4" text="{?PLAYER.GENDER}夫{?}大{\?}人，我是{NAME}。我還在。但不是所有人都認為這是明智之舉。" />
+    <string id="LS_Talk_Greeting_3_1" text="{?PLAYER.GENDER}女士{?}大人{\?}！我叫{NAME}。如果您願意，可以坐一會兒。營火旁的氣氛很好。" />
+    <string id="LS_Talk_Greeting_3_2" text="{?PLAYER.GENDER}女士{?}大人{\?}，我是{NAME}！昨晚有人在歌頌您，大部分都是讚美之詞。" />
+    <string id="LS_Talk_Greeting_3_3" text="今天能為您效{?PLAYER.GENDER}勞，真是榮幸。如果{?}力，真是榮幸，大人。如果您{\?}想知道我的名字，我叫{NAME}。" />
+    <string id="LS_Talk_Greeting_3_4" text="{?PLAYER.GENDER}女士，您好！我叫{NAME}。我們剛才還在說，這個星期{?}大人，您來了！我叫{NAME}。我們剛才還在說，這周{\?}我們願意接受任何挑戰。" />
+    <string id="LS_Talk_Greeting_4_1" text="{?PLAYER.GENDER}女士，我是{NAME}{?}我是{NAME}，大人{\?}。請原諒我沒有立刻站起來。" />
+    <string id="LS_Talk_Greeting_4_2" text="{?PLAYER.GENDER}女士。{?}大人，{\?}我叫{NAME}。這個傷疤看起來比實際情況更嚴重。" />
+    <string id="LS_Talk_Greeting_4_3" text="{?PLAYER.GENDER}夫{?}大{\?}人，我是{NAME}。雖然現在稍微有些遲緩，但我已經站起來了。" />
+    <string id="LS_Talk_Greeting_4_4" text="我叫{NAME}。{?PLAYER.GENDER}夫人，如果您的目的是想了解我的情況，我可以告訴您，我的傷勢已經恢復得不錯了{?} 先生，如果您的目的是想了解我的情況，我可以告訴您，我的傷勢已經恢復得還不錯{\?}。" />
+    <string id="LS_Talk_Greeting_5_1" text="{?PLAYER.GENDER}大人，我是{NAME}{?}我是{NAME}，大人{\?}。請您快點吩咐，我總覺得有什麼東西又要開始疼了。" />
+    <string id="LS_Talk_Greeting_5_2" text="{?PLAYER.GENDER}女士。{?}大人，{\?}我叫{NAME}。現在，外科醫生總是會叫我的名字。" />
+    <string id="LS_Talk_Greeting_5_3" text="{?PLAYER.GENDER}夫人，我仍然是{NAME}，只是每過一個季節，我的身體就少了一點{?}大人，我仍然是{NAME}，只是每過一個季節，我的身體似乎變得越來越瘦弱了{\?}。" />
+    <string id="LS_Talk_Greeting_5_4" text="我是{NAME}。他們總是要傷害我，但我總能挺過來。您需要什麼？" />
+    <string id="LS_Talk_Home_0_1" text="我們在{PLACE}郊外種植大麥。如果遇到一個糟糕的夏天，我們連種子都得吃掉。我真不懷念那種算計的日子。" />
+    <string id="LS_Talk_Home_0_2" text="我家的田地在{PLACE}附近，是我父親的，也是我祖父的。現在看到肥沃的土壤，我還是會想該種些什麼。" />
+    <string id="LS_Talk_Home_1_1" text="羊群，就在{PLACE}上空。我認識每一隻羊，都認得它們的模樣。人們可能會嘲笑，但您也會理解的。" />
+    <string id="LS_Talk_Home_1_2" text="我曾在{PLACE}附近飼養過一群羊，還有一隻狗，價值相當於兩個人。我很想念那隻狗。" />
+    <string id="LS_Talk_Home_2_1" text="我曾在{PLACE}的一間鐵匠鋪裡操作鼓風爐。 在加入軍隊之前，我從未感覺到寒冷。" />
+    <string id="LS_Talk_Home_2_2" text="在{PLACE}，我曾經在鐵匠鋪工作。我擅長製作釘子。雖然沒有人會為釘子而歌頌，但試著在沒有釘子的情況下建造一道大門，你會發現它們是多麼重要。" />
+    <string id="LS_Talk_Home_3_1" text="我曾在{PLACE}擁有一份船隻的股份。 水會帶來，也會帶走。 我聽說戰爭也是如此。" />
+    <string id="LS_Talk_Home_3_2" text="漁網和鹽，那就是{PLACE}。我能在黑暗中修補漁網，雖然沒人請我做過。" />
+    <string id="LS_Talk_Home_4_1" text="我在{PLACE}長大，那裡的生活就像被磨石壓著一樣。我現在仍然能睡得很熟，即使在嘈雜的環境中也能入睡。這在營地裡非常有用。" />
+    <string id="LS_Talk_Home_4_2" text="我們在{PLACE}有一間磨坊。人們都說我父親在稱重時做了手腳。的確，他稍微做了點手腳。" />
+    <string id="LS_Talk_Home_5_1" text="我曾在{PLACE}的市場上運送貨物。是牛完成了工作，而我則負責抱怨。" />
+    <string id="LS_Talk_Home_5_2" text="我曾經在{PLACE}做運輸工作，把貨物運往任何願意支付報酬的地方。我睡在馬車底下，次數比睡在屋頂下還要多。" />
+    <string id="LS_Talk_Home_6_1" text="我在{PLACE}周圍設置了陷阱。你必須學會長時間保持靜止。這是我從未想過的，卻是最好的巡邏訓練。" />
+    <string id="LS_Talk_Home_6_2" text="我原本住在{PLACE}附近的森林裡，靠著那裡的資源為生。其中一部分土地甚至屬於我，我可以在那裡狩獵。" />
+    <string id="LS_Talk_Home_7_1" text="我曾在{PLACE}那裡經營一家作坊，裡面有輪子和窯爐。 我敢肯定，我的陶器大概佔了當地一半桌子的裝飾品。" />
+    <string id="LS_Talk_Home_7_2" text="在{PLACE}，我整天都沾滿了泥土，幾乎到手肘。 那時候，我的手還比較柔軟，您相信嗎？" />
+    <string id="LS_Talk_Home_8_1" text="我在{PLACE}的馬厩上方睡覺。至少還算溫暖。我可以透過馬蹄的聲音判斷誰正在騎馬。" />
+    <string id="LS_Talk_Home_8_2" text="我曾在{PLACE}的馬廍裡，負責用水桶和鏟子工作。 沒人會像對待那把鏟子那樣，輕視一個士兵。" />
+    <string id="LS_Talk_Home_9_1" text="我曾在{PLACE}附近砍伐木材。你會學會聆聽樹木的傾斜方向，以及如何及時避開危險。" />
+    <string id="LS_Talk_Home_9_2" text="大人，我在{PLACE}附近的木材場工作。那裡的早晨非常寒冷，工作也很辛苦，幾乎沒有人說話。我其實比自己想象的更喜歡那裡的生活。" />
+    <string id="LS_Talk_Home_10_1" text="我在{PLACE}做鞣皮的工作。至少我知道一雙靴子能穿多久。" />
+    <string id="LS_Talk_Home_10_2" text="我在{PLACE}的製革坊。我們住在所有人的下風處，而且大家都確保如此。" />
+    <string id="LS_Talk_Home_11_1" text="我原本是{PLACE}的一名石匠。{?PLAYER.GENDER}夫人{?}大人{\?}，那裡有一段牆，會比我們兩人都活得更久。" />
+    <string id="LS_Talk_Home_11_2" text="我在{PLACE}從事石匠的工作。請您看看這座城堡的城牆，我能告訴您，在哪裡他們用光了錢。" />
+    <string id="LS_Talk_Home_12_1" text="我在{PLACE}一家酒館裡擺放了那些大桶。在那裡，我對每個人都友善，直到酒桶裡的東西用完了。" />
+    <string id="LS_Talk_Home_12_2" text="在{PLACE}，我一直在釀造啤酒。我的雙手更瞭解啤酒花，而不是鋼鐵。請給我一些時間。" />
+    <string id="LS_Talk_Home_13_1" text="我一路伴隨著來自{PLACE}的貨物，看著它們運往各地。其他人因此變得富有，而我卻只是磨出了厚厚的繭。" />
+    <string id="LS_Talk_Home_13_2" text="商隊，從{PLACE}出發。你必須學會時刻保持警惕，一隻眼睛要睜著，一隻手要放在錢包上。" />
+    <string id="LS_Talk_Home_14_1" text="我曾在{PLACE}的城門口坐了一整天，手裡拿著一個碗。 從那裡，你可以清楚地看到人們的真實面貌。" />
+    <string id="LS_Talk_Home_14_2" text="{?PLAYER.GENDER}在{PLACE}，我睡在任何人允許我睡覺的地方，女士。第一晚我睡在帳篷裡，但我不太習慣{?}大人，我在{PLACE}就睡在人家允許的地方。第一晚我睡在帳篷裡，但我不太習慣{\?}。" />
+    <string id="LS_Talk_Home_15_1" text="我在{PLACE}做過木工，製作門和桌子。一扇安裝得當、品質優良的門，是很棒的東西，而且比你想像的還要稀有。" />
+    <string id="LS_Talk_Home_15_2" text="我在{PLACE}有一張工作台，還有一套不錯的工具。為了能來到這裡，我把那些工具賣掉了。但我仍然常常想起它們。" />
+    <string id="LS_Talk_Why_0_1" text="{?PLAYER.GENDER}夫人，我只是想說，我需要錢。我不會找藉口，我喜歡被支付報酬，而您會支付{?}大人，實話實說。我喜歡拿到報酬，而您會支付報酬{\?}。" />
+    <string id="LS_Talk_Why_0_2" text="我算了一下，在家一年能賺多少錢，然後再算一下在這裡能賺多少。加起來，其實並沒有那麼多。" />
+    <string id="LS_Talk_Why_1_1" text="我的名字出現在他的賬簿裡。 我不認為他會仔細檢視兵役登記冊。" />
+    <string id="LS_Talk_Why_1_2" text="{?PLAYER.GENDER}夫{?}大{\?}人，是因為債務。一支軍隊經常需要調動，這在某些情況下確實能派上用場。" />
+    <string id="LS_Talk_Why_2_1" text="我向我們的母親許諾，我會照顧我的哥哥。她從未問過我為了做到這一點，需要走多遠的路。" />
+    <string id="LS_Talk_Why_2_2" text="我的哥哥穿著士兵的制服回家，我當時就想，那一定也包括了我。" />
+    <string id="LS_Talk_Why_3_1" text="他們在豐收的季節來了，手持火把。當時我正在市場上。我每天都在回想那件事。" />
+    <string id="LS_Talk_Why_3_2" text="有人燒燬了我的家，然後騎馬揚長而去，還哈哈大笑。我加入了第一個追捕這樣惡徒的隊伍。" />
+    <string id="LS_Talk_Why_4_1" text="我以前從未離開過隔壁的村莊。有一天早上，我繼續前行。" />
+    <string id="LS_Talk_Why_4_2" text="我曾經總是看著那些過往的旅人，好奇著那條道路會通往何方。所以，我便去尋找答案。" />
+    <string id="LS_Talk_Why_5_1" text="那年冬天非常寒冷，然後我遇到了一位招募官，他帶來了一鍋燉菜。我這個人沒什麼複雜的。" />
+    <string id="LS_Talk_Why_5_2" text="{?PLAYER.GENDER}夫人，我已簽收了麵包。 {?}大人，我簽收了麵包。當然，{\?}還有比這更糟糕的理由。" />
+    <string id="LS_Talk_Why_6_1" text="領主的人帶來了名單，我們的家族必須派遣一人。我自願前往。" />
+    <string id="LS_Talk_Why_6_2" text="{?PLAYER.GENDER}夫人，這是一種家族的義務。不是我個人的，而是我的家族的。雖然如此，這份義務{?}大人，是為了家族的義務。不是我個人的選擇。但這份義務，{\?}最終還是由我來承擔的。" />
+    <string id="LS_Talk_Why_7_1" text="我對父親說了一些不該說的話。他回了一句。到了傍晚，我就被趕走了。" />
+    <string id="LS_Talk_Why_7_2" text="家裡出了些事。我發現，很多問題都可以透過行動來解決。但這個...還沒有。" />
+    <string id="LS_Talk_Why_8_1" text="我一直想得到一塊土地。這塊土地的價格，大概相當於我在這裡服役四年的薪水。" />
+    <string id="LS_Talk_Why_8_2" text="我渴望擁有我所站立的土地。在所有我能找到的道路中，成為士兵是最快捷的方式。" />
+    <string id="LS_Talk_Why_9_1" text="沒有人會在任何地方等待我。在這裡，如果我遲到集合，總有人會問我去了哪裡。" />
+    <string id="LS_Talk_Why_9_2" text="我失去了所有我所愛的人。之後，我遇到了這些同伴。" />
+    <string id="LS_Talk_Future_0_1" text="等一切結束之後，我會睡到中午，而且把裝滿錢的錢包放在枕頭底下。 之後，我沒有任何計劃。" />
+    <string id="LS_Talk_Future_0_2" text="我一定會請所有人喝一杯，感謝那些曾經說我一事無成的人。然後，再為我自己來一杯。" />
+    <string id="LS_Talk_Future_1_1" text="我大概會繼續前行吧。他記性很好，而且手也夠長。" />
+    <string id="LS_Talk_Future_1_2" text="或許我會還給他欠他的錢，而且還會多還一些。 想象一下他的表情。" />
+    <string id="LS_Talk_Future_2_1" text="我一定會把我的兄弟送回家，送到我們母親的門前，而且我再也不會讓任何人，無論是他還是她，再用言語來左右我了。" />
+    <string id="LS_Talk_Future_2_2" text="無論我哥哥做什麼，我想我都會跟隨。我已經追隨那個傻瓜到這個地步了。" />
+    <string id="LS_Talk_Future_3_1" text="我將會重建。這次要用石頭，而不是茅草。" />
+    <string id="LS_Talk_Future_3_2" text="我一定會找到那些始作俑的人，如果他們還活著的話。然後，或許我才能考慮開始新的生活。" />
+    <string id="LS_Talk_Future_4_1" text="我一定會去看看那邊的海。一定還有另一邊。" />
+    <string id="LS_Talk_Future_4_2" text="我打算回家待一週，把所有事情都告訴他們，然後再離開，在他們對我失去信任之前。" />
+    <string id="LS_Talk_Future_5_1" text="我打算儲備大量的食物。我會準備一個很大的儲藏室，並且上鎖，每天晚上都會去檢視裡面的情況。" />
+    <string id="LS_Talk_Future_5_2" text="我可能會去烹飪，或許吧。我希望能親自拿著湯勺，掌管廚房。" />
+    <string id="LS_Talk_Future_6_1" text="我将会走進我們的城門，然後告訴他們一切都結束了。 所有的債務都已經還清。" />
+    <string id="LS_Talk_Future_6_2" text="我將會回家，並且對任何人都不欠任何東西。 能夠這樣說的人，真的不多。" />
+    <string id="LS_Talk_Future_7_1" text="我打算去敲門。這大概就是我能想到的全部了。我還沒想好該說什麼。" />
+    <string id="LS_Talk_Future_7_2" text="我可能會先寄一封信，看看對方會有什麼回應。" />
+    <string id="LS_Talk_Future_8_1" text="我已經選好地方了。在南坡，靠近水源。請您別再考慮購買了，{?PLAYER.GENDER}女士{?}大人{\?}。" />
+    <string id="LS_Talk_Future_8_2" text="我會在自己的家門口坐著，看著別人行進而過。" />
+    <string id="LS_Talk_Future_9_1" text="如果這場戰爭真的結束了，我希望您能幫我找點事做，{?PLAYER.GENDER}女士{?}大人{\?}。我不太擅長獨處。" />
+    <string id="LS_Talk_Future_9_2" text="我將會追隨所有幸存的人，無論他們去向何方。 這就是家人之間的情誼，不是嗎？" />
+    <string id="LS_Talk_Regret_0_1" text="{?PLAYER.GENDER}夫人，我目前所經歷的，還不足以讓我感到後悔{?}大人，我目前所經歷的，還不足以讓我後悔成為一名士兵{\?}。" />
+    <string id="LS_Talk_Regret_0_2" text="還沒到那一步。不過，到目前為止，我所做的大部分就是行軍和挖掘。" />
+    <string id="LS_Talk_Regret_0_3" text="給我一次戰役的機會，我會給您一個坦誠的答案。" />
+    <string id="LS_Talk_Regret_0_4" text="{?PLAYER.GENDER}夫人，只有這雙靴子。我應該買一雙{?}大人，只有靴子。我應該買{\?}更好的靴子。" />
+    <string id="LS_Talk_Regret_1_1" text="偶爾，當雨天來臨的時候。但當陽光出現時，一切都會過去。" />
+    <string id="LS_Talk_Regret_1_2" text="{?PLAYER.GENDER}夫人，我儘量避免在戰鬥前或戰鬥後，去問自己{?}大人，我儘量避免在戰鬥前或戰鬥後去想{\?}這個問題。" />
+    <string id="LS_Talk_Regret_1_3" text="稍微有些。 我覺得，如果我沒有成為士兵，我會更後悔。" />
+    <string id="LS_Talk_Regret_1_4" text="有些日子，我感到很疲憊。但總會有時候，有人需要我做些什麼，我就會忘記那些疲憊。" />
+    <string id="LS_Talk_Regret_2_1" text="從未有過。我以前一無所有。現在，他們會在篝火旁為我騰出位置。" />
+    <string id="LS_Talk_Regret_2_2" text="後悔嗎？我發現了我擅長什麼。 很少有人能真正做到這一點。" />
+    <string id="LS_Talk_Regret_2_3" text="不，{?PLAYER.GENDER}女士{?}大人{\?}。我睡得不好，但我是以驕傲的心情入睡。" />
+    <string id="LS_Talk_Regret_2_4" text="我或許會為一些人感到遺憾，但絕不會為我選擇成為士兵而後悔。" />
+    <string id="LS_Talk_Regret_3_1" text="我的膝蓋可能會感到後悔。但我的其他部位，如果可以，還會再次選擇成為一名士兵。" />
+    <string id="LS_Talk_Regret_3_2" text="每次天氣變化，那些舊傷口就會再次作痛。但一切都會過去。" />
+    <string id="LS_Talk_Regret_3_3" text="{?PLAYER.GENDER}夫{?}大{\?}人，我留下了不少血跡。我希望這些犧牲是為了值得的事情。" />
+    <string id="LS_Talk_Regret_3_4" text="您可以問問那位醫生。他比我更了解我的情況。不，我不認為我後悔。" />
+    <string id="LS_Talk_Holding_0_1" text="{?PLAYER.GENDER}夫人{?}報告長官{\?}，我還能應付。我盡力了，但沒有人理會。" />
+    <string id="LS_Talk_Holding_0_2" text="身強體壯，休息得也很好。如果每個星期都這樣，我願意以一半的薪水繼續為您效力。但請不要當真。" />
+    <string id="LS_Talk_Holding_0_3" text="一切都好，{?PLAYER.GENDER}女士{?}大人{\?}。我昨晚甚至還睡了個好覺。" />
+    <string id="LS_Talk_Holding_0_4" text="一切安好，襪子也是乾的。您可能會驚訝，這其實很重要。" />
+    <string id="LS_Talk_Holding_1_1" text="老傷口只有在笑的時候才會感到疼痛，而且這裡的笑話實在不好笑。" />
+    <string id="LS_Talk_Holding_1_2" text="{?PLAYER.GENDER}夫人，傷口{?}大人，被縫合的地方{\?}有些僵硬，但我在盡力完成我的職責。" />
+    <string id="LS_Talk_Holding_1_3" text="我現在身上多了道傷疤。有人說這傷疤在酒館裡會很引人注目。" />
+    <string id="LS_Talk_Holding_1_4" text="我受了傷，但還在站著。我很幸運，我清楚地知道這一點。" />
+    <string id="LS_Talk_Holding_2_1" text="{?PLAYER.GENDER}夫人，有些地方縫補的線比皮膚還{?}大人，有些地方的傷口縫合得比皮膚還要{\?}多。我還能站著。" />
+    <string id="LS_Talk_Holding_2_2" text="我能根據身上的傷痛來判斷天氣。我想，明天可能會下雨。" />
+    <string id="LS_Talk_Holding_2_3" text="起身慢，躺下也慢。但在這兩者之間，我還能應付。" />
+    <string id="LS_Talk_Holding_2_4" text="{?PLAYER.GENDER}夫人，我比現在的情況還要糟糕過。我經歷過比這更糟糕的時刻，有好幾次{?}大人，我比之前的情況還要好。事實上，我經歷過比這更糟糕的時刻{\?}。" />
+    <string id="LS_Talk_Holding_3_1" text="我這周已經把腰帶收緊了兩次。現在上面已經沒有可以再收緊的孔了。" />
+    <string id="LS_Talk_Holding_3_2" text="肚子是空的，{?PLAYER.GENDER}夫人{?}大人{\?}。昨晚我夢見麵包，只有麵包。那是一個美好的夢。" />
+    <string id="LS_Talk_Holding_3_3" text="我們正在熬煮一些...呃...不太方便說出來的東西。如果可以的話，希望能儘快有食物。" />
+    <string id="LS_Talk_Holding_3_4" text="{?PLAYER.GENDER}夫人，在水面上行軍，以及依靠空頭支票前行，都是非常困難的{?}大人，在水面上行軍實在不易，更何況我們還要依靠那些虛無縹緲的承諾{\?}。" />
+    <string id="LS_Talk_Holding_4_1" text="{?PLAYER.GENDER}夫人{?}大人{\?}，我的士氣有些低落。如果我說一切都好，那就是在說謊。" />
+    <string id="LS_Talk_Holding_4_2" text="我起身，我行軍，我休息。今天就請您不要再向我提出其他要求了。" />
+    <string id="LS_Talk_Holding_4_3" text="夜晚，篝火旁一片寂靜。我不太喜歡這種寂靜。" />
+    <string id="LS_Talk_Holding_4_4" text="我希望能贏一次，或者好好休息一下。 哪一種對我都有幫助。" />
+    <string id="LS_Talk_Fighting_0_1" text="{?PLAYER.GENDER}夫人，您問我打了什麼仗？{?}大人，要說戰鬥嘛… {\?}我至今只跟蝨子和帳篷的支架打過交道。" />
+    <string id="LS_Talk_Fighting_0_2" text="目前還沒有。我一直在想，當它真正發生時，我該怎麼辦。" />
+    <string id="LS_Talk_Fighting_0_3" text="我只在演習場上參加過戰鬥，如果這算的話。" />
+    <string id="LS_Talk_Fighting_0_4" text="我還沒真正參與戰鬥。等到了那一天，請把我安排在一位穩健的士兵身邊。" />
+    <string id="LS_Talk_Fighting_1_1" text="我{?MANY_BATTLES}參加了{BATTLES}場戰鬥，但從未殺死過任何人。不過，我始終堅守在自己的崗位上{?}曾參與過一場戰鬥，但沒有殺死任何人。不過，我盡職盡責地堅守了自己的位置{\?}。他們就是這樣指示我的。" />
+    <string id="LS_Talk_Fighting_1_2" text="{?MANY_BATTLES}{?PLAYER.GENDER}夫人{?}先生{\?}，我曾參與過{BATTLES}場戰鬥。 大部分時候，我只是聽從命令，{?}{?PLAYER.GENDER}夫人，我曾參與過一場戰鬥。 大部分時候，我只是靜靜地聽候命令，{?}先生，我曾參與過一場戰鬥。 大部分時間，我只是靜靜地等待命令，並{\?}{\?}儘量保持低調。" />
+    <string id="LS_Talk_Fighting_1_3" text="我至今{?MANY_BATTLES}已經參加了{BATTLES}場戰鬥，但{?}只參加過一場戰鬥，而且{\?}還沒有哪個敵人值得記住我。" />
+    <string id="LS_Talk_Fighting_1_4" text="我曾參與{?MANY_BATTLES}了{BATTLES}場戰鬥，但從未殺死過任何人。 我不確定我是否應該為此感到後悔{?}過一場戰鬥，但沒有殺死任何人。 我不太確定我是否應該為此感到遺憾{\?}。" />
+    <string id="LS_Talk_Fighting_2_1" text="{BATTLES}{?MANY_BATTLES}場戰鬥{?}場戰鬥{\?}，殺了{KILLS}{?MANY_KILLS}個敵人{?}個敵人{\?}。第一個人的樣子我至今還記得。他們說，這會慢慢淡去。" />
+    <string id="LS_Talk_Fighting_2_2" text="我漸漸{?MANY_BATTLES}明白了。我參加過{BATTLES}場戰鬥，並{?MANY_KILLS}殺死了{KILLS}{?}且殺死了1{\?}名敵人。我已經不再閉上眼睛了{?}適應了。我已經{?MANY_KILLS}參加了一場戰鬥，並且擊殺了{KILLS}名敵人。我不再會閉上眼睛{?}經歷了一場戰鬥，並且擊殺了一個敵人。我不再閉著眼睛了{\?}{\?}。" />
+    <string id="LS_Talk_Fighting_2_3" text="{?MANY_BATTLES}{?PLAYER.GENDER}夫人，我目前已經參加了{BATTLES}場戰鬥，並{?MANY_KILLS}擊殺了{KILLS}{?}且殺了一{\?}名敵人。第一次戰鬥後，我生病了{?}大人，我目前已經參加了{BATTLES}場戰鬥，並{?MANY_KILLS}擊殺了{KILLS}名敵人。第一次戰鬥後，我曾生病{?}且擊殺了一名敵人。第一次戰鬥後，我生病了{\?}{\?}。我並不介意您知道這{?}{?PLAYER.GENDER}夫人，我已經參加了一場戰役，並且殺死了{?MANY_KILLS}{KILLS}名敵人{?}敵人一個{\?}。第一次戰鬥之後，我生病了。我並不介意{?}大人，我已經參加過一場戰役，並且殺死了{?MANY_KILLS}{KILLS}名敵人。第一次戰役之後，我生病了。我無所謂{?}敵人一名。第一次戰鬥之後，我感到有些不適。我並不介意{\?}{\?}您知道這{\?}些。" />
+    <string id="LS_Talk_Fighting_2_4" text="比我想{?MANY_BATTLES}{?MANY_KILLS}像的還要快。我已經參加了{BATTLES}場戰役，殺死了{KILLS}名敵人，但我幾乎無法回憶起其中一半的經過{?}象的還要快。我已經參加了{BATTLES}場戰鬥，殺死了1個敵人，但其中一半的經過，我根本無法向你詳細描述{\?}{?}{?MANY_KILLS}像的還要快。我已經參與了一場戰鬥，殺死了{KILLS}名敵人，但我幾乎無法清楚地回憶起其中的一半過程{?}象的還要快。我經歷了一場戰鬥，殺了一個敵人，但其中一半的情況，我根本無法向你詳細描述{\?}{\?}。" />
+    <string id="LS_Talk_Fighting_3_1" text="{?MANY_KILLS}{?PLAYER.GENDER}夫人{?}先生{\?}，我曾在{?MANY_BATTLES}{BATTLES}場{?}一次{\?}戰鬥中擊殺了{KILLS}{?}{?MANY_BATTLES}{?PLAYER.GENDER}夫{?}大{\?}人，我曾在{BATTLES}{?}{?PLAYER.GENDER}夫人{?}先生{\?}，我曾在一{\?}次戰鬥中擊殺了一{\?}名敵人。 新兵們總是問我怎麼做到的。 我告訴他們，最重要的是保持冷靜。" />
+    <string id="LS_Talk_Fighting_3_2" text="我不想再講這些了。{BATTLES}{?MANY_BATTLES}場戰鬥{?}場戰鬥{\?}，殺了{KILLS}{?MANY_KILLS}個敵人{?}個敵人{\?}。這些數字就能替我說話。" />
+    <string id="LS_Talk_Fighting_3_3" text="我曾參與過{?MANY_BATTLES}{BATTLES}場戰鬥，並{?MANY_KILLS}擊殺了{KILLS}名敵人。{?PLAYER.GENDER}夫人，我在這方面做得不錯。{?} 我在這方面做得不錯，先生。 {\?}我儘量不去過多地思考這些事情{?}且擊殺了一名敵人。{?PLAYER.GENDER}夫人，我在這方面做得不錯。我儘量不去太深入地思考這些事情{?}先生，我在這方面做得不錯。我儘量不去太在意這些{\?}{\?}{?}一場戰鬥，並{?MANY_KILLS}擊殺了{KILLS}名敵人。{?PLAYER.GENDER}夫人，我在這方面表現出色。{?} 我在這方面表現出色，先生。 {\?}我儘量不去過多地思考那{?}且擊殺了一名敵人。{?PLAYER.GENDER}女士，我在這方面做得不錯。我儘量不去太深入地思考那{?} 先生，我覺得我在這方面表現不錯。 我儘量不去太深入地思考這{\?}{\?}些事情{\?}。" />
+    <string id="LS_Talk_Fighting_3_4" text="其他人現在都在{?MANY_KILLS}注視著我。他們這麼做，是因為我已經擊殺了{KILLS}名{?}觀察我的行動。他們這麼做，是因為我剛才已經擊殺了一個{\?}敵人。" />
+    <string id="LS_Talk_Men_0_1" text="{?PLAYER.GENDER}夫人，士兵們正在打賭，誰會在我們贏得下一場戰鬥後，第一個請客。我說是您會{?}大人，士兵們正在打賭，誰會在我們贏得下一場戰鬥後，第一個請客。我猜是您會第一個{\?}請客。" />
+    <string id="LS_Talk_Men_0_2" text="一切都很好。他們正在爭論誰能在下一次戰鬥中站在您最靠近的位置。" />
+    <string id="LS_Talk_Men_0_3" text="{?PLAYER.GENDER}夫{?}大{\?}人，他們都在睡夢中竊笑。我從未見過如此快樂的營地。" />
+    <string id="LS_Talk_Men_0_4" text="他們說您很幸運。士兵們會原諒指揮官的一切，尤其是在一位幸運的指揮官面前。" />
+    <string id="LS_Talk_Men_1_1" text="{?PLAYER.GENDER}有人偷了別人的勺子。女士，這大概就是今天最重要的事情了{?}大人，士兵們正在議論一件大事。有人偷走了別人的勺子{\?}。" />
+    <string id="LS_Talk_Men_1_2" text="他們士氣穩定。他們會抱怨，但他們是在工作的時候抱怨。" />
+    <string id="LS_Talk_Men_1_3" text="他們{?PLAYER.GENDER}都在談論薪水、談論家鄉，還有誰該負責挖掘。這裡畢竟是個營地，女士{?}在談論薪水、談論家鄉，還有誰該負責挖掘壕溝。這是軍營嘛，大人{\?}。" />
+    <string id="LS_Talk_Men_1_4" text="沒什麼值得您為此憂慮的。他們主要在玩骰子，以及爭論誰在作弊。" />
+    <string id="LS_Talk_Men_2_1" text="士兵們在軍官走過時會變得安靜。您應該知道這一點，{?PLAYER.GENDER}女士{?}大人{\?}。" />
+    <string id="LS_Talk_Men_2_2" text="有幾位士兵正在詢問最近的邊境有多遠。我並不認為那只是無聊的閒談。" />
+    <string id="LS_Talk_Men_2_3" text="士兵們士氣低落。您要給他們發餉，餵飽他們，或者讓他們贏得一些東西，這樣才能鼓舞他們。" />
+    <string id="LS_Talk_Men_2_4" text="他們仍然為您而戰，{?PLAYER.GENDER}女士。他們只是不再為此歌唱{?}大人。只是他們已經不再高聲歌頌{\?}了。" />
+    <string id="LS_Talk_Men_3_1" text="我聽到其中兩個士兵花了一個小時都在描述烤鵝的美味。 聽著實在讓人難受。" />
+    <string id="LS_Talk_Men_3_2" text="{?PLAYER.GENDER}他們正在打量那些馱運物資的牲畜，夫人。那些牲畜已經{?}大人，士兵們正在打量那些馱運物資的牲畜。那些牲畜似乎也{\?}察覺到了。" />
+    <string id="LS_Talk_Men_3_3" text="食物。這是營地裡唯一被提及的詞語。如果您能找到一些食物，士兵們就會再次對您充滿敬意。" />
+    <string id="LS_Talk_Men_3_4" text="他們分食現有的口糧，但幾乎已經所剩無幾。 這樣的供應狀況，恐怕撐不了多久。" />
+    <string id="LS_Talk_Ask_Home" text="你來自哪裡？" />
+    <string id="LS_Talk_Ask_Why" text="你為何拿起武器？" />
+    <string id="LS_Talk_Ask_Regret" text="你後悔了嗎？" />
+    <string id="LS_Talk_Ask_Other" text="我們來談談其他事情吧。" />
+    <string id="LS_Talk_Ask_Future" text="戰爭結束後，你打算做什麼呢？" />
+    <string id="LS_Talk_Ask_Holding" text="你還好嗎？" />
+    <string id="LS_Talk_Ask_Fighting" text="你覺得戰鬥的情況如何？" />
+    <string id="LS_Talk_Ask_Men" text="士兵們在說什麼？" />
+    <string id="LS_Talk_More" text="{?PLAYER.GENDER}女士{?}大人{\?}？" />
+    <string id="LS_Talk_BackHome" text="我的村莊" />
+    <string id="LS_Talk_Meet_0" text="{?PLAYER.GENDER}女士！我們之前從未見過面。 允許我自我介紹一下。 我叫{NAME}，而且我至今尚未經歷過一場真正的{?}大人！我們之前從未說過話。 允許我自我介紹一下。 我叫{NAME}，而且我至今還沒有經歷過一場{\?}戰鬥。" />
+    <string id="LS_Talk_Meet_0_1" text="{?PLAYER.GENDER}夫人，我想我們還沒有見過。我叫{NAME}。我還沒有參與{?}大人，我想我們還沒有見過。我叫{NAME}。我還沒有參加{\?}過戰鬥。" />
+    <string id="LS_Talk_Meet_0_2" text="您是指揮官。{?PLAYER.GENDER}我是說，當然您是，女士。我叫{NAME}。我還沒{?} 沒錯，當然是您，大人。 我是{NAME}。 我還未曾{\?}經歷過真正的戰鬥。" />
+    <string id="LS_Talk_Meet_0_3" text="{?PLAYER.GENDER}夫{?}大{\?}人，我希望您能來這裡。我叫{NAME}。我還沒有為您效力過戰鬥。" />
+    <string id="LS_Talk_Meet_0_4" text="{?PLAYER.GENDER}夫人，請您原諒，我還沒有正式向您報過名。我叫{NAME}，至今尚未在您的麾{?}大人，請您原諒。我還沒來得及自我介紹。我叫{NAME}，還未曾為您效力，尚未在您的旗幟{\?}下接受考驗。" />
+    <string id="LS_Talk_Meet_1" text="{?PLAYER.GENDER}夫人，我一直為您效力，但我們從未說過話。 允許我自我介紹一下。 {?}大人，我一直為您效力，但我們從未說過話。 允許我自我介紹一下，{\?}我叫{NAME}。" />
+    <string id="LS_Talk_Meet_1_1" text="{?PLAYER.GENDER}夫人，您得到了我的忠誠，但從未得知{?}大人，我一直為您效力，但從未向您透露過{\?}我的名字。我叫{NAME}。" />
+    <string id="LS_Talk_Meet_1_2" text="{?PLAYER.GENDER}夫人，我曾為您出生入死，現在就來彙報情況{?}大人，我曾為您出生入死，現在就為您效力{\?}。我叫{NAME}。" />
+    <string id="LS_Talk_Meet_1_3" text="{?PLAYER.GENDER}夫人，我一直默默地為您效力，從未有過任何交談。我叫{NAME}，隨時為您效勞{?}大人，我一直默默地為您效力，從未有過任何交鋒。我叫{NAME}，隨時待命{\?}。" />
+    <string id="LS_Talk_Meet_1_4" text="{?PLAYER.GENDER}夫人，我一直在想，我們什麼時候才{?}大人，我一直在想，什麼時候我們{\?}能有機會好好談談。我叫{NAME}。我之前已經為您效力過。" />
+    <string id="LS_Talk_Meet_2" text="{?PLAYER.GENDER}夫人，您或許瞭解我的工作，但可能不認識我。我叫{NAME}。我已擊殺了{KILLS}名您的{?}大人，您可能知道我的功績，但可能不認識我。我叫{NAME}。我已擊殺貴方{KILLS}名{\?}敵人。" />
+    <string id="LS_Talk_Meet_2_1" text="{?PLAYER.GENDER}我們一直都在您的旗幟下作戰，卻從未有機會正式介紹。我叫{NAME}，女士{?}大人，我們一直都在您的旗幟下作戰，卻從未有機會互相認識。我叫{NAME}，大人{\?}。" />
+    <string id="LS_Talk_Meet_2_2" text="{?PLAYER.GENDER}夫人，請允許我正式地自我介紹一下。我叫{NAME}。其他士兵可以向您詳細說明{?}稟大人，容我正式地自我介紹一下。我叫{NAME}。其他士兵可以向您彙報剩下的情況{\?}。" />
+    <string id="LS_Talk_Meet_2_3" text="{?MANY_BATTLES}{?PLAYER.GENDER}夫人，我為了您上過{BATTLES}場戰場{?}我為了您，先生，已經參加了{BATTLES}場戰鬥{\?}{?}{?PLAYER.GENDER}夫人，我{?}先生，我曾{\?}為了您上過一次戰場{\?}，而這還是我們第一次交談。我叫{NAME}。" />
+    <string id="LS_Talk_Meet_2_4" text="{?PLAYER.GENDER}女士。{?}大人，{\?}我叫{NAME}。我一直讓我的工作來代替我向您問好。" />
+    <string id="LS_Talk_MeetHome_0" text="在來到這裡之前，我是在{PLACE}附近的一家農場裡當農夫的。" />
+    <string id="LS_Talk_MeetHome_0_1" text="我來自{PLACE}周邊的田野。" />
+    <string id="LS_Talk_MeetHome_1" text="我曾經在{PLACE}附近當過牧羊人。" />
+    <string id="LS_Talk_MeetHome_1_1" text="在奉命之前，我曾在{PLACE}附近放牧羊群。" />
+    <string id="LS_Talk_MeetHome_2" text="我是在{PLACE}的一位鐵匠那裡學會使用錘子的。" />
+    <string id="LS_Talk_MeetHome_2_1" text="我在{PLACE}當過鐵匠的學徒，而且我不是他手下最差勁的學徒。" />
+    <string id="LS_Talk_MeetHome_3" text="我曾在{PLACE}當過漁夫的幫手。" />
+    <string id="LS_Talk_MeetHome_3_1" text="在{PLACE}，我的生活就是擺弄漁網和忍受寒冷的水。" />
+    <string id="LS_Talk_MeetHome_4" text="我來自{PLACE}，是磨坊主的孩子。" />
+    <string id="LS_Talk_MeetHome_4_1" text="我在{PLACE}長大，耳邊總是迴盪著磨坊石盤運轉的聲音。" />
+    <string id="LS_Talk_MeetHome_5" text="我曾在{PLACE}駕駛馬車。" />
+    <string id="LS_Talk_MeetHome_5_1" text="我原本是{PLACE}的一名馬車伕，總是走在各種道路上。" />
+    <string id="LS_Talk_MeetHome_6" text="我為了晚餐，在{PLACE}附近打獵。" />
+    <string id="LS_Talk_MeetHome_6_1" text="{PLACE}附近的森林一直為我提供食物。" />
+    <string id="LS_Talk_MeetHome_7" text="我原本是{PLACE}的一名陶藝匠，您可能難以相信。" />
+    <string id="LS_Talk_MeetHome_7_1" text="在成為一名士兵之前，我在{PLACE}從事黏土工作。" />
+    <string id="LS_Talk_MeetHome_8" text="我在{PLACE}負責照料馬匹。" />
+    <string id="LS_Talk_MeetHome_8_1" text="我以前在{PLACE}做馬伕。我至今仍然覺得在稻草堆旁邊睡得最好。" />
+    <string id="LS_Talk_MeetHome_9" text="我在{PLACE}附近砍伐樹木。" />
+    <string id="LS_Talk_MeetHome_9_1" text="我原本是{PLACE}的一名樵夫，所以肩膀比較寬。" />
+    <string id="LS_Talk_MeetHome_10" text="我以前在{PLACE}做鞣皮工。你久了就習慣了那種氣味。" />
+    <string id="LS_Talk_MeetHome_10_1" text="我以前在{PLACE}靠鞣製皮革為生。" />
+    <string id="LS_Talk_MeetHome_11" text="我原本是{PLACE}的一名石匠。" />
+    <string id="LS_Talk_MeetHome_11_1" text="我曾在{PLACE}建造城牆，其中一些至今仍然存在。" />
+    <string id="LS_Talk_MeetHome_12" text="我原本是{PLACE}的一名釀酒師，每到傍晚，我總會懷念那份工作。" />
+    <string id="LS_Talk_MeetHome_12_1" text="我釀造了他們在{PLACE}享用的麥芽酒。" />
+    <string id="LS_Talk_MeetHome_13" text="我曾和商隊從{PLACE}出發。" />
+    <string id="LS_Talk_MeetHome_13_1" text="我原本是{PLACE}的一隊商隊護衛，所以對於各種麻煩，我並不陌生。" />
+    <string id="LS_Talk_MeetHome_14" text="{?PLAYER.GENDER}夫人，我沒有任何謀生手段。我只在{PLACE}的街道上乞討{?}大人，我沒有任何謀生手段。我只在{PLACE}的街道上乞討為生{\?}。" />
+    <string id="LS_Talk_MeetHome_14_1" text="我出身於{PLACE}的貧民窟。" />
+    <string id="LS_Talk_MeetHome_15" text="我原本是{PLACE}的一名木匠。" />
+    <string id="LS_Talk_MeetHome_15_1" text="我在{PLACE}做木工，製作過門、樑，還有一些搖籃。" />
+    <string id="LS_Talk_MeetWhy_0" text="薪水吸引我來到這裡。我不會隱瞞這一點。" />
+    <string id="LS_Talk_MeetWhy_0_1" text="我聽說您按時支付了報酬，所以我才決定加入。" />
+    <string id="LS_Talk_MeetWhy_1" text="我離開時還欠了錢，至於欠了誰，我最好還是不說。" />
+    <string id="LS_Talk_MeetWhy_1_1" text="我因為欠了一筆債而被迫逃離，然後就朝您的方向逃來了。" />
+    <string id="LS_Talk_MeetWhy_2" text="我有個哥哥參戰，所以我也去了。" />
+    <string id="LS_Talk_MeetWhy_2_1" text="我追隨我的兄弟，走上了這條道路。" />
+    <string id="LS_Talk_MeetWhy_3" text="那些掠奪者奪走了我們的土地，而我拿起武器，準備戰鬥。" />
+    <string id="LS_Talk_MeetWhy_3_1" text="在那些掠奪者來襲之後，我的家人已經一無所有了。" />
+    <string id="LS_Talk_MeetWhy_4" text="我只是想看看，在下一個山丘的另一邊有什麼。" />
+    <string id="LS_Talk_MeetWhy_4_1" text="我一生中只見過一個地方，而我渴望去看看其他的世界。" />
+    <string id="LS_Talk_MeetWhy_5" text="我感到很餓，而且我被告知士兵們總是能得到食物。" />
+    <string id="LS_Talk_MeetWhy_5_1" text="空空的肚子，能迅速招募到士兵。" />
+    <string id="LS_Talk_MeetWhy_6" text="我的家族向一位領主負有服役的義務，而我奉命前來履行這份職責。" />
+    <string id="LS_Talk_MeetWhy_6_1" text="我奉命入伍，是為了償還我家族的債務。" />
+    <string id="LS_Talk_MeetWhy_7" text="我與我的親人發生了爭執，然後我離開了家門。" />
+    <string id="LS_Talk_MeetWhy_7_1" text="家裡發生了一些不愉快的事情，我沒有留下，沒有聽到事情的結局。" />
+    <string id="LS_Talk_MeetWhy_8" text="我希望能賺夠足夠的錢，買一塊屬於自己的農田。" />
+    <string id="LS_Talk_MeetWhy_8_1" text="我想要一塊土地，而我將以這種方式去獲得它。" />
+    <string id="LS_Talk_MeetWhy_9" text="我身後沒有人等待著我。" />
+    <string id="LS_Talk_MeetWhy_9_1" text="我什麼都沒留下，所以我的行李很輕。" />
+    <string id="LS_Talk_MeetThanks_0" text="感謝您，{?PLAYER.GENDER}女士{?}大人{\?}。我不會讓您失望的。" />
+    <string id="LS_Talk_MeetThanks_0_1" text="{?PLAYER.GENDER}夫人，這比您想象的意義還要重大{?}這比您想象的意義還要重大，大人{\?}。" />
+    <string id="LS_Talk_MeetThanks_0_2" text="您真是太{?PLAYER.GENDER}客氣了，夫人。請問{?}好了，大人。 {\?}還有其他事嗎？" />
+    <string id="LS_Talk_MeetThanks_0_3" text="我會把您說的話告訴其他人。他們不會相信我的。" />
+    <string id="LS_Talk_MeetThanks_0_4" text="很高興{?PLAYER.GENDER}我們能有機會談話，夫人{?}，大人，我們能有機會談談{\?}。" />
+    <string id="LS_Talk_MeetThanks_0_5" text="我聽說您是一位公正的領主{?PLAYER.GENDER}，女士。{?}，{\?}現在我可以親口證實了。" />
+    <string id="LS_Talk_MeetThanks_0_6" text="很好。我真希望我沒有把這些話對錯人了。" />
+    <string id="LS_Talk_Ask_Meet" text="請告訴我一些關於你的情況。" />
+    <string id="LS_Talk_Ask_Skip" text="我們就不客套了。" />
+    <string id="LS_Talk_Welcome" text="很高興你能加入我們。" />
+    <string id="LS_Talk_Remember" text="我會記住你的名字。" />
+    <string id="LS_Pick_Title" text="您想和誰交談？" />
+    <string id="LS_Pick_Man" text="{NAME}：擊殺敵人數：{KILLS}人，參與戰鬥次數：{BATTLES}次" />
+    <string id="LS_Pick_Talk" text="對話" />
+    <string id="LS_S_Meet" text="士兵們自我介紹" />
+    <string id="LS_S_Meet_H" text="士兵第一次與你交談時，會告訴你他們的名字。如果關閉了這個功能，士兵會像你們已經認識一樣向你問好。預設：開啟。" />
+    <string id="LS_S_Pick" text="選擇要與哪位士兵交談" />
+    <string id="LS_S_Pick_H" text="在部隊介面上的“對話”按鈕會詢問您想與部隊中的哪位士兵進行對話。當此功能關閉時，每次點選都會與下一位士兵進行對話。預設：開啟。" />
+    <string id="LS_Trade_0" text="農夫" />
+    <string id="LS_Trade_1" text="牧羊人" />
+    <string id="LS_Trade_10" text="鞣匠" />
+    <string id="LS_Trade_11" text="石匠" />
+    <string id="LS_Trade_12" text="釀酒師" />
+    <string id="LS_Trade_13" text="商隊護衛" />
+    <string id="LS_Trade_14" text="乞丐" />
+    <string id="LS_Trade_15" text="木匠" />
+    <string id="LS_Trade_2" text="學徒鐵匠" />
+    <string id="LS_Trade_3" text="漁夫" />
+    <string id="LS_Trade_4" text="磨坊工" />
+    <string id="LS_Trade_5" text="車夫" />
+    <string id="LS_Trade_6" text="獵戶" />
+    <string id="LS_Trade_7" text="陶匠" />
+    <string id="LS_Trade_8" text="馬廄工人" />
+    <string id="LS_Trade_9" text="樵夫" />
+    <string id="LS_Type_Infantry" text="步兵" />
+    <string id="LS_Type_Ranged" text="遠程" />
+    <string id="LS_Type_Cavalry" text="騎兵" />
+    <string id="LS_Type_HorseArcher" text="騎射兵" />
+    <string id="LS_G_Soldiers" text="士兵" />
+    <string id="LS_S_Names" text="士兵姓名" />
+    <string id="LS_S_Names_H" text="您家族中的每一位士兵都會被賦予一個名字、一段人生故事以及一份記錄，這些資訊會在戰鬥中以及擊殺列表上顯示。當此功能關閉時，士兵將沒有名字。預設：開啟。" />
+    <string id="LS_S_Female" text="女性士兵的比例" />
+    <string id="LS_S_Female_H" text="新增入伍士兵中，女性所佔的比例，以及這些女性士兵的名字、體貌和聲音。當比例為 0 時，所有士兵都是男性。預設：33。" />
+    <string id="LS_G_FemCult" text="以文化為視角，探討女性的參與度和貢獻" />
+    <string id="LS_S_FemEmpire" text="女性專享：帝國系列" />
+    <string id="LS_S_FemSturgia" text="女性比例：斯圖爾吉亞派" />
+    <string id="LS_S_FemAserai" text="女性使用者比例：Aserai" />
+    <string id="LS_S_FemVlandia" text="女性使用者比例：Vlandia" />
+    <string id="LS_S_FemBattania" text="女性使用者分享：巴塔尼亞" />
+    <string id="LS_S_FemKhuzait" text="女性比例：庫扎伊特族" />
+    <string id="LS_S_FemNord" text="女性使用者比例：Nord" />
+    <string id="LS_S_FemCult_H" text="該文化中，新任命的士兵中女性所佔的百分比。當數值為 -1 時，該文化將使用“女性士兵比例”這一數值。預設：-1。" />
+    <string id="LS_S_Fallen" text="公布陣亡老兵的姓名" />
+    <string id="LS_S_Fallen_H" text="當一位經驗豐富的士兵陣亡時，螢幕上會顯示該士兵的姓名、他參與過的戰役以及他擊殺的敵人數量。預設：開啟。" />
+    <string id="LS_S_Veteran" text="成為老兵所需的戰鬥次數" />
+    <string id="LS_S_Veteran_H" text="士兵參加過這麼多次戰鬥後，陣亡時才會以姓名公布消息。預設：5。" />
+    <string id="LS_S_Captured" text="被俘士兵保留他們的記錄" />
+    <string id="LS_S_Captured_H" text="當一名被俘士兵返回您的氏族時，他將重新獲得自己的姓名和相關記錄。預設：開啟。" />
+    <string id="LS_G_PartyScreen" text="部隊介面" />
+    <string id="LS_S_TroopTip" text="顯示一個部隊中所有士兵的姓名" />
+    <string id="LS_S_TroopTip_H" text="當您在部隊介面中選擇一個部隊時，該部隊中士兵的姓名將會顯示出來。預設：開啟。" />
+    <string id="LS_S_Shown" text="每個部隊顯示的士兵姓名數量" />
+    <string id="LS_S_Shown_H" text="將游標指向一個部隊時，最多顯示這麼多名士兵的姓名。經驗最豐富的士兵排在最前面。預設：10。" />
+    <string id="LS_S_RoleTip" text="展示英雄在戰場上的作用" />
+    <string id="LS_S_RoleTip_H" text="在戰場上，將滑鼠懸停在某個英雄角色上，可以顯示該角色是作為步兵、遠端單位、騎兵還是騎射手進行戰鬥。預設：開啟。" />
+    <string id="LS_G_Talk" text="與士兵的對話" />
+    <string id="LS_S_Talk" text="與士兵交流" />
+    <string id="LS_S_Talk_H" text="您可以透過兵力畫面與您的士兵們互動，也可以在和平的場景中與他們對話。預設：開啟。" />
+    <string id="LS_S_Garrison" text="與守衛您城堡的士兵們交流" />
+    <string id="LS_S_Garrison_H" text="與您所在的家族在各個城鎮和城堡中遇到的駐紮士兵交談。預設：開啟。" />
+    <string id="LS_G_Promotion" text="晉升" />
+    <string id="LS_S_Promote" text="士兵可以成為同伴" />
+    <string id="LS_S_Promote_H" text="戰鬥結束後，系統會詢問您是否讓表現出色的士兵成為您的同伴。預設：開啟。" />
+    <string id="LS_S_Kills" text="成為同伴所需的擊殺敵人數量" />
+    <string id="LS_S_Kills_H" text="在您被要求將一名士兵轉為您的同伴之前，這位士兵必須擊殺的敵人數量。預設：10。" />
+    <string id="LS_S_Battles" text="成為同伴所需的戰鬥次數" />
+    <string id="LS_S_Battles_H" text="在您被要求將一名士兵選為您的同伴之前，這位士兵必須經歷的戰鬥次數。預設：5。" />
+    <string id="LS_S_PerBattle" text="每場戰鬥後詢問晉升的士兵數量" />
+    <string id="LS_S_PerBattle_H" text="在一次戰鬥結束後，系統會向您推薦一定數量的士兵，供您晉升。如果該數字為 0，則表示沒有任何士兵可以被推薦晉升。預設：1。" />
+    <string id="LS_G_Companions" text="同伴" />
+    <string id="LS_S_Slots" text="每個氏族等級額外可使用的同伴名額" />
+    <string id="LS_S_Slots_H" text="為每個氏族等級增加指定數量的同伴名額。當數值為0時，限制將與遊戲本身的限制相同。預設：0。" />
+    <string id="LS_S_Shared" text="並肩作戰提升關係" />
+    <string id="LS_S_Shared_H" text="與您一同戰鬥的同伴，會與您建立關係。預設：開啟。" />
+    <string id="LS_S_RelBattle" text="共同參與戰鬥後，雙方關係提升的程度" />
+    <string id="LS_S_RelBattle_H" text="同伴每次與您並肩作戰後增加的關係值。預設：1。" />
+    <string id="LS_S_Family" text="家庭和宗族" />
+    <string id="LS_S_Family_H" text="您可以收養同伴為子女，認同伴為兄弟姐妹，或讓同伴在您的王國中建立新的家族。預設：開啟。" />
+    <string id="LS_S_Relation" text="收養或建立新家族所需的最低關係" />
+    <string id="LS_S_Relation_H" text="同伴與您的關係必須達到這個數值，您才能收養他們、認作兄弟姐妹或讓他們建立新的家族。數值為-100時沒有要求。預設：-100。" />
+    <string id="LS_S_AgeGap" text="收養的最低年齡差距要求" />
+    <string id="LS_S_AgeGap_H" text="您與您要收養的人之間的年齡差距，必須達到一定的最低年限。預設：16。" />
+    <string id="LS_S_ClanFam" text="親屬加入新家族" />
+    <string id="LS_S_ClanFam_H" text="一位同伴建立氏族時，會將家人納入其中：父母、兄弟姐妹、叔叔、阿姨和表親。你的氏族中的配偶和子女也會加入。如果一個氏族是由較早的同伴建立的，而該氏族的領袖是唯一的，那麼這些成員會在一天之內加入。預設：開啟。" />
+    <string id="LS_S_ClanRel" text="加入新家族的親屬人數" />
+    <string id="LS_S_ClanRel_H" text="英雄人物加入新氏族時，會帶來一定數量的親屬。其中，父母是最優先考慮的。預設：6。" />
+    <string id="LS_S_Offers" text="向英雄贈送金幣" />
+    <string id="LS_S_Offers_H" text="如同對待領主一般，向同伴和旅人贈送黃金。預設：開啟。" />
+    <string id="LS_S_Growth" text="透過戰鬥提升技能" />
+    <string id="LS_S_Growth_H" text="每一位在戰鬥中奮戰的英雄，都能從中獲得經驗和技能。預設：開啟。" />
+    <string id="LS_S_Xp" text="每場戰鬥的技能經驗值" />
+    <string id="LS_S_Xp_H" text="戰鬥結束後，英雄會獲得經驗值，這些經驗值將平均分配到他們最擅長的前三項戰鬥技能上。預設：600。" />
+    <string id="LS_G_Wanderers" text="流浪英雄" />
+    <string id="LS_S_More" text="城鎮中出現更多流浪英雄" />
+    <string id="LS_S_More_H" text="它會控制每個城鎮中游蕩英雄的數量，使其保持在最小值和最大值之間。如果此選項關閉，遊戲將自行決定英雄的數量。預設：開啟。" />
+    <string id="LS_S_WMin" text="每個城鎮的流浪英雄最低數量" />
+    <string id="LS_S_WMin_H" text="當您抵達時，這個城鎮裡至少會有這麼多尚未被僱傭的遊蕩英雄。預設：1。" />
+    <string id="LS_S_WMax" text="每個城鎮的流浪英雄最高數量" />
+    <string id="LS_S_WMax_H" text="只有當城鎮中的流浪英雄數量少於這個數值時，才會新增流浪英雄。 且新增數量永遠不會低於最小值。預設：3。" />
+    <string id="LS_S_Center" text="流浪英雄出現在城鎮中心的機率" />
+    <string id="LS_S_Center_H" text="每天，一位尚未被僱用的流浪英雄出現在城鎮中心而非酒館的機率，以百分比表示。當該數值為 0 時，所有流浪英雄都會待在酒館裡。預設：50。" />
+    <string id="LS_S_Join" text="流浪英雄請求加入您的隊伍" />
+    <string id="LS_S_Join_H" text="流浪者會請求加入您的隊伍，但前提是您還有空餘的同伴名額，並且您的戰團還有可用空間。預設：開啟。" />
+    <string id="LS_S_JoinBase" text="一位流浪英雄請求加入你的隊伍的機率" />
+    <string id="LS_S_JoinBase_H" text="每天，一位流浪英雄加入你的隊伍的機率，以百分比表示。你的名望越高，這個機率就越高。一位你尚未見過的英雄，首先會向你講述他們的故事，然後才會提出加入的請求。預設：10。" />
+    <string id="LS_S_JoinMax" text="流浪英雄請求加入的最高機率" />
+    <string id="LS_S_JoinMax_H" text="無論您擁有多少名望，這個數值永遠不會超過這個上限。每增加100點名望，數值就會增加1點。預設：60。" />
+    <string id="LS_S_Skilled" text="從不免費加入的流浪英雄比例" />
+    <string id="LS_S_Skilled_H" text="這些遊蕩英雄中，最優秀的那些，只能透過支付費用來僱用。 其餘的英雄則可以免費加入您的隊伍。預設：30。" />
+    <string id="LS_S_Seek" text="流浪英雄希望與您交談" />
+    <string id="LS_S_Seek_H" text="當您的名聲遠揚時，您進入城鎮後，當地的一位流浪英雄會前來請求與您交談。預設：開啟。" />
+    <string id="LS_S_SeekRenown" text="流浪英雄主動找您所需的家族聲望" />
+    <string id="LS_S_SeekRenown_H" text="您的家族需要達到一定的聲望值，才能吸引那些四處遊歷的英雄前來拜訪。預設：300。" />
+    <string id="LS_S_Update" text="更新通知" />
+    <string id="LS_S_Update_H" text="每次啟動遊戲時，向 alkeari.com 查詢一次 Living Soldiers 的最新版本，有新版本時顯示一則訊息。不會傳送任何關於你或你的遊戲的資訊。預設：開啟。" />
+    <string id="LS_Update" text="Living Soldiers {NEWER} 已發布。你正在使用 {CURRENT}。" />
+    <string id="LS_Fallen" text="{NAME}陣亡了，在您的旗幟下共參加{BATTLES}次戰鬥，擊殺{KILLS}名敵人。" />
+    <string id="LS_Seek_Body" text="{NAME}聽說您目前在{TOWN}，並希望與您交談。" />
+    <string id="LS_Seek_Title" text="一位流浪者正在尋找您" />
+    <string id="LS_Seek_Yes" text="同意開始對話" />
+    <string id="LS_Seek_No" text="拒絕對話" />
+    <string id="LS_L_Recognize_0" text="你是{CLAN}家族的{PLAYER.NAME}，對吧？" />
+    <string id="LS_L_Recognize_1" text="{PLAYER.NAME}！如果我沒記錯的話，你是{CLAN}家族的人。" />
+    <string id="LS_L_Recognize_2" text="我認得那面旗幟。{CLAN}。看來您一定是{PLAYER.NAME}。" />
+    <string id="LS_L_Recognize_3" text="原來你就是人們所說的那個{?PLAYER.GENDER}女人{?}男人{\?}，{PLAYER.NAME}。{CLAN}家族的，對嗎？" />
+    <string id="LS_L_Recognize_4" text="恕我冒昧，您是{PLAYER.NAME}嗎？{CLAN}家族的？" />
+    <string id="LS_L_Recognize_5" text="聽說{CLAN}家族的{PLAYER.NAME}來到了城裡。我一直盼著這是真的。" />
+    <string id="LS_L_Recognize_6" text="{CLAN}。那些顏色我在哪裡都認得出來。你是{PLAYER.NAME}，對吧？" />
+    <string id="LS_L_Recognize_7" text="幸會，{CLAN}家族的{PLAYER.NAME}。你的名聲早已傳開。" />
+    <string id="LS_L_Victory_0" text="聽說不到{DAYS}天前，你擊潰了{ENEMY}。" />
+    <string id="LS_L_Victory_1" text="人們還在議論你如何擊敗{ENEMY}。" />
+    <string id="LS_L_Victory_2" text="我聽說了你對{ENEMY}做了什麼。整個酒館的人都知道。" />
+    <string id="LS_L_Victory_3" text="有個人帶來了{ENEMY}的消息。他說{ENEMY}被打敗了，而且是敗在你手裡。" />
+    <string id="LS_L_Tournament_0" text="我親眼看到了你在{PLACE}的錦標賽上獲勝。或者，我從十幾個人那裡聽說了這件事。" />
+    <string id="LS_L_Tournament_1" text="{PLACE}錦標賽的冠軍，就在這裡站著。" />
+    <string id="LS_L_Tournament_2" text="據說在{PLACE}的競技場上，沒有人能與您匹敵。" />
+    <string id="LS_L_Tournament_3" text="你在{PLACE}的錦標賽中獲勝，是所有人都津津樂道的話題。" />
+    <string id="LS_L_Conquest_0" text="你攻下了{PLACE}。這可不是一件小事。" />
+    <string id="LS_L_Conquest_1" text="他們說，現在{PLACE}的旗幟已經屬於你了。" />
+    <string id="LS_L_Conquest_2" text="我聽說{PLACE}的城牆在你面前根本無法抵擋。" />
+    <string id="LS_L_Conquest_3" text="{PLACE}最終被你攻陷了。人們都會注意到這種事。" />
+    <string id="LS_L_Renown_0" text="我聽說了許多關於你們家族的奇妙故事。" />
+    <string id="LS_L_Renown_1" text="你的名字，從這裡到海岸邊，幾乎在每個酒館裡都能聽到。" />
+    <string id="LS_L_Renown_2" text="關於你們家族，現在正在傳唱著歌謠。 大部分都是不太好的傳聞，但確實有歌謠在流傳。" />
+    <string id="LS_L_Renown_3" text="人們對你的氏族既敬佩，又帶著一絲畏懼。" />
+    <string id="LS_L_Renown_4" text="就連商人也知道你的名字，他們只關心金錢，其他什麼都不在乎。" />
+    <string id="LS_L_Equal_0" text="我曾獨自經歷過許多戰鬥。我認為，如果我們並肩作戰，將會事半功倍。" />
+    <string id="LS_L_Equal_1" text="我不是個新手，我會在你身邊並肩作戰，絕不會在你身後。" />
+    <string id="LS_L_Equal_2" text="我想我們走過的路，或許有些相似之處。 讓我們一起走完這段路吧。" />
+    <string id="LS_L_Equal_3" text="我不需要一位主人。我希望找到一位真正值得合作的夥伴。" />
+    <string id="LS_L_Superior_0" text="我很榮幸能為您效力。" />
+    <string id="LS_L_Superior_1" text="我知道自己的位置，而且我希望能在您的隊伍中找到我的位置。" />
+    <string id="LS_L_Superior_2" text="為像您這樣的人效力，將會讓我的人生更上一層樓。" />
+    <string id="LS_L_Superior_3" text="請給我一個在你們中的位置，我會證明我值得。" />
+    <string id="LS_L_Ticket_0" text="我在這座城鎮裡待得太久了。看來你能帶我離開這裡。" />
+    <string id="LS_L_Ticket_1" text="無論你打算去哪裡，肯定比這裡更有趣。" />
+    <string id="LS_L_Ticket_2" text="我渴望看看這個世界，而您似乎已經見識了它的方方面面。" />
+    <string id="LS_L_Ticket_3" text="你的身邊總是伴隨著各種故事。我很希望能參與其中一些故事。" />
+    <string id="LS_L_Promise_0" text="我可以和您一起嗎？我保證我不會拖您的後腿。" />
+    <string id="LS_L_Promise_1" text="請帶我一起去。我不需要任何報酬。" />
+    <string id="LS_L_Promise_2" text="讓我跟您一同前往吧。您絕對不會後悔的。" />
+    <string id="LS_L_Promise_3" text="如果您願意，我很樂意加入您的隊伍。我不需要報酬。" />
+    <string id="LS_L_Promise_4" text="還能再多收一個人嗎？我不會白吃飯的。" />
+    <string id="LS_L_Promise_5" text="只要您一聲令下，我便效忠於您。我所求的，只是一個容身之所。" />
+    <string id="LS_L_SoldierDeed_0" text="{?PLAYER.GENDER}夫人{?}大人{\?}，我們把{ENEMY}打得落荒而逃。士兵們至今還在談論這件事。" />
+    <string id="LS_L_SoldierDeed_1" text="打完{ENEMY}那一仗，就算是刀山火海我也跟著您。" />
+    <string id="LS_L_SoldierDeed_2" text="我仍然能感受到與{ENEMY}戰鬥時留下的傷痛。雖然如此，但一切都是值得的。" />
+    <string id="LS_L_SoldierDeed_3" text="{?PLAYER.GENDER}夫人{?}大人{\?}，我在{PLACE}的競技場上看到了您。一半的士兵都押您贏，是有眼光的那一半。" />
+    <string id="LS_L_SoldierDeed_4" text="{PLACE}錦標賽的冠軍！士兵們很榮幸能跟隨您出征。" />
+    <string id="LS_L_SoldierDeed_5" text="現在{PLACE}已經屬於我們了。我從來沒想過自己會站在那座城牆上。" />
+    <string id="LS_L_SoldierDeed_6" text="真難以置信，我們竟然攻下了{PLACE}。我總是抬頭看著那面旗幟。" />
+    <string id="LS_Talk_Greeting_6" text="我是{NAME}，{?PLAYER.GENDER}女士{?}大人{\?}。您帶來了麵包嗎？" />
+    <string id="LS_Talk_Greeting_6_1" text="{?PLAYER.GENDER}女士。我叫{NAME}。很抱歉打擾了。這{?}大人，我是{NAME}。 抱歉打擾了，可能有些聲音比較大。那{\?}是我的肚子在叫。" />
+    <string id="LS_Talk_Greeting_6_2" text="我是{NAME}。如果這是關於晚餐的事情，{?PLAYER.GENDER}女士{?}大人{\?}，我正在聽。" />
+    <string id="LS_Talk_Greeting_6_3" text="{?PLAYER.GENDER}夫{?}大{\?}人，我是{NAME}。如果我吃了一些東西，我就可以挺得更直了。" />
+    <string id="LS_Talk_Greeting_6_4" text="{?PLAYER.GENDER}夫{?}大{\?}人，我是{NAME}。今天我們所有人都有點困難。食物不夠，而且大家的情緒也都不太好。" />
+    <string id="LS_Talk_Arm_0" text="他們告訴我，一旦雙方陣線交匯，戰鬥就只剩下肩膀和腳的碰撞。" />
+    <string id="LS_Talk_Arm_0_1" text="他們把我安排在陣地的中央，那裡經驗豐富的士兵隨時可以抓住我的衣領。" />
+    <string id="LS_Talk_Arm_0_2" text="我聽說，在地面作戰時，最重要的是不要第一個後退。" />
+    <string id="LS_Talk_Arm_0_3" text="{?PLAYER.GENDER}夫人，我將親自上前。這會給你一些思考的時間。或許，太多{?}我將親自上前，長官。這樣可以給您爭取一些思考的時間。但恐怕時間太長{\?}了。" />
+    <string id="LS_Talk_Arm_0_4" text="我們不斷練習如何縮短距離，直到我的雙腿都開始顫抖。" />
+    <string id="LS_Talk_Arm_1" text="在如此擁擠的戰場上，你幾乎都抬不起手臂，更別說擊倒敵人了。" />
+    <string id="LS_Talk_Arm_1_1" text="我向前推，他們則向後抵擋。在地面作戰，大部分情況就是這樣。" />
+    <string id="LS_Talk_Arm_1_2" text="總是有人在我左邊，他們總是搶先一步。" />
+    <string id="LS_Talk_Arm_1_3" text="我出擊，他們閃避。我會學習的。" />
+    <string id="LS_Talk_Arm_1_4" text="在地面上，你只能看到一個頭盔的背面，以及一個士兵眼睛的眼白。" />
+    <string id="LS_Talk_Arm_2" text="在地面上作戰，非常危險。你甚至能在真正接觸到敵人之前，就聞到他們的氣味。" />
+    <string id="LS_Talk_Arm_2_1" text="緊緊跟在你身邊的人，也要緊緊跟在你身邊。這就是我所知道的一切。" />
+    <string id="LS_Talk_Arm_2_2" text="在戰場上，能堅持到最後、還擁有呼吸的人，才能贏得勝利。" />
+    <string id="LS_Talk_Arm_2_3" text="歌謠唱的都是騎兵。守住陣地的是我們。" />
+    <string id="LS_Talk_Arm_2_4" text="當他們發起衝鋒時，你務必穩住腳步，身體前傾。 之後的一切，就只剩下運氣和喧囂了。" />
+    <string id="LS_Talk_Arm_3" text="在訓練場上，我總是能準確地擊中目標。訓練場上的靶子不會主動衝向你。" />
+    <string id="LS_Talk_Arm_3_1" text="他們說要先呼氣，然後再射箭。但我大部分時候都忘了呼吸這回事。" />
+    <string id="LS_Talk_Arm_3_2" text="我必須站在隊伍的後方，然後越過隊伍射擊。我只希望我不要誤傷自己的同伴。" />
+    <string id="LS_Talk_Arm_3_3" text="我一直在練習我的瞄準。士官長已經不再總是躲閃了。" />
+    <string id="LS_Talk_Arm_3_4" text="現在我總是用步數來衡量一切。我想那棵樹大概有八十步那麼遠。" />
+    <string id="LS_Talk_Arm_4" text="我射箭，他們移動。" />
+    <string id="LS_Talk_Arm_4_1" text="{?PLAYER.GENDER}夫人{?}大人{\?}，我有很多箭都射在了敵人旁邊。只是旁邊。" />
+    <string id="LS_Talk_Arm_4_2" text="在所有人同時開火的情況下，又怎麼能確定哪一箭是我的呢？唉，恐怕不是我的。" />
+    <string id="LS_Talk_Arm_4_3" text="我總是太早放箭。他們說，大地開始震動的時候，每個人都會這樣。" />
+    <string id="LS_Talk_Arm_4_4" text="風把我的大部分都吹走了。我把責任歸咎於這該死的風。" />
+    <string id="LS_Talk_Arm_5" text="你可能會在人群中注意到某個人，但轉眼間，他又不見了。這真是一種奇怪的相遇方式。" />
+    <string id="LS_Talk_Arm_5_1" text="從那邊可以看到整個戰場。有些日子，我寧願看不到。" />
+    <string id="LS_Talk_Arm_5_2" text="瞄準的是他要去的方向，而不是他現在的位置。這件事情我花了很長時間才明白。" />
+    <string id="LS_Talk_Arm_5_3" text="在他們抵達之前，一切都很平靜。但一旦他們來到我們面前，一切就變得截然不同。" />
+    <string id="LS_Talk_Arm_5_4" text="{?PLAYER.GENDER}女士，只要給我一個稍微高一點的有利位置，以及一個視野開闊的地方，我就能勝任我的工作，並值得我的報酬{?}大人，只要給我一個稍微高一點的據點，以及一個視野開闊的位置，我一定能勝任，並值得這份薪水{\?}。" />
+    <string id="LS_Talk_Arm_6" text="我的馬比我更聰明。我打算讓牠率先衝鋒。" />
+    <string id="LS_Talk_Arm_6_1" text="我可以整天騎馬。不過，有人說，在戰場上騎馬與平時的騎馬是完全不同的。" />
+    <string id="LS_Talk_Arm_6_2" text="我們總是抓住每一個機會來練習衝鋒。最困難的部分是控制住馬匹，避免它突然停下來。" />
+    <string id="LS_Talk_Arm_6_3" text="老實說，我比擔心自己，更擔心我的戰馬。" />
+    <string id="LS_Talk_Arm_6_4" text="他們告訴我，騎馬時要保持腳跟穩定，並且不要低頭看地面。" />
+    <string id="LS_Talk_Arm_7" text="在全速衝刺時，你只有一次機會可以攻擊敵人，一旦衝過去，就很難再有機會了。" />
+    <string id="LS_Talk_Arm_7_1" text="我曾衝入其中，但沒有擊中任何人。我的馬匹造成的傷害，可能比我還要多。" />
+    <string id="LS_Talk_Arm_7_2" text="等到我控制好戰馬的方向時，其他士兵已經完成了他們的任務。" />
+    <string id="LS_Talk_Arm_7_3" text="{?PLAYER.GENDER}夫人，我衝鋒的速度太快了。馬兒喜歡這樣，但我瞄準卻不太理想{?}先生，我總是衝得太快。馬兒喜歡這樣，但我瞄準卻不太準{\?}。" />
+    <string id="LS_Talk_Arm_7_4" text="我一直坐在馬背上。這已經算是一件值得驕傲的事情了。" />
+    <string id="LS_Talk_Arm_8" text="衝上去，騎馬穿過敵陣，轉彎，再衝一次。千萬不要在中途停下來。那些地方是騎兵最容易喪命的地方。" />
+    <string id="LS_Talk_Arm_8_1" text="大地在震動，他們知道我們來了。戰鬥的一半勝利，就在這一刻。" />
+    <string id="LS_Talk_Arm_8_2" text="我的戰馬完成了一半的工作。我只需要指引方向。" />
+    <string id="LS_Talk_Arm_8_3" text="{?PLAYER.GENDER}女士，請給我一塊平坦、乾燥的地面。泥濘{?}先生，請給我一片平坦、乾燥的地面。泥濘的地面{\?}比任何敵人都更能奪走騎手的性命。" />
+    <string id="LS_Talk_Arm_8_4" text="在奔跑的時候，你聽不到太多聲音。只有馬蹄的聲響，以及你自己的呼吸聲。" />
+    <string id="LS_Talk_Arm_9" text="他們說，騎馬的同時還要射箭，好像一個人有四隻手一樣。" />
+    <string id="LS_Talk_Arm_9_1" text="我擅長騎馬，也擅長射箭。不過，要同時做到這兩項，我還需要再多加練習。" />
+    <string id="LS_Talk_Arm_9_2" text="我的馬很討厭訓練用的木樁。我想我曾經不小心用馬鞭打到他的耳朵。" />
+    <string id="LS_Talk_Arm_9_3" text="他們說我們作戰時要緊緊跟隨，射箭並快速移動。至於快速移動，我已經很擅長了。" />
+    <string id="LS_Talk_Arm_9_4" text="在所有四蹄都離開地面的時候，你才能開火。我還在數蹄子呢。" />
+    <string id="LS_Talk_Arm_10" text="一切都在移動，{?PLAYER.GENDER}女士{?}長官{\?}。我、我的馬、還有他們。我的箭矢射出的方向，就在這其中。" />
+    <string id="LS_Talk_Arm_10_1" text="我曾在戰場上追逐過許多人，但他們都只是被我嚇到了而已。" />
+    <string id="LS_Talk_Arm_10_2" text="我站著的時候射得很準。但這匹馬從來沒有停下來過。" />
+    <string id="LS_Talk_Arm_10_3" text="我們讓他們不斷地轉圈。 最終擊敗他們的，是另一個人。" />
+    <string id="LS_Talk_Arm_10_4" text="我大概花了一半的戰鬥時間都在尋找可以轉彎的空間。" />
+    <string id="LS_Talk_Arm_11" text="他們追趕，我們逃跑，同時我們一邊跑一邊射箭。他們永遠學不會。" />
+    <string id="LS_Talk_Arm_11_1" text="保持在他們攻擊範圍之外，激怒他們。 憤怒的人會露出破綻。" />
+    <string id="LS_Talk_Arm_11_2" text="一切都取決於馬。我的馬總是保持穩定，剩下的就交給我了。" />
+    <string id="LS_Talk_Arm_11_3" text="{?PLAYER.GENDER}女士，最糟糕的就是樹木。只要是開闊的平地{?}最糟糕的就是樹木，長官。只要是開闊地帶{\?}，就沒人能靠近我們。" />
+    <string id="LS_Talk_Arm_11_4" text="我讓步兵們先穩住敵人，然後我繞到敵人的後方。" />
+    <string id="LS_Talk_Camp_0" text="全身裝備在空腹時會顯得格外沉重。" />
+    <string id="LS_Talk_Camp_0_1" text="那些步行士兵會最先感受到，尤其是在腿部。" />
+    <string id="LS_Talk_Camp_0_2" text="我願意用我一半的裝備來換取一整 loaf (一種麵包)，而且那樣做我會覺得輕鬆不少。" />
+    <string id="LS_Talk_Camp_0_3" text="餓得膝蓋發抖的時候，是守不住陣地的。" />
+    <string id="LS_Talk_Camp_1" text="今天一整天都要站著，而且沒有人說話，真是漫長。" />
+    <string id="LS_Talk_Camp_1_1" text="我們這些行軍的士兵，步履遲緩，您應該已經注意到了。" />
+    <string id="LS_Talk_Camp_1_2" text="我的雙腳已經疲憊不堪，我的心也快要跟不上來了。" />
+    <string id="LS_Talk_Camp_1_3" text="{?PLAYER.GENDER}夫人，當那些步兵停止抱怨的時候，那才是值得擔憂的時候{?}大人，當士兵們不再抱怨時，那才是我們應該擔心的時刻{\?}。" />
+    <string id="LS_Talk_Camp_2" text="我的雙腳已經變得像馬蹄一樣堅硬，我很為此感到自豪。" />
+    <string id="LS_Talk_Camp_2_1" text="士官長已經讓我們保持了整齊的隊形，而且一半的士兵甚至還喜歡這樣。" />
+    <string id="LS_Talk_Camp_2_2" text="我身邊的士兵都是好樣的，無論是在我的左邊還是右邊。對於一名步兵來說，這已經足夠了。" />
+    <string id="LS_Talk_Camp_2_3" text="我找到了一雙合腳的靴子。為了這雙靴子，我願意與全世界為敵。" />
+    <string id="LS_Talk_Camp_3" text="我的手在沒吃東西的時候會顫抖，而顫抖的手無法準確瞄準。" />
+    <string id="LS_Talk_Camp_3_1" text="今天早上，我嘗試去捕獵一隻野兔。我沒能成功，從那以後我就一直想著這件事。" />
+    <string id="LS_Talk_Camp_3_2" text="飢餓已經影響到我的視線。我現在總是眯著眼睛看東西。" />
+    <string id="LS_Talk_Camp_3_3" text="弓箭手們奉命外出尋找獵物。我們找到了一隻烏鴉。" />
+    <string id="LS_Talk_Camp_4" text="我坐在這裡，一遍又一遍地檢查我的裝備。這總比胡思亂想要好。" />
+    <string id="LS_Talk_Camp_4_1" text="最近我總是心煩意亂，難以集中注意力瞄準目標。" />
+    <string id="LS_Talk_Camp_4_2" text="最近，弓箭手們都比較沉默。似乎沒有人有什麼特別想說的。" />
+    <string id="LS_Talk_Camp_4_3" text="我的箭術只有在全心投入時才能發揮，而現在，我的心並不在這裡。" />
+    <string id="LS_Talk_Camp_5" text="我的手很穩，我的視線也很清晰。對於一名弓箭手來說，這已經是最好的狀態了。" />
+    <string id="LS_Talk_Camp_5_1" text="早上，弓箭手們正在進行一場比賽。我不是最後一名。" />
+    <string id="LS_Talk_Camp_5_2" text="我的裝備已經清理乾淨，準備就緒。 您可能會驚訝，這能給我帶來多大的安心。" />
+    <string id="LS_Talk_Camp_5_3" text="我睡得很安穩，而且我的視力也很敏銳。這對於一名弓箭手來說，就是最重要的。" />
+    <string id="LS_Talk_Camp_6" text="我把最後一個蘋果餵給我的馬。牠仍然用一種好像我偷走了牠東西的眼神看著我。" />
+    <string id="LS_Talk_Camp_6_1" text="至少，那些馬還能找到草。我開始有點羨慕它們了。" />
+    <string id="LS_Talk_Camp_6_2" text="{?PLAYER.GENDER}夫人，有些同袍的眼神，我不太喜歡他們那樣打量{?}大人，有些同袍的眼神，我不太喜歡他們那樣看著{\?}我的馬。" />
+    <string id="LS_Talk_Camp_6_3" text="一位飢腸轆轆的騎兵坐姿不穩，而馬匹也察覺到了。" />
+    <string id="LS_Talk_Camp_7" text="我的馬垂著頭。牠們會感染我們的情緒。" />
+    <string id="LS_Talk_Camp_7_1" text="最近，我跟馬說話的時間，比跟士兵們交流的時間還要多。" />
+    <string id="LS_Talk_Camp_7_2" text="我每天都要幫他梳理兩次毛，只是為了讓事情朝著好的方向發展。" />
+    <string id="LS_Talk_Camp_7_3" text="我發現自己總是忍不住望向遠方，而且我有一匹速度很快的馬。我只是實話實說。" />
+    <string id="LS_Talk_Camp_8" text="我的馬匹狀況良好，而我也一樣，而且是先馬匹，再我。" />
+    <string id="LS_Talk_Camp_8_1" text="馬匹換了新馬蹄，鋪了乾燥的稻草，還能曬到一點陽光。 這真是個好日子。" />
+    <string id="LS_Talk_Camp_8_2" text="他吃得很飽，而且總是踢打著其他的馬。那是一匹快樂的馬。" />
+    <string id="LS_Talk_Camp_8_3" text="今天早上，我毫無理由地讓他以最快的速度奔跑了一段路。" />
+    <string id="LS_Talk_Camp_9" text="肚子餓得咕咕叫，真很難騎在馬背上，集中精神瞄準目標。" />
+    <string id="LS_Talk_Camp_9_1" text="我們出征去狩獵，結果只帶回了一匹疲憊的馬，除此之外什麼也沒找到。" />
+    <string id="LS_Talk_Camp_9_2" text="馬兒可以吃到青草，而我只能看著它吃。" />
+    <string id="LS_Talk_Camp_9_3" text="我騎在馬上，朝一隻鳥射擊了。那隻鳥沒事，但我卻受了傷。" />
+    <string id="LS_Talk_Camp_10" text="我晚上常常獨自外出。這樣比待在營地裡輕鬆多了。" />
+    <string id="LS_Talk_Camp_10_1" text="當我的身體重心降低時，馬匹會感覺到，然後它就會跑不穩。" />
+    <string id="LS_Talk_Camp_10_2" text="大人，我們騎兵們以前經常互相比賽。已經有一段時間沒有人提起這件事了。" />
+    <string id="LS_Talk_Camp_10_3" text="我負責照料戰馬和我的裝備，並且我會守口如瓶。" />
+    <string id="LS_Talk_Camp_11" text="我的戰馬精神十足，我的箭術也十分精準。請給我找個人，讓我去捉弄一下。" />
+    <string id="LS_Talk_Camp_11_1" text="今天早上我們進行了射箭比賽，我以奔跑的狀態完成了射擊，而且擊中了靶心。您可以問問其他人。" />
+    <string id="LS_Talk_Camp_11_2" text="{?PLAYER.GENDER}夫人，我今天既有匹好馬，也有穩健的手{?}大人，我今天有一匹好馬，而且我的手也穩穩的{\?}。" />
+    <string id="LS_Talk_Camp_11_3" text="我可以從這裡騎馬前往海邊，到達那裡後就可以射擊海鷗了。" />
+    <string id="LS_Talk_Food_0" text="他們已經注意到補給正在減少。我估計再過幾天就會耗盡。" />
+    <string id="LS_Talk_Food_0_1" text="他們也在清點物資。現在應該很快了。" />
+    <string id="LS_Talk_Food_0_2" text="廚師現在正在計算每份的食物量。雖然大家都知道，但還沒有人直接說出來。" />
+    <string id="LS_Talk_Food_0_3" text="{?PLAYER.GENDER}夫人，我們{?}大人，我們可能{\?}很快就需要購買食物了。廚師親自告訴我這件事的。" />
+    <string id="LS_Talk_Food_1" text="食物足夠，雖然每天都吃差不多一樣的東西。" />
+    <string id="LS_Talk_Food_1_1" text="食物能讓你飽足。沒有人要求它做更多的事情。" />
+    <string id="LS_Talk_Food_1_2" text="廚師說，豐富多樣的食物是給貴族享用的。士兵們則私下議論著廚師。" />
+    <string id="LS_Talk_Food_1_3" text="大人，士兵們希望能換一些新的食物。 {?PLAYER.GENDER}無論是什麼都行{?}任何東西都可以{\?}。" />
+    <string id="LS_Talk_Food_2" text="而且伙食不錯。 幾乎每個晚上都有不同的菜餚。" />
+    <string id="LS_Talk_Food_2_1" text="他們甚至開始稱讚廚師了。他現在都不知道該如何是好了。" />
+    <string id="LS_Talk_Food_2_2" text="我仔細聆聽了，沒有人對晚餐提出任何抱怨。" />
+    <string id="LS_Talk_Food_2_3" text="{?PLAYER.GENDER}夫人，我們的伙食比一些城鎮{?}大人，我們的伙食比一些城鎮裡的{\?}還要好。士兵們都知道應該感謝誰。" />
+    <string id="LS_Talk_Food_3" text="士兵們都吃飽了，而且沒有人對廚師有任何不滿。" />
+    <string id="LS_Talk_Food_3_1" text="食物還算不錯，所以他們只能找其他理由來抱怨了。" />
+    <string id="LS_Talk_Food_3_2" text="他們吃東西，而且沒有抱怨。這已經是對我們最好的讚揚了。" />
+    <string id="LS_Talk_Food_3_3" text="{?PLAYER.GENDER}夫人，沒有人會捱餓上床。這能避免人們{?}大人，沒有人會捱餓上床。這能有效避免{\?}情緒激動。" />
+    <string id="LS_Talk_Mood_0" text="他們的內心如同他們的肚子一樣空虛。 {?PLAYER.GENDER}請您小心，女士{?}閣下請務必小心{\?}。" />
+    <string id="LS_Talk_Mood_0_1" text="有人提議要在夜間偷偷溜走。" />
+    <string id="LS_Talk_Mood_0_2" text="沒有人拿這件事開玩笑。正因為如此，我才知道情況很嚴重。" />
+    <string id="LS_Talk_Mood_0_3" text="他們已經沒有耐心再忍受飢餓了。" />
+    <string id="LS_Talk_Mood_1" text="他們或許還能忍耐一段時間。但不會永遠。" />
+    <string id="LS_Talk_Mood_1_1" text="他們可能會抱怨，但他們仍然堅守在自己的崗位上。" />
+    <string id="LS_Talk_Mood_1_2" text="情況還沒變得糟糕。我會想辦法阻止事態惡化。" />
+    <string id="LS_Talk_Mood_1_3" text="他們當中大多數人認為您一定有計劃。我告訴他們，您確實有計劃。" />
+    <string id="LS_Talk_Mood_2" text="他們反應還不錯，我得說。他們信任您。" />
+    <string id="LS_Talk_Mood_2_1" text="雖然如此，他們還是會拿這件事開玩笑。 真的是一群好人。" />
+    <string id="LS_Talk_Mood_2_2" text="其他士兵早就損失了一半了，但他們還在堅持。" />
+    <string id="LS_Talk_Mood_2_3" text="他們說，他們寧願和你一起捱餓，也不願和別人一起吃飯。" />
+    <string id="LS_Talk_World_0" text="我至今為止，還只看到很少的部分。" />
+    <string id="LS_Talk_World_0_1" text="老實說，我原本以為現在應該會有更多了。" />
+    <string id="LS_Talk_World_0_2" text="到目前為止，這個世界看起來和我們的家鄉很相似，只是泥濘得更多。" />
+    <string id="LS_Talk_World_0_3" text="目前還沒有什麼進展。我可以等待。" />
+    <string id="LS_Talk_World_1" text="我已經看到一部分了。我很想看看剩下的部分。" />
+    <string id="LS_Talk_World_1_1" text="而且，我正在一點一點地完成我的任務，一條道路一條道路地修繕。" />
+    <string id="LS_Talk_World_1_2" text="每條道路對我來說都是全新的，我很慶幸。" />
+    <string id="LS_Talk_World_1_3" text="它比我想像的還要大，而且我們只看到了其中一小部分。" />
+    <string id="LS_Talk_World_2" text="是的，我做到了。我已經數不清走了多少條道路了。" />
+    <string id="LS_Talk_World_2_1" text="您已經信守了承諾，{?PLAYER.GENDER}女士{?}大人{\?}。我看到了許多事情，有些我無法告知。" />
+    <string id="LS_Talk_World_2_2" text="我們已經行進了很遠的路，我絕不會後退一步。" />
+    <string id="LS_Talk_World_2_3" text="家裡的人恐怕不會相信我們經歷過這麼多事。" />
+    <string id="LS_Talk_Travel_0" text="目前還沒有什麼特別的，{?PLAYER.GENDER}夫{?}大{\?}人。我的靴子還很乾淨。" />
+    <string id="LS_Talk_Travel_0_1" text="幾乎沒有。自我加入以來，我們幾乎沒有去過什麼地方。" />
+    <string id="LS_Talk_Travel_0_2" text="這只是一小段道路，除此之外什麼都沒有。" />
+    <string id="LS_Talk_Travel_0_3" text="稍後再問我吧。現在還沒什麼特別的事情可以告訴您。" />
+    <string id="LS_Talk_Travel_0_4" text="目前為止，進展甚微。 我不介意。" />
+    <string id="LS_Talk_Travel_1" text="對我來說，這已經是一筆相當可觀的數目了。" />
+    <string id="LS_Talk_Travel_1_1" text="足以磨損一双靴子。" />
+    <string id="LS_Talk_Travel_1_2" text="比我想像的還要多。我儘量記住他們的名字。" />
+    <string id="LS_Talk_Travel_1_3" text="有些道路狀況良好，但也有一些很差。 大部分都是狀況很差的道路。" />
+    <string id="LS_Talk_Travel_1_4" text="有些路，我會再次走遍；但有些路，我再也不會踏足。" />
+    <string id="LS_Talk_Travel_2" text="{?PLAYER.GENDER}夫人，我實在記不住這麼多城鎮了。它們都長得差不多，讓人難以區分{?}大人，我實在記不住這麼多城鎮了。它們都長得差不多，混在一起了{\?}。" />
+    <string id="LS_Talk_Travel_2_1" text="我已經數不清走了多少條路了。但我的雙腳卻清楚地記得。" />
+    <string id="LS_Talk_Travel_2_2" text="如果我能畫畫，我可以憑記憶為您繪製一張地圖。" />
+    <string id="LS_Talk_Travel_2_3" text="感覺像是卡爾拉迪亞的半個區域，而且大部分都下著雨。" />
+    <string id="LS_Talk_Travel_2_4" text="我們總是到處奔波，對吧？我漸漸喜歡上了這種生活。" />
+    <string id="LS_Talk_Travel_3" text="{?PLAYER.GENDER}夫人，我從未計算過。我總是跟隨著隊伍{?}大人，我從未計算過。我總是跟隨著部隊{\?}的行進方向。" />
+    <string id="LS_Talk_Travel_3_1" text="我不會去計算具體的數字。一天走一段路，然後又是另一天。" />
+    <string id="LS_Talk_Travel_3_2" text="我無法確定。我一直不太擅長看地圖。" />
+    <string id="LS_Talk_Travel_3_3" text="我通常主要注意我面前的道路。" />
+    <string id="LS_Talk_Travel_3_4" text="您比我更清楚，您來決定前進的方向。" />
+    <string id="LS_Talk_Been_0" text="我曾和部隊一起去過{WHERE}，這就是我所瞭解的所有情況。" />
+    <string id="LS_Talk_Been_0_1" text="{WHERE}是唯一我能說出名字的地方。" />
+    <string id="LS_Talk_Been_0_2" text="我確實去過{WHERE}。那真是一段難忘的經歷。" />
+    <string id="LS_Talk_Been_0_3" text="我們去過{WHERE}。我記得這件事，還算清楚。" />
+    <string id="LS_Talk_Been_1" text="最近，我們部隊去了{WHERE}。" />
+    <string id="LS_Talk_Been_1_1" text="我最記得{WHERE}，但我們上次去的就是那裡。" />
+    <string id="LS_Talk_Been_1_2" text="我們最後去過的地方是{WHERE}。" />
+    <string id="LS_Talk_Been_1_3" text="最近，我們一起去了{WHERE}。" />
+    <string id="LS_Talk_HomeSeen_0" text="自我加入軍隊以來，我就在那裡。 感覺那裡的範圍比我想象的要小。" />
+    <string id="LS_Talk_HomeSeen_0_1" text="我當時就在隊伍的後方，您知道的。我一直把頭巾蓋住。" />
+    <string id="LS_Talk_HomeSeen_0_2" text="當我們在那裡停下來時，一位老鄰居問我是否吃得足夠。" />
+    <string id="LS_Talk_HomeSeen_0_3" text="看到這熟悉的地方，身邊又聚集著這麼多同伴，感覺有些奇怪。" />
+    <string id="LS_Talk_HomeSeen_0_4" text="身為士兵，當我們走進去的時候，那感覺真奇怪。" />
+    <string id="LS_Talk_Ask_Road" text="你跟我們一起走遍了這片土地的多少地方？" />
+    <string id="LS_Talk_And" text="{FIRST} 和 {LAST}" />
+    <string id="LS_Talk_Comma" text="{FIRST}, {LAST}" />
+    <string id="LS_Talk_Shared_0" text="{?PLAYER.GENDER}夫人，我們尚未一同經歷過一場戰鬥{?}我的大人，我們尚未一同並肩作戰{\?}。這段時間以來，我們的道路一直很平靜。" />
+    <string id="LS_Talk_Shared_0_1" text="我的{?PLAYER.GENDER}女士{?}大人{\?}，我們尚未有過任何交鋒。等我們一同浴血奮戰之後，再來問我吧。" />
+    <string id="LS_Talk_Shared_0_2" text="我們共享同一條道路，而不是進行一場戰鬥。但很快情況就會改變。" />
+    <string id="LS_Talk_Shared_1" text="至今，我們已經一起經歷了一場戰鬥。我記得其中的每一個瞬間。" />
+    <string id="LS_Talk_Shared_1_1" text="我們曾經並肩作戰過一次。一次就足以瞭解一位指揮官。" />
+    <string id="LS_Talk_Shared_1_2" text="至今為止，我們只交手過一次，但我從未忘記那次戰鬥。" />
+    <string id="LS_Talk_Shared_2" text="現在，我已經與您一同經歷了{BATTLES}場戰鬥。每一次戰鬥都讓我學到了關於您戰鬥方式的知識。" />
+    <string id="LS_Talk_Shared_2_1" text="我算了一下，我和你一共經歷過{BATTLES}次戰鬥。考慮到我們相處的時間，這算是一個不錯的戰績。" />
+    <string id="LS_Talk_Shared_2_2" text="我與您並肩作戰了{BATTLES}次，而我仍然站在這裡，可以向大家講述這些經歷。" />
+    <string id="LS_Talk_Shared_3" text="我們一起經歷了{BATTLES}場戰鬥。我不再將它們視為你的或是我的，它們是屬於我們共同的。" />
+    <string id="LS_Talk_Shared_3_1" text="與您一同經歷過{BATTLES}場戰鬥。 很少有人能像您一樣。" />
+    <string id="LS_Talk_Shared_3_2" text="我與你們一同經歷了{BATTLES}場戰鬥。我不會放棄任何一場。" />
+    <string id="LS_Talk_SharedKills_0" text="我至今為止，還沒有與您一同擊敗過任何敵人。" />
+    <string id="LS_Talk_SharedKills_0_1" text="除了你之外，至今還沒有人真正讓我心動，我承認這一點。" />
+    <string id="LS_Talk_SharedKills_0_2" text="我從未在你身旁奪走過任何人的生命。" />
+    <string id="LS_Talk_SharedKills_1" text="在你的身旁，我親手擊敗了一個敵人。" />
+    <string id="LS_Talk_SharedKills_1_1" text="我曾在你身旁，奪走了一個人的生命。我記得那個人的面容。" />
+    <string id="LS_Talk_SharedKills_1_2" text="一個敵人就在你身邊，向我倒下了。" />
+    <string id="LS_Talk_SharedKills_2" text="在你的身旁，我親手擊敗了{KILLS}名敵人。" />
+    <string id="LS_Talk_SharedKills_2_1" text="我一共擊殺了{KILLS}名敵人，包括你身邊的人。" />
+    <string id="LS_Talk_SharedKills_2_2" text="有{KILLS}名敵人在與我交戰後，沒有再站起來。" />
+    <string id="LS_Talk_SharedKills_3" text="在你的身旁，有{KILLS}名敵人死於我的手下。我仔細記錄，絕不忘記任何一個。" />
+    <string id="LS_Talk_SharedKills_3_1" text="我擊殺了你身邊{KILLS}名敵人。這比我想象的還要多。" />
+    <string id="LS_Talk_SharedKills_3_2" text="在你的身旁，我擊殺了{KILLS}名敵人。這個數字有時會讓我感到沉重。" />
+    <string id="LS_Talk_SharedSince_0" text="自從我開始記錄以來：" />
+    <string id="LS_Talk_SharedSince_0_1" text="我才剛開始記錄這些事情，所以請把這部分內容當作故事的一部分來看：" />
+    <string id="LS_Court_Open" text="我發現自己總是會想起你，這對於一個指揮官來說，可能有些過分。" />
+    <string id="LS_Court_Reply" text="我原本就希望你能這麼說。那麼，讓我們彼此更瞭解一些吧。" />
+    <string id="LS_Court_Wed" text="如果還有其他人可以諮詢，那我們就去問問。既然如此，不如我們結婚吧。" />
+    <string id="LS_S_Marry" text="晉升的士兵們結婚" />
+    <string id="LS_S_Marry_H" text="您可以透過遊戲內部的求愛對話，與您培養起來的士兵發展關係，並最終結婚，就像領主或領主夫人一樣。 同性或多重婚姻需要額外的模組才能實現。 如果關閉此功能，他們將無法結婚。預設：開啟。" />
+    <string id="LS_S_Travels" text="詢問有關一起旅行的資訊" />
+    <string id="LS_S_Travels_H" text="您可以向您的同伴，或者與您並肩作戰的領主或貴婦，詢問關於你們一同旅行的經歷。他們會告訴您，他們與您一同參與了多少次戰鬥，以及他們擊敗了多少敵人。預設：開啟。" />
+    <string id="LS_Shared_Ask" text="請告訴我我們一起旅行的經歷。" />
+  </strings>
+</base>

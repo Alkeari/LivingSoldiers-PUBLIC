@@ -1,0 +1,740 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" type="string">
+  <tags>
+    <tag language="Türkçe" />
+  </tags>
+  <strings>
+    <string id="LS_Fam_Child" text="Sana {?COMPANION.GENDER}kızım{?}oğlum{\?} demekten gurur duyarım." />
+    <string id="LS_Fam_ChildOk" text="Öyleyse artık sizin evladınızım, hem de seve seve." />
+    <string id="LS_Fam_Clan" text="Sancağım altında kendi klanını kurmanı istiyorum." />
+    <string id="LS_Fam_ClanOk" text="Sizi hayal kırıklığına uğratmayacağım." />
+    <string id="LS_Fam_Sib" text="Bugünden itibaren sen benim {?COMPANION.GENDER}kız{?}erkek{\?} kardeşimsin." />
+    <string id="LS_Fam_SibOk" text="Öyleyse artık biz bir aileyiz." />
+    <string id="LS_Join_No" text="Şimdi olmaz." />
+    <string id="LS_Join_Yes" text="Aramıza hoş geldin." />
+    <string id="LS_Offer_Busy" text="Daha yeni pazarlık ettik. Başka zaman." />
+    <string id="LS_Promote_Body" text="{NAME} senin emrinde {BATTLES} savaşa katıldı ve {KILLS} düşman öldürdü. {NAME} yoldaşın olsun mu?" />
+    <string id="LS_Promote_Title" text="Terfi" />
+    <string id="LS_Promoted_NoStory" text="Beni tanırsınız, {?PLAYER.GENDER}leydim{?}lordum{\?}. Beni yükseltmeden önce saflarınızda savaşıyordum." />
+    <string id="LS_Promoted_Story" text="Beni tanırsınız, {?PLAYER.GENDER}leydim{?}lordum{\?}. Beni yükseltmeden önce saflarınızda savaşıyordum. {STORY}" />
+    <string id="LS_Reason_0" text="para için askere yazılmış" />
+    <string id="LS_Reason_1" text="ödeyemediği bir borçtan kaçmış" />
+    <string id="LS_Reason_2" text="savaşa giden kardeşinin peşinden gelmiş" />
+    <string id="LS_Reason_3" text="ailesinin toprağını yağmacılara kaptırmış" />
+    <string id="LS_Reason_4" text="dünyayı görmek istemiş" />
+    <string id="LS_Reason_5" text="açlıktan askere yazılmış" />
+    <string id="LS_Reason_6" text="bir lorda hizmet borcunu ödemeye gelmiş" />
+    <string id="LS_Reason_7" text="evdeki bir kavga yüzünden ayrılmış" />
+    <string id="LS_Reason_8" text="kendi çiftliğini almak için para biriktiren" />
+    <string id="LS_Reason_9" text="dönecek bir evi kalmamış" />
+    <string id="LS_Record" text="Öldürülen {KILLS}, savaş {BATTLES}, yara {WOUNDS}." />
+    <string id="LS_Record_More" text="Ve {COUNT} kişi daha." />
+    <string id="LS_Story" text="{PLACE} yöresinden, {REASON} eski bir {TRADE}." />
+    <string id="LS_Story_NoPlace" text="Geçmişi: {REASON} eski bir {TRADE}." />
+    <string id="LS_Talk_Bye" text="İşine dönebilirsin, asker." />
+    <string id="LS_Talk_Greeting_0" text="Komutanım! Ben {NAME}. Henüz gerçek bir savaş görmedim, ama ihtiyacınız olduğunda hazırım." />
+    <string id="LS_Talk_Greeting_1" text="Ben {NAME}. Sizin için ne yapabilirim?" />
+    <string id="LS_Talk_Greeting_2" text="Ah. Ben {NAME}, komutanım. Ne oldu?" />
+    <string id="LS_Talk_Greeting_3" text="Ben {NAME}! Sizi görmek güzel, komutanım. Çocukların keyfi yerinde." />
+    <string id="LS_Talk_Greeting_4" text="Ben {NAME}, komutanım. Hâlâ ayaktayım, az çok." />
+    <string id="LS_Talk_Greeting_5" text="Ben {NAME}. Bir şey mi lazım? Katıldığım güne göre birkaç yara izim daha var, ama buradayım." />
+    <string id="LS_Talk_Home_0" text="{PLACE} yakınlarında tarlada çalışırdım. Güneşten önce kalk, karanlığa kadar iki büklüm. İster inanın ister inanmayın, yürüyüş bele daha iyi geliyor." />
+    <string id="LS_Talk_Home_1" text="{PLACE} yakınındaki tepelerde koyun güderdim. Sessiz iş. Kurt var mı diye ağaçların kenarını gözlemeyi öğrenirsin. Şimdi insan var mı diye gözlüyorum." />
+    <string id="LS_Talk_Home_2" text="{PLACE}'{.de} demircinin çırağıydım. İyi çeliği kötüsünden sesiyle ayırırım. Taşıdıklarımızın çoğunun sesi kötü, komutanım." />
+    <string id="LS_Talk_Home_3" text="{PLACE}'{.de} balıkçılık yapardım. Yağmurlu günlerde ellerim hâlâ balık kokar, yemin ederim." />
+    <string id="LS_Talk_Home_4" text="{PLACE}'{.de} değirmeni ailem işletirdi. Un herkese lazım, o yüzden bizi herkes tanırdı. Buralarda kimse kimseyi tanımıyor." />
+    <string id="LS_Talk_Home_5" text="{PLACE}'{.e} araba sürerdim, gidiş geliş. O yolun her çukurunu, her hanını bilirim. Şimdi pek işime yaramıyor." />
+    <string id="LS_Talk_Home_6" text="{PLACE} çevresindeki ormanlarda avlanırdım. Bir geyiğin izini bütün gün sürebilirim. Geyiği insana yeğlerim. Geyik dönüp senin izini sürmez." />
+    <string id="LS_Talk_Home_7" text="{PLACE}'{.de} çömlek yapardım. Kâse, testi, ne ararsan. Bir şeyler yapmaktan kırmaya geçmek tuhaf." />
+    <string id="LS_Talk_Home_8" text="{PLACE}'{.de} ahır temizlerdim. Atları insanlardan iyi tanırım. Çoğu zaman atlar daha naziktir." />
+    <string id="LS_Talk_Home_9" text="{PLACE} yakınındaki ormanda odun keserdim. Nerede kamp kursak hâlâ ağaçlara bakıp önce hangisini keseceğimi düşünürüm." />
+    <string id="LS_Talk_Home_10" text="{PLACE}'{.de} tabakhane çukurlarında çalışırdım. Kokusunu bilmek istemezsiniz. Bu kamp onun yanında çiçek bahçesi." />
+    <string id="LS_Talk_Home_11" text="{PLACE}'{.de} taş örerdim. Çoğunlukla duvar. Artık kötü derz aramadan bir duvarın yanından geçemiyorum." />
+    <string id="LS_Talk_Home_12" text="{PLACE}'{.de} bira yapardım. Hem de iyi bira. Kampta doldurdukları, eski ustamı utandırırdı." />
+    <string id="LS_Talk_Home_13" text="{PLACE}'{.den} çıkan kervanları korurdum. Haydut, sıcak, kötü su. Bu da aynı iş, ama yol arkadaşları daha iyi." />
+    <string id="LS_Talk_Home_14" text="{PLACE}'{.de} dilenirdim, komutanım. Söylemesi ayıp değil. Burada bir yerim var, kimse de üstüme tükürmüyor." />
+    <string id="LS_Talk_Home_15" text="{PLACE}'{.de} marangozdum. Kentteki çatıların yarısını ben onardım. Hâlâ bir araba görsem ek yerlerini düzeltmek isterim." />
+    <string id="LS_Talk_Why_0" text="Dürüst cevap mı? Para. Bir çiftçi mevsimde bir avuç sikke görür. Burada her hafta geliyor, almaya sağ kaldığın sürece." />
+    <string id="LS_Talk_Why_1" text="Yanlış adama borçlandım. Peşimden gelemeyeceği tek yer orduydu. Kimseye söylemeyin." />
+    <string id="LS_Talk_Why_2" text="Önce kardeşim yazıldı. Birinin onu beladan uzak tutması gerekiyordu. Hâlâ uğraşıyorum." />
+    <string id="LS_Talk_Why_3" text="Yağmacılar evimizi yaktı. Toprağı, hayvanları, her şeyi aldılar. Onlarla yine karşılaşmak isterim, ama bu kez yanımda bir birlikle." />
+    <string id="LS_Talk_Why_4" text="Dünyayı görmek istedim, komutanım. Hepsi bu." />
+    <string id="LS_Talk_Why_5" text="Açtım, komutanım. Bu kadar basit. Ordu seni doyurur dediler." />
+    <string id="LS_Talk_Why_6" text="Ailemin bir lorda hizmet borcu vardı, gözden çıkarabildikleri de bendim. İşte buradayım." />
+    <string id="LS_Talk_Why_7" text="Evde kavga çıktı. Geri alınamayacak sözler söylendi. Gitmek kalmaktan kolaydı." />
+    <string id="LS_Talk_Why_8" text="Para biriktiriyorum. Bir gün kendime biraz toprak alacağım, kuyusu ve birkaç keçisi olacak." />
+    <string id="LS_Talk_Why_9" text="Dönecek hiçbir şeyim yoktu. Yuvaya en çok benzeyen şeyim bu birlik." />
+    <string id="LS_Talk_Future_0" text="Hepsini harcarım herhalde. Sıcak bir yatak, yağlı bir kaz ve şafakta bağıra bağıra emir veren kimse yok." />
+    <string id="LS_Talk_Future_1" text="Uzak bir yere giderim, başka bir isimle. Onun adını bile duymadığı bir yere." />
+    <string id="LS_Talk_Future_2" text="Kardeşimi eve sağ salim götürürüm. Ondan sonra kendimi düşünürüm." />
+    <string id="LS_Talk_Future_3" text="Bizim olanı geri alırım. Yeniden ekerim. Belki aptalca, ama beni ayakta tutan bu." />
+    <string id="LS_Talk_Future_4" text="Yola devam ederim sanırım. Her zaman bir yol daha vardır. Okuma yazma öğrenirsem belki birazını yazarım." />
+    <string id="LS_Talk_Future_5" text="Bir daha hiç aç kalmamak. Bütün plan bu, komutanım." />
+    <string id="LS_Talk_Future_6" text="Hizmetimi bitirip eve başım dik dönerim. Bana bu yeter." />
+    <string id="LS_Talk_Future_7" text="Eve dönüp aramızı düzeltirim, beni kabul ederlerse. Ya da etmeyeceklerini öğrenirim." />
+    <string id="LS_Talk_Future_8" text="Çiftlik. Bir kuyu, birkaç keçi, akmayan bir çatı. Son çit kazığına kadar planladım." />
+    <string id="LS_Talk_Future_9" text="Beni tutarsanız kalırım. Başka ne yaparım bilmiyorum." />
+    <string id="LS_Talk_Regret_0" text="Bunu bana ilk gerçek savaşımdan sonra sorun, komutanım. Şu an tek merak ettiğim, dayanacak mıyım yoksa kaçacak mıyım." />
+    <string id="LS_Talk_Regret_1" text="Bazı geceler. Sonra sabah olur, yapılacak iş vardır, düşünmeyi bırakırım." />
+    <string id="LS_Talk_Regret_2" text="Hayır. Buradaki yerimi hak ettim. Bu birlikte herkes adımı bilir." />
+    <string id="LS_Talk_Regret_3" text="Bu uğurda sandığımdan çok kan döktüm. Pişman mıyım? Hayır. Ama düşünüyorum." />
+    <string id="LS_Talk_Holding_0" text="İyi sayılırım, komutanım. Çizmelerim sağlam, sırtım da ağrımıyor. Daha ne isterim." />
+    <string id="LS_Talk_Holding_1" text="Bir iki kez yaralandım. Cerrah, neyle geldiysem hepsi yerinde kalacak diyor, bu da bir şey." />
+    <string id="LS_Talk_Holding_2" text="Köylü ceketinden çok yama yedim. Her yerim ağrıyor. Ama hâlâ payıma düşeni yaparım." />
+    <string id="LS_Talk_Holding_3" text="Dürüst olayım, açım, komutanım. Hepimiz açız. Erzak azalıyor." />
+    <string id="LS_Talk_Holding_4" text="Yorgunum. Hepimiz öyleyiz. Çocuklardan bazıları evden çok söz ediyor. Bu hiç iyiye işaret değildir." />
+    <string id="LS_Talk_Fighting_0" text="Henüz gerçek bir savaşa girmedim. Ama talim yaptım. İşaretleri ve nerede duracağımı biliyorum." />
+    <string id="LS_Talk_Fighting_1" text="{BATTLES} savaşa girdim, ama henüz kimseyi devirmedim. Çavuşum, zamanı gelir diyor." />
+    <string id="LS_Talk_Fighting_2" text="{BATTLES} savaş, devirdiğim {KILLS} düşman. Hâlâ öğreniyorum, ama hızlı öğreniyorum." />
+    <string id="LS_Talk_Fighting_3" text="{BATTLES} savaş, devirdiğim {KILLS} düşman. Övünmek için saymıyorum. Unutmamak için sayıyorum." />
+    <string id="LS_Talk_Men_0" text="Keyifleri yerinde, komutanım. Gece gürültücü, sabah çevikler. Şu sıra peşinizden her yere gelirler." />
+    <string id="LS_Talk_Men_1" text="Her zamanki söylenmeler. Çizmeler, hava, çavuş. İyi bir zaferin çözmeyeceği şey değil." />
+    <string id="LS_Talk_Men_2" text="Endişeliler, komutanım. Çok zor gün geçti, karşılığında pek bir şey yok. Sizden bir söz iyi gelir." />
+    <string id="LS_Talk_Men_3" text="Yemekten söz ediyorlar. Daha doğrusu yokluğundan. Aç adamın aklına türlü şey gelir." />
+    <string id="LS_Talk_Greeting_0_1" text="Ben {NAME}, komutanım. Henüz hiç savaşım yok. Bir sorun mu var, yoksa bize şöyle bir göz mü atıyorsunuz?" />
+    <string id="LS_Talk_Greeting_0_2" text="Komutanım. Ben {NAME}. Bugün teçhizatımı üç kez kontrol ettim, hiçbirini de kullanmadım." />
+    <string id="LS_Talk_Greeting_0_3" text="Adımı biliyor musunuz, komutanım? Neyse. Bilmiyorsanız, {NAME}. Hâlâ ilk savaşımı bekliyorum." />
+    <string id="LS_Talk_Greeting_0_4" text="{NAME}, emrinizde. Eskiler bana savaşın nasıl olduğunu anlatıp duruyor. Ben kendim görmeyi yeğlerim." />
+    <string id="LS_Talk_Greeting_1_1" text="Evet, komutanım? Ben {NAME}, emrinizdeyim." />
+    <string id="LS_Talk_Greeting_1_2" text="Ben {NAME}, komutanım. Bildirecek bir şey yok, bu da işime geliyor." />
+    <string id="LS_Talk_Greeting_1_3" text="Günaydın, komutanım, ya da saat kaçsa artık. Ben {NAME}. Beni mi istediniz?" />
+    <string id="LS_Talk_Greeting_1_4" text="Komutanım. Ben {NAME}. Teçhizatımla ilgileniyordum. Buyurun." />
+    <string id="LS_Talk_Greeting_2_1" text="Ben {NAME}. Yine yürüyüşse, duymasam daha iyi." />
+    <string id="LS_Talk_Greeting_2_2" text="Komutanım. Ben {NAME}, düzgün selam veremeyecek kadar da yorgunum." />
+    <string id="LS_Talk_Greeting_2_3" text="Yine ne var? Affedersiniz, komutanım. Ben {NAME}. Zor günler geçirdik." />
+    <string id="LS_Talk_Greeting_2_4" text="Ben {NAME}, komutanım. Hâlâ buradayım. Herkes bunu akıllıca bulmuyor." />
+    <string id="LS_Talk_Greeting_3_1" text="Komutanım! Ben {NAME}. İsterseniz biraz oturun. Ateşlerin başında keyifler yerinde." />
+    <string id="LS_Talk_Greeting_3_2" text="Ben {NAME}, komutanım! Dün gece biri sizin için şarkı söylüyordu. Çoğu güzel sözlerdi." />
+    <string id="LS_Talk_Greeting_3_3" text="Birliğinizde olmak için güzel bir gün, komutanım. Merak ediyorsanız, ben {NAME}." />
+    <string id="LS_Talk_Greeting_3_4" text="İşte buradasınız, komutanım! Ben {NAME}. Biz de tam bu hafta kim gelse yeneriz diyorduk." />
+    <string id="LS_Talk_Greeting_4_1" text="Ben {NAME}, komutanım. Hemen ayağa kalkamazsam bağışlayın." />
+    <string id="LS_Talk_Greeting_4_2" text="Komutanım. Ben {NAME}. Yara izi göründüğü kadar kötü değil." />
+    <string id="LS_Talk_Greeting_4_3" text="Ben {NAME}, komutanım. Eskisinden biraz yavaşım, ama ayaktayım." />
+    <string id="LS_Talk_Greeting_4_4" text="Ben {NAME}. Bunu sormaya geldiyseniz, iyi iyileştim, komutanım." />
+    <string id="LS_Talk_Greeting_5_1" text="Ben {NAME}, komutanım. Çabuk sorun, başka bir yerim ağrımaya başlamadan." />
+    <string id="LS_Talk_Greeting_5_2" text="Komutanım. Ben {NAME}. Bu aralar cerrah beni adımla selamlıyor." />
+    <string id="LS_Talk_Greeting_5_3" text="Hâlâ ben, {NAME}, komutanım, ama her mevsim benden biraz daha azı kalıyor." />
+    <string id="LS_Talk_Greeting_5_4" text="Ben {NAME}. Onlar kesip duruyor, ben de dönüp geliyorum. Size ne lazım?" />
+    <string id="LS_Talk_Home_0_1" text="{PLACE} dışında arpa ekerdik. Bir kötü yaz geldi mi tohumluğu yersin. O hesabı özlemiyorum." />
+    <string id="LS_Talk_Home_0_2" text="Tarla işi, {PLACE} yakınında. Babamın tarlasıydı, ondan önce de onun babasının. İyi toprak görünce hâlâ ne ekerdim diye düşünürüm." />
+    <string id="LS_Talk_Home_1_1" text="Koyun, {PLACE} üstündeki yamaçlarda. Her birini yüzünden tanırdım. İnsanlar gülüyor, ama siz de tanırdınız." />
+    <string id="LS_Talk_Home_1_2" text="{PLACE} yakınında bir sürüm, bir de iki adama bedel köpeğim vardı. Özlediğim, köpek." />
+    <string id="LS_Talk_Home_2_1" text="{PLACE}'{.de} bir demirhanede körük çekerdim. Orduya girene kadar üşümek nedir bilmezdim." />
+    <string id="LS_Talk_Home_2_2" text="{PLACE}'{.de} bir demirci dükkânı. Çivide iyiydim. Kimse çiviye şarkı söylemez, ama bir de çivisiz kapı yapmayı deneyin." />
+    <string id="LS_Talk_Home_3_1" text="{PLACE}'{.de} bir teknede payım vardı. Su verir, su alır. Savaş da öyleymiş, öyle diyorlar." />
+    <string id="LS_Talk_Home_3_2" text="Ağ ve tuz, {PLACE} buydu işte. Karanlıkta bile ağ onarırım. Henüz isteyen olmadı." />
+    <string id="LS_Talk_Home_4_1" text="{PLACE}'{.de} değirmen taşının dibinde büyüdüm. Hâlâ her gürültüde uyurum. Kampta işe yarıyor." />
+    <string id="LS_Talk_Home_4_2" text="{PLACE}'{.de} değirmen bizimdi. Herkes babamın teraziye parmağıyla bastığına yemin ederdi. Basardı, birazcık." />
+    <string id="LS_Talk_Home_5_1" text="{PLACE} pazarına mal taşırdım. İşi öküz yapardı. Sövmek bana düşerdi." />
+    <string id="LS_Talk_Home_5_2" text="Arabacılık, {PLACE}'{.den} parasını veren her yere. Araba altında, çatı altından çok uyumuşumdur." />
+    <string id="LS_Talk_Home_6_1" text="{PLACE} çevresine tuzak kurardım. Saatlerce kıpırdamadan oturmayı öğrenirsin. Nöbet için aldığım en iyi eğitim buydu." />
+    <string id="LS_Talk_Home_6_2" text="{PLACE} yakınındaki ormandan geçinirdim. Bir kısmında avlanmaya hakkım bile vardı." />
+    <string id="LS_Talk_Home_7_1" text="{PLACE}'{.de} bir çarkım, bir de fırınım vardı. Bahse girerim oradaki sofraların yarısında benim testim duruyordur." />
+    <string id="LS_Talk_Home_7_2" text="{PLACE}'{.de} dirseklerime kadar çamurdaydım. İnanır mısınız, ellerim o zaman daha yumuşaktı." />
+    <string id="LS_Talk_Home_8_1" text="{PLACE}'{.de} atların üst katında uyurdum. En azından sıcaktı. Gelenin kim olduğunu nal sesinden anlardım." />
+    <string id="LS_Talk_Home_8_2" text="{PLACE} ahırlarında kovayla küreği taşıyan bendim. Kimse askere, o küreğe baktığı kadar tepeden bakmaz." />
+    <string id="LS_Talk_Home_9_1" text="{PLACE} yakınında ağaç devirirdim. Ağacın ne yana düşeceğini duymayı, o sırada başka yerde durmayı öğrenirsin." />
+    <string id="LS_Talk_Home_9_2" text="Odunculuk, {PLACE} taraflarında. Soğuk sabahlar, ağır iş, konuşan yok. Meğer sandığımdan çok severmişim." />
+    <string id="LS_Talk_Home_10_1" text="{PLACE}'{.de} deri kazırdım. Hiç değilse bir çizmenin dayanıp dayanmayacağını bilirim." />
+    <string id="LS_Talk_Home_10_2" text="{PLACE} tabakhanesi. Koku kimseye gitmesin diye rüzgârın altında otururduk, herkes de bunu sağlama alırdı." />
+    <string id="LS_Talk_Home_11_1" text="{PLACE}'{.de} taş ustasıydım. Orada bir duvar parçam var, ikimizden de uzun yaşar, komutanım." />
+    <string id="LS_Talk_Home_11_2" text="{PLACE}'{.de} taş kesip örerdim. Bana bir kale duvarı gösterin, paralarının nerede tükendiğini göstereyim." />
+    <string id="LS_Talk_Home_12_1" text="{PLACE}'{.de} bir birahanenin kazanları benden sorulurdu. Fıçı kuruyana kadar herkesin dostuydum." />
+    <string id="LS_Talk_Home_12_2" text="Biracılık, {PLACE}'{.de}. Ellerim şerbetçiotunu çelikten iyi bilir. Onlara zaman verin." />
+    <string id="LS_Talk_Home_13_1" text="{PLACE}'{.den} çıkıp başkalarının mallarının yanında yürürdüm. Onlar zengin oldu. Benim payıma nasır düştü." />
+    <string id="LS_Talk_Home_13_2" text="Kervanlar, {PLACE}'{.den} kalkan. Bir gözün açık, bir elin kesende uyumayı öğrenirsin." />
+    <string id="LS_Talk_Home_14_1" text="{PLACE} kapısında önümde bir çanakla otururdum. İnsanların ne olduğu oradan, aşağıdan görülür." />
+    <string id="LS_Talk_Home_14_2" text="{PLACE}'{.de} nerede bırakırlarsa orada uyurdum, komutanım. Çadırım olduğu ilk gece bir türlü alışamadım." />
+    <string id="LS_Talk_Home_15_1" text="{PLACE}'{.de} kapı ve masa yapardım. Düzgün oturan kapı güzel şeydir, sandığınızdan da az bulunur." />
+    <string id="LS_Talk_Home_15_2" text="{PLACE}'{.de} bir tezgâhım, bir takım da iyi aletim vardı. Buraya gelmek için aletleri sattım. Elim hâlâ onlara gidiyor." />
+    <string id="LS_Talk_Why_0_1" text="Para, komutanım. Süsleyecek değilim. Para almayı severim, siz de ödüyorsunuz." />
+    <string id="LS_Talk_Why_0_2" text="Evde bir yılda ne kazanacağımı saydım, sonra da burada ne kazanacağımı. Uzun bir hesap olmadı." />
+    <string id="LS_Talk_Why_1_1" text="Defterinde adım yazan bir adam var. Asker listelerini okuduğunu sanmam." />
+    <string id="LS_Talk_Why_1_2" text="Borçlar, komutanım. Ordu sürekli yer değiştirir. Bunun da faydası var." />
+    <string id="LS_Talk_Why_2_1" text="Annemize, kardeşime göz kulak olacağıma söz verdim. Ne kadar yürümem gerekeceğini hiç sormadı." />
+    <string id="LS_Talk_Why_2_2" text="Kardeşim eve asker peleriniyle geldi, ben de bensiz olmaz dedim." />
+    <string id="LS_Talk_Why_3_1" text="Hasat vakti geldiler, meşalelerle. Ben pazardaydım. Bunu her gün düşündüm." />
+    <string id="LS_Talk_Why_3_2" text="Biri evimi yaktı, gülerek atını sürüp gitti. Ben de böyle adamların peşine düşen ilk birliğe katıldım." />
+    <string id="LS_Talk_Why_4_1" text="Yandaki köyden öteye hiç gitmemiştim. Bir sabah yürümeye devam ettim." />
+    <string id="LS_Talk_Why_4_2" text="Gelip geçen yolculara bakar, bu yol nereye gider diye düşünürdüm. Ben de öğrenmeye gittim." />
+    <string id="LS_Talk_Why_5_1" text="Kötü bir kış geçti, sonra da bir tencere yahniyle asker toplayan biri geldi. Ben karmaşık biri değilim." />
+    <string id="LS_Talk_Why_5_2" text="Ekmek için yazıldım, komutanım. Daha kötü sebepler de var." />
+    <string id="LS_Talk_Why_6_1" text="Lordun adamı elinde listeyle geldi, bizim evden de biri gitmeliydi. Ben giderim dedim." />
+    <string id="LS_Talk_Why_6_2" text="Hizmet borcu, komutanım. Benim değil, ailemin. Yine de benimle ödendi." />
+    <string id="LS_Talk_Why_7_1" text="Babama söylememem gereken bir şey söyledim. O da karşılık verdi. Akşam olmadan eşyamı toplamıştım." />
+    <string id="LS_Talk_Why_7_2" text="Aile meselesi. Gördüm ki yürüyerek çoğu şeyi geride bırakabiliyorsun. Bunu değil, henüz." />
+    <string id="LS_Talk_Why_8_1" text="Gözüme kestirdiğim bir toprak parçası var. Bu işin aşağı yukarı dört yılına bakar." />
+    <string id="LS_Talk_Why_8_2" text="Üstünde durduğum toprak benim olsun istiyorum. Oraya bulabildiğim en kısa yol askerlik." />
+    <string id="LS_Talk_Why_9_1" text="Hiçbir yerde bekleyenim yoktu. Burada ateşin başına geç kalsam, neredeydin diye soran olur." />
+    <string id="LS_Talk_Why_9_2" text="Kaybedecek kim varsa kaybetmiştim. Sonra bunlarla tanıştım." />
+    <string id="LS_Talk_Future_0_1" text="Öğlene kadar uyurum, yastığımın altında dolu bir keseyle. Ondan sonrası için hiç planım yok." />
+    <string id="LS_Talk_Future_0_2" text="Benden adam olmaz diyen herkese bir içki ısmarlarım. Sonra bir tane de kendime." />
+    <string id="LS_Talk_Future_1_1" text="Herhalde yer değiştirip dururum. Hafızası uzun, kolu daha da uzun." />
+    <string id="LS_Talk_Future_1_2" text="Belki borcumu öderim, üstüne biraz da koyarım. Yüzünü bir düşünün." />
+    <string id="LS_Talk_Future_2_1" text="Kardeşimi annemizin kapısına teslim ederim, bir daha da ikisinin lafına kanıp hiçbir işe girmem." />
+    <string id="LS_Talk_Future_2_2" text="Kardeşim ne yaparsa onu, herhalde. O budalanın peşinden buraya kadar geldim." />
+    <string id="LS_Talk_Future_3_1" text="Yeniden yaparım. Bu kez samandan değil, taştan." />
+    <string id="LS_Talk_Future_3_2" text="Bunu yapanları bulurum, hâlâ yaşıyorlarsa. Sonra belki ekip biçmeyi düşünebilirim." />
+    <string id="LS_Talk_Future_4_1" text="Denizi öbür yakasından görürüm. Bir öbür yakası olmalı." />
+    <string id="LS_Talk_Future_4_2" text="Bir haftalığına eve giderim, hepsini anlatırım, bana inanmaktan vazgeçmeden de yine yola çıkarım." />
+    <string id="LS_Talk_Future_5_1" text="Bir kilerim olur. Büyük, kilitli bir kiler, her gece de gidip bakarım." />
+    <string id="LS_Talk_Future_5_2" text="Belki aşçılık. Kepçeyi tutan ben olmak isterim." />
+    <string id="LS_Talk_Future_6_1" text="Kendi kapımızdan girip bittiğini söylerim. Borç ödendi derim." />
+    <string id="LS_Talk_Future_6_2" text="Kimseye borcum olmadan eve dönerim. Bunu diyebilen çok değildir." />
+    <string id="LS_Talk_Future_7_1" text="Kapıyı çalarım. Şimdilik bu kadarını düşündüm. Ne diyeceğimi daha bulamadım." />
+    <string id="LS_Talk_Future_7_2" text="Belki önce bir mektup yollar, ne cevap gelecek bakarım." />
+    <string id="LS_Talk_Future_8_1" text="Yerini seçtim. Güney yamacı, suya yakın. Sakın benden önce siz almayın, komutanım." />
+    <string id="LS_Talk_Future_8_2" text="Kendi kapımın eşiğine oturup yürüyüşe çıkan başkalarını seyrederim." />
+    <string id="LS_Talk_Future_9_1" text="Olur da biterse, bana yapacak bir iş bulmanızı isterim, komutanım. Yalnızlık bana göre değil." />
+    <string id="LS_Talk_Future_9_2" text="Geriye kim kaldıysa onun peşinden giderim, nereye giderse. Aile bu değil mi?" />
+    <string id="LS_Talk_Regret_0_1" text="Henüz pişman olacak kadar bir şey yapmadım, komutanım." />
+    <string id="LS_Talk_Regret_0_2" text="Şimdilik hayır. Ama şimdiye kadar hep yürüyüp kazdık." />
+    <string id="LS_Talk_Regret_0_3" text="Bana bir savaş verin, size dürüst bir cevap vereyim." />
+    <string id="LS_Talk_Regret_0_4" text="Bir tek çizmelerden, komutanım. Daha iyi çizme almalıydım." />
+    <string id="LS_Talk_Regret_1_1" text="Arada bir, yağmur yağınca. Güneş çıkınca geçiyor." />
+    <string id="LS_Talk_Regret_1_2" text="Savaştan önce bunu kendime sormamaya çalışırım, komutanım. Sonra da." />
+    <string id="LS_Talk_Regret_1_3" text="Biraz. Ama sanırım geride kalsam daha çok pişman olurdum." />
+    <string id="LS_Talk_Regret_1_4" text="Bazı günler. Sonra birine bir iş için lazım olurum, unutur giderim." />
+    <string id="LS_Talk_Regret_2_1" text="Bir kez bile olmadım. Eskiden bir hiçtim. Şimdi ateşin başında bana yer açıyorlar." />
+    <string id="LS_Talk_Regret_2_2" text="Pişman mı? Neyde iyi olduğumu öğrendim. Bunu öğrenen azdır." />
+    <string id="LS_Talk_Regret_2_3" text="Hayır, komutanım. Kötü uyuyorum, ama gururla uyuyorum." />
+    <string id="LS_Talk_Regret_2_4" text="Bazı yüzler için pişmanım. Seçimim için asla." />
+    <string id="LS_Talk_Regret_3_1" text="Dizlerim pişman. Geri kalanım yine yazılırdı." />
+    <string id="LS_Talk_Regret_3_2" text="Hava her döndüğünde, eski yaralar uyanınca. Sonra geçiyor." />
+    <string id="LS_Talk_Regret_3_3" text="Arkamda epey kan bıraktım, komutanım. Bir işe yaramış olsun isterim." />
+    <string id="LS_Talk_Regret_3_4" text="Cerraha sorun. Beni benden çok gördü. Hayır, pişman olduğumu sanmıyorum." />
+    <string id="LS_Talk_Holding_0_1" text="Şikâyet edemem, komutanım. Deniyorum, ama dinleyen yok." />
+    <string id="LS_Talk_Holding_0_2" text="Sağlamım, dinlenmişim. Her hafta böyle geçse bu işi yarı paraya yapardım. Ama sonra bunu başıma kakmayın." />
+    <string id="LS_Talk_Holding_0_3" text="İyiyim, komutanım. Dün gece uyudum bile." />
+    <string id="LS_Talk_Holding_0_4" text="Tek parçayım, çoraplarım da kuru. Bunun ne kadar önemli olduğuna şaşarsınız." />
+    <string id="LS_Talk_Holding_1_1" text="Eski yaram yalnızca gülünce ağrıyor, buradaki şakalar da zaten kötü." />
+    <string id="LS_Talk_Holding_1_2" text="Diktikleri yer biraz tutuk, komutanım, ama payıma düşeni yapıyorum." />
+    <string id="LS_Talk_Holding_1_3" text="Artık gösterecek bir yara izim var. Handa iyi duracağını söylüyorlar." />
+    <string id="LS_Talk_Holding_1_4" text="Yara aldım, hâlâ buradayım. Şanslıydım, bunu da biliyorum." />
+    <string id="LS_Talk_Holding_2_1" text="Bazı yerlerimde deriden çok dikiş var, komutanım. Hâlâ ayaktayım." />
+    <string id="LS_Talk_Holding_2_2" text="Hangi yaranın ağrıdığından havanın nasıl olacağını bilirim. Yarın yağmur var derim." />
+    <string id="LS_Talk_Holding_2_3" text="Yavaş kalkıyorum, yavaş yatıyorum. Arada idare ediyorum." />
+    <string id="LS_Talk_Holding_2_4" text="Daha kötü de oldum, komutanım. Hem de birkaç kez." />
+    <string id="LS_Talk_Holding_3_1" text="Bu kemeri bu hafta iki kez sıktım. Başka delik kalmadı." />
+    <string id="LS_Talk_Holding_3_2" text="Karnım bomboş, komutanım. Dün gece rüyamda ekmek gördüm. Sadece ekmek. Güzel rüyaydı." />
+    <string id="LS_Talk_Holding_3_3" text="Adını anmak istemediğim şeyler kaynatıyoruz. Bir yolunu bulursanız, yakında yemek olsa iyi olur." />
+    <string id="LS_Talk_Holding_3_4" text="Suyla ve vaatle yürümek zor, komutanım." />
+    <string id="LS_Talk_Holding_4_1" text="Moralim düşük, komutanım. Başka türlüsünü söylesem yalan olur." />
+    <string id="LS_Talk_Holding_4_2" text="Kalkıyorum, yürüyorum, yatıyorum. Bugün benden fazlasını istemeyin." />
+    <string id="LS_Talk_Holding_4_3" text="Geceleri ateşlerin başı sessiz. Sessiz olunca hoşuma gitmiyor." />
+    <string id="LS_Talk_Holding_4_4" text="Bir zafer ya da biraz dinlenmek iyi gelirdi. Hangisi olsa olur." />
+    <string id="LS_Talk_Fighting_0_1" text="Ne savaşı, komutanım? Şimdiye kadar bitlerle ve bir çadır direğiyle savaştım." />
+    <string id="LS_Talk_Fighting_0_2" text="Henüz yok. Zamanı gelince ne yapacağımı düşünüp duruyorum." />
+    <string id="LS_Talk_Fighting_0_3" text="Yalnızca talim alanında dövüştüm, o sayılıyorsa." />
+    <string id="LS_Talk_Fighting_0_4" text="Henüz sınanmadım. O gün gelince beni sağlam birinin yanına koyun." />
+    <string id="LS_Talk_Fighting_1_1" text="{BATTLES} savaş, elimden düşen kimse yok. Ama yerimi korudum. Bana söyledikleri de buydu." />
+    <string id="LS_Talk_Fighting_1_2" text="Savaş gördüm, komutanım. {BATTLES} savaş. Çoğunlukla emirleri dinledim ve başımı eğik tuttum." />
+    <string id="LS_Talk_Fighting_1_3" text="Şimdiye kadar {BATTLES} savaş, karşı tarafta da henüz beni hatırlaması için sebebi olan kimse yok." />
+    <string id="LS_Talk_Fighting_1_4" text="{BATTLES} savaş, devirdiğim tek kişi yok. Buna üzülüyor muyum, emin değilim." />
+    <string id="LS_Talk_Fighting_2_1" text="{BATTLES} savaşta {KILLS} düşman devirdim. İlki hâlâ gözümün önünde. Zamanla silinir diyorlar." />
+    <string id="LS_Talk_Fighting_2_2" text="İşe alışıyorum. {BATTLES} savaş, devirdiğim {KILLS} düşman. Artık gözlerimi kapatmıyorum." />
+    <string id="LS_Talk_Fighting_2_3" text="{BATTLES} savaş oldu, komutanım, devirdiğim düşman da {KILLS}. İlkinden sonra kustum. Bilmenizde sakınca yok." />
+    <string id="LS_Talk_Fighting_2_4" text="Sandığımdan hızlı oluyor. {BATTLES} savaş, devirdiğim {KILLS} düşman, ama yarısı nasıl geçti söyleyemem." />
+    <string id="LS_Talk_Fighting_3_1" text="{BATTLES} savaşta {KILLS} düşman devirdim, komutanım. Yeniler nasıl yaptığımı soruyor. Soğukkanlı olun diyorum." />
+    <string id="LS_Talk_Fighting_3_2" text="Anlatmanın tadı kaçtı artık. {BATTLES} savaş, devirdiğim {KILLS} düşman. Benim yerime sayılar konuşsun." />
+    <string id="LS_Talk_Fighting_3_3" text="{BATTLES} savaş. Devirdiğim {KILLS} düşman. Bu işte iyiyim, komutanım. Bunu fazla düşünmemeye çalışıyorum." />
+    <string id="LS_Talk_Fighting_3_4" text="Artık ötekiler benim ne yaptığıma bakıyor. {KILLS} düşman devirince böyle oluyor." />
+    <string id="LS_Talk_Men_0_1" text="Bir sonraki zaferden sonra ilk içkileri kim ısmarlayacak diye bahis dönüyor, komutanım. Ben sizi söyledim." />
+    <string id="LS_Talk_Men_0_2" text="Her şey yolunda. Bir sonraki savaşta size en yakın kim duracak diye tartışıyorlar." />
+    <string id="LS_Talk_Men_0_3" text="Uykularında bile gülüyorlar, komutanım. Hiç bu kadar mutlu bir kamp görmedim." />
+    <string id="LS_Talk_Men_0_4" text="Şanslı olduğunuzu söylüyorlar. Asker, şanslı komutanın her şeyini affeder." />
+    <string id="LS_Talk_Men_1_1" text="Biri birinin kaşığını çalmış. Günün büyük meselesi bu, komutanım." />
+    <string id="LS_Talk_Men_1_2" text="Sağlam duruyorlar. Şikâyet ediyorlar, ama çalışırken şikâyet ediyorlar." />
+    <string id="LS_Talk_Men_1_3" text="Para lafı, ev lafı, kazma sırası kimde lafı. Kamp işte, komutanım." />
+    <string id="LS_Talk_Men_1_4" text="Uykunuzu kaçıracak bir şey yok. Çoğunlukla zar, bir de kimin hile yaptığı." />
+    <string id="LS_Talk_Men_2_1" text="Yanlarından bir subay geçince susuyorlar. Bunu bilmelisiniz, komutanım." />
+    <string id="LS_Talk_Men_2_2" text="Birkaçı en yakın sınırın ne kadar uzakta olduğunu soruyor. Ben buna boş merak demezdim." />
+    <string id="LS_Talk_Men_2_3" text="Yürekleri kırılıyor. Paralarını verin, karınlarını doyurun ya da onlara bir zafer kazandırın." />
+    <string id="LS_Talk_Men_2_4" text="Hâlâ sizin için savaşıyorlar, komutanım. Yalnızca şarkısını söylemeyi bıraktılar." />
+    <string id="LS_Talk_Men_3_1" text="İkisinin bir saat boyunca kaz kızartması anlattığını duydum. Dinlemesi işkenceydi." />
+    <string id="LS_Talk_Men_3_2" text="Yük hayvanlarına göz dikiyorlar, komutanım. Hayvanlar da fark etti." />
+    <string id="LS_Talk_Men_3_3" text="Yemek. Kampta geçen tek söz bu. Biraz bulun, sizi yine severler." />
+    <string id="LS_Talk_Men_3_4" text="Ne varsa paylaşıyorlar, o da neredeyse hiçbir şey. Uzun sürmez." />
+    <string id="LS_Talk_Ask_Home" text="Nerelisin?" />
+    <string id="LS_Talk_Ask_Why" text="Neden silaha sarıldın?" />
+    <string id="LS_Talk_Ask_Regret" text="Pişman mısın?" />
+    <string id="LS_Talk_Ask_Other" text="Başka bir şeyden konuşalım." />
+    <string id="LS_Talk_Ask_Future" text="Bütün bunlar bittiğinde ne yapacaksın?" />
+    <string id="LS_Talk_Ask_Holding" text="Nasıl dayanıyorsun?" />
+    <string id="LS_Talk_Ask_Fighting" text="Savaşlar senin için nasıl geçti?" />
+    <string id="LS_Talk_Ask_Men" text="Adamlar ne konuşuyor?" />
+    <string id="LS_Talk_More" text="Komutanım?" />
+    <string id="LS_Talk_BackHome" text="Bizim Köy" />
+    <string id="LS_Talk_Meet_0" text="Komutanım! Daha önce konuşmadık. İzin verin kendimi tanıtayım. Ben {NAME}, henüz savaş görmedim." />
+    <string id="LS_Talk_Meet_0_1" text="Sanırım tanışmadık, komutanım. Ben {NAME}. Henüz savaşa girmedim." />
+    <string id="LS_Talk_Meet_0_2" text="Siz komutansınız. Yani, elbette öylesiniz, komutanım. Ben {NAME}. Henüz sınanmadım." />
+    <string id="LS_Talk_Meet_0_3" text="Uğramanızı umuyordum, komutanım. Adım {NAME}. Henüz sizin için savaşmadım." />
+    <string id="LS_Talk_Meet_0_4" text="Bağışlayın, komutanım, beni kimse tanıtmadı. Ben {NAME}, sancağınız altında henüz sınanmadım." />
+    <string id="LS_Talk_Meet_1" text="Sancağınız altında savaştım, komutanım, ama hiç konuşmadık. İzin verin kendimi tanıtayım. Ben {NAME}." />
+    <string id="LS_Talk_Meet_1_1" text="Hizmetimi gördünüz, komutanım, ama adımı hiç duymadınız. Adım {NAME}." />
+    <string id="LS_Talk_Meet_1_2" text="Sizin için savaşa girdim, komutanım, şimdi de sohbete. Ben {NAME}." />
+    <string id="LS_Talk_Meet_1_3" text="Komutanım. Sancağınıza hizmet ettim, aramızda tek söz geçmeden. Ben {NAME}, emrinizdeyim." />
+    <string id="LS_Talk_Meet_1_4" text="Ne zaman konuşacağız diye merak ediyordum, komutanım. Ben {NAME}. Sizin için savaştım bile." />
+    <string id="LS_Talk_Meet_2" text="Yüzümü bilmeseniz de işimi bilirsiniz, komutanım. Ben {NAME}. {KILLS} düşmanınız karşısında önce beni buldu." />
+    <string id="LS_Talk_Meet_2_1" text="Sancağınız altında onca savaş, ama hâlâ tanışmadık. Ben {NAME}, komutanım." />
+    <string id="LS_Talk_Meet_2_2" text="İzin verin kendimi doğru dürüst tanıtayım, komutanım. Ben {NAME}. Gerisini size ötekiler anlatır." />
+    <string id="LS_Talk_Meet_2_3" text="Sizin için {BATTLES} savaş, komutanım, bu da ilk konuşmamız. Ben {NAME}." />
+    <string id="LS_Talk_Meet_2_4" text="Komutanım. Ben {NAME}. Şimdiye kadar selamı benim yerime işim verdi." />
+    <string id="LS_Talk_MeetHome_0" text="Bundan önce {PLACE} yakınında ırgattım." />
+    <string id="LS_Talk_MeetHome_0_1" text="{PLACE} çevresindeki tarlalardan geliyorum." />
+    <string id="LS_Talk_MeetHome_1" text="Bir zamanlar {PLACE} yakınında çobandım." />
+    <string id="LS_Talk_MeetHome_1_1" text="Emir almaya başlamadan önce {PLACE} yakınında sürü güderdim." />
+    <string id="LS_Talk_MeetHome_2" text="Çekiç tutmayı {PLACE}'{.de} bir demirciden öğrendim." />
+    <string id="LS_Talk_MeetHome_2_1" text="{PLACE}'{.de} demirci çırağıydım, çırakların en kötüsü de değildim." />
+    <string id="LS_Talk_MeetHome_3" text="{PLACE}'{.de} bir balıkçının yardımcısıydım." />
+    <string id="LS_Talk_MeetHome_3_1" text="{PLACE}'{.de} ağlar ve soğuk su, hayatım buydu." />
+    <string id="LS_Talk_MeetHome_4" text="{PLACE}'{.den} bir değirmencinin çocuğuyum." />
+    <string id="LS_Talk_MeetHome_4_1" text="{PLACE}'{.de} değirmen taşının sesiyle büyüdüm." />
+    <string id="LS_Talk_MeetHome_5" text="{PLACE} çevresinde araba sürerdim." />
+    <string id="LS_Talk_MeetHome_5_1" text="{PLACE}'{.den} bir arabacıydım, hep bir yollardaydım." />
+    <string id="LS_Talk_MeetHome_6" text="{PLACE} yakınında akşam yemeğimi avlardım." />
+    <string id="LS_Talk_MeetHome_6_1" text="Karnımı {PLACE} ormanları doyururdu." />
+    <string id="LS_Talk_MeetHome_7" text="İnanır mısınız, {PLACE}'{.de} çömlekçiydim." />
+    <string id="LS_Talk_MeetHome_7_1" text="Asker parası almadan önce {PLACE}'{.de} çamur yoğururdum." />
+    <string id="LS_Talk_MeetHome_8" text="{PLACE}'{.de} atlara bakardım." />
+    <string id="LS_Talk_MeetHome_8_1" text="{PLACE}'{.de} seyistim. Hâlâ en iyi saman yanında uyurum." />
+    <string id="LS_Talk_MeetHome_9" text="{PLACE} yakınında ağaç devirirdim." />
+    <string id="LS_Talk_MeetHome_9_1" text="{PLACE}'{.den} bir oduncuydum, omuzlarım da oradan." />
+    <string id="LS_Talk_MeetHome_10" text="{PLACE}'{.de} tabakçıydım. Kokuya alışılıyor." />
+    <string id="LS_Talk_MeetHome_10_1" text="{PLACE}'{.de} deri kazıyarak geçinirdim." />
+    <string id="LS_Talk_MeetHome_11" text="{PLACE}'{.de} taş ustasıydım." />
+    <string id="LS_Talk_MeetHome_11_1" text="{PLACE}'{.de} duvar ördüm, bazıları hâlâ ayakta." />
+    <string id="LS_Talk_MeetHome_12" text="{PLACE}'{.de} biracıydım, çoğu akşam da özlüyorum." />
+    <string id="LS_Talk_MeetHome_12_1" text="{PLACE}'{.de} içtikleri birayı ben yapardım." />
+    <string id="LS_Talk_MeetHome_13" text="{PLACE}'{.den} kalkan kervanlarla yürürdüm." />
+    <string id="LS_Talk_MeetHome_13_1" text="{PLACE}'{.den} bir kervan muhafızıydım, yani belaya yabancı değilim." />
+    <string id="LS_Talk_MeetHome_14" text="Bir mesleğim yoktu, komutanım. {PLACE} sokaklarında dilenirdim." />
+    <string id="LS_Talk_MeetHome_14_1" text="{PLACE} kaldırımlarından geldim buralara." />
+    <string id="LS_Talk_MeetHome_15" text="{PLACE}'{.de} marangozdum." />
+    <string id="LS_Talk_MeetHome_15_1" text="{PLACE}'{.de} ahşap işlerdim. Kapı, kiriş, bir iki de beşik." />
+    <string id="LS_Talk_MeetWhy_0" text="Beni buraya para getirdi. Aksini söyleyecek değilim." />
+    <string id="LS_Talk_MeetWhy_0_1" text="Parayı zamanında ödediğinizi duydum, ben de yazıldım." />
+    <string id="LS_Talk_MeetWhy_1" text="Borçlu ayrıldım, kime olduğunu da söylemesem daha iyi." />
+    <string id="LS_Talk_MeetWhy_1_1" text="Bir borç beni kovaladı, ben de sizin yönünüze koştum." />
+    <string id="LS_Talk_MeetWhy_2" text="Savaşa gitmiş bir kardeşim vardı, ben de gittim." />
+    <string id="LS_Talk_MeetWhy_2_1" text="Bu hayata kardeşimin peşinden girdim." />
+    <string id="LS_Talk_MeetWhy_3" text="Yağmacılar toprağımızı aldı, ben de elime silah aldım." />
+    <string id="LS_Talk_MeetWhy_3_1" text="Yağmacılar geldikten sonra ailemin elinde hiçbir şey kalmadı." />
+    <string id="LS_Talk_MeetWhy_4" text="Bir sonraki tepenin ardında ne var görmek istedim." />
+    <string id="LS_Talk_MeetWhy_4_1" text="Ömrüm boyunca tek bir yer görmüştüm, gerisini de görmek istedim." />
+    <string id="LS_Talk_MeetWhy_5" text="Açtım, askerlerin karnı doyar diye duydum." />
+    <string id="LS_Talk_MeetWhy_5_1" text="Boş mide adamı çabuk asker yapar." />
+    <string id="LS_Talk_MeetWhy_6" text="Ailemin bir lorda hizmet borcu vardı, ödemeye de beni yolladılar." />
+    <string id="LS_Talk_MeetWhy_6_1" text="Ailemin borcu kapansın diye hizmete verildim." />
+    <string id="LS_Talk_MeetWhy_7" text="Ailemle kavga edip kapıyı çektim çıktım." />
+    <string id="LS_Talk_MeetWhy_7_1" text="Evde ağır sözler söylendi, ben de sonunu beklemedim." />
+    <string id="LS_Talk_MeetWhy_8" text="Kendi çiftliğime yetecek kadar kazanmak niyetindeyim." />
+    <string id="LS_Talk_MeetWhy_8_1" text="İstediğim bir toprak parçası var, onu da böyle alacağım." />
+    <string id="LS_Talk_MeetWhy_9" text="Geride beni bekleyen kimse yok." />
+    <string id="LS_Talk_MeetWhy_9_1" text="Arkamda hiçbir şey bırakmadım, o yüzden yüküm hafif." />
+    <string id="LS_Talk_MeetThanks_0" text="Sağ olun, komutanım. Sizi hayal kırıklığına uğratmam." />
+    <string id="LS_Talk_MeetThanks_0_1" text="Bunun değeri sandığınızdan büyük, komutanım." />
+    <string id="LS_Talk_MeetThanks_0_2" text="Çok naziksiniz, komutanım. Başka bir şey var mıydı?" />
+    <string id="LS_Talk_MeetThanks_0_3" text="Böyle dediğinizi ötekilere söyleyeceğim. Bana inanmazlar." />
+    <string id="LS_Talk_MeetThanks_0_4" text="Öyleyse iyi ki konuştuk, komutanım." />
+    <string id="LS_Talk_MeetThanks_0_5" text="Adil olduğunuzu duymuştum, komutanım. Artık bunu ben de söyleyebilirim." />
+    <string id="LS_Talk_MeetThanks_0_6" text="İyi. Bunca şeyi yanlış kişiye anlatmış olmak istemezdim." />
+    <string id="LS_Talk_Ask_Meet" text="Bana kendinden söz et." />
+    <string id="LS_Talk_Ask_Skip" text="Hoşbeşi geçelim." />
+    <string id="LS_Talk_Welcome" text="Aramızda olmana sevindim." />
+    <string id="LS_Talk_Remember" text="Adını unutmayacağım." />
+    <string id="LS_Pick_Title" text="Kiminle konuşmak istiyorsun?" />
+    <string id="LS_Pick_Man" text="{NAME}: öldürülen {KILLS}, savaş {BATTLES}" />
+    <string id="LS_Pick_Talk" text="Konuş" />
+    <string id="LS_S_Meet" text="Askerler Kendini Tanıtır" />
+    <string id="LS_S_Meet_H" text="Bir askerle ilk konuştuğunda sana kendini tanıtır. Kapalı: seni zaten tanıyormuş gibi selamlar. Varsayılan: açık." />
+    <string id="LS_S_Pick" text="Konuşulacak Askeri Seç" />
+    <string id="LS_S_Pick_H" text="Birlik ekranındaki Konuş düğmesi, o birimdeki hangi askerle konuşacağını sorar. Kapalı: her tıklama sıradaki askerle konuşturur. Varsayılan: açık." />
+    <string id="LS_Trade_0" text="çiftçi" />
+    <string id="LS_Trade_1" text="çoban" />
+    <string id="LS_Trade_10" text="tabakçı" />
+    <string id="LS_Trade_11" text="taş ustası" />
+    <string id="LS_Trade_12" text="biracı" />
+    <string id="LS_Trade_13" text="kervan muhafızı" />
+    <string id="LS_Trade_14" text="dilenci" />
+    <string id="LS_Trade_15" text="marangoz" />
+    <string id="LS_Trade_2" text="demirci çırağı" />
+    <string id="LS_Trade_3" text="balıkçı" />
+    <string id="LS_Trade_4" text="değirmenci" />
+    <string id="LS_Trade_5" text="arabacı" />
+    <string id="LS_Trade_6" text="avcı" />
+    <string id="LS_Trade_7" text="çömlekçi" />
+    <string id="LS_Trade_8" text="seyis" />
+    <string id="LS_Trade_9" text="oduncu" />
+    <string id="LS_Type_Infantry" text="Piyade" />
+    <string id="LS_Type_Ranged" text="Menzilli" />
+    <string id="LS_Type_Cavalry" text="Süvari" />
+    <string id="LS_Type_HorseArcher" text="Atlı Okçu" />
+    <string id="LS_G_Soldiers" text="Askerler" />
+    <string id="LS_S_Names" text="Asker İsimleri" />
+    <string id="LS_S_Names_H" text="Klanındaki her askerin savaşta ve öldürme bildirimlerinde görünen bir adı, geçmişi ve sicili olur. Kapalı: askerler isimsizdir. Varsayılan: açık." />
+    <string id="LS_S_Female" text="Kadın Asker Oranı" />
+    <string id="LS_S_Female_H" text="Yeni isim alan askerlerin yüzde kaçının kadın ismi, bedeni ve sesiyle kadın olacağı. 0: hepsi erkektir. Varsayılan: 33." />
+    <string id="LS_G_FemCult" text="Kültüre Göre Kadınların Oranı" />
+    <string id="LS_S_FemEmpire" text="Kadınların Katılım Oranı: İmparatorluk" />
+    <string id="LS_S_FemSturgia" text="Kadınlara Ait: Sturgia" />
+    <string id="LS_S_FemAserai" text="Kadınlara Ait Pay: Aserai" />
+    <string id="LS_S_FemVlandia" text="Kadınlara Ait Alan: Vlandia" />
+    <string id="LS_S_FemBattania" text="Kadınlara Ait: Battania" />
+    <string id="LS_S_FemKhuzait" text="Kadınlara Ait Pay: Khuzait" />
+    <string id="LS_S_FemNord" text="Kadınlara Ait Pay: Nord" />
+    <string id="LS_S_FemCult_H" text="Bu kültürdeki, yeni göreve atanan askerler arasında kadınların oranı. -1 değerinde olduğunda, kültür &quot;Kadın Asker Oranı&quot; özelliğini kullanır. Varsayılan: -1." />
+    <string id="LS_S_Fallen" text="Ölen Deneyimli Askerleri Bildir" />
+    <string id="LS_S_Fallen_H" text="Deneyimli bir asker öldüğünde adını, savaşlarını ve öldürdüğü düşman sayısını bildiren bir mesaj çıkar. Varsayılan: açık." />
+    <string id="LS_S_Veteran" text="Deneyimli Sayılmak İçin Savaş" />
+    <string id="LS_S_Veteran_H" text="Bir askerin ölümünün mesajla bildirilmesi için katılmış olması gereken savaş sayısı. Varsayılan: 5." />
+    <string id="LS_S_Captured" text="Esir Askerler Sicilini Korur" />
+    <string id="LS_S_Captured_H" text="Esir düşen bir asker, klanına döndüğünde adını ve sicilini geri alır. Varsayılan: açık." />
+    <string id="LS_G_PartyScreen" text="Birlik Ekranı" />
+    <string id="LS_S_TroopTip" text="Asker Listesi İpucu" />
+    <string id="LS_S_TroopTip_H" text="Birlik ekranında fareyle bir birimin üzerine gelince o birimdeki askerlerin isimleri listelenir. Varsayılan: açık." />
+    <string id="LS_S_Shown" text="Birim Başına Gösterilen Asker" />
+    <string id="LS_S_Shown_H" text="Fareyle üzerine gelinen bir birimde en fazla kaç askerin isminin listeleneceği. En deneyimliler önce gelir. Varsayılan: 10." />
+    <string id="LS_S_RoleTip" text="Kahraman Rolü İpucu" />
+    <string id="LS_S_RoleTip_H" text="Savaş Düzeni ekranında fareyle bir kahramanın üzerine gelince piyade, menzilli, süvari veya atlı okçu olarak mı savaştığı gösterilir. Varsayılan: açık." />
+    <string id="LS_G_Talk" text="Askerlerle Konuşma" />
+    <string id="LS_S_Talk" text="Askerlerle Konuş" />
+    <string id="LS_S_Talk_H" text="Askerlerinle birlik ekranından ve barışçıl sahnelerde konuş. Varsayılan: açık." />
+    <string id="LS_S_Garrison" text="Garnizon Askerleriyle Konuş" />
+    <string id="LS_S_Garrison_H" text="Klanının kentlerinde ve kalelerinde karşılaştığın garnizon askerleriyle konuş. Varsayılan: açık." />
+    <string id="LS_G_Promotion" text="Terfi" />
+    <string id="LS_S_Promote" text="Yoldaşlığa Terfi" />
+    <string id="LS_S_Promote_H" text="Savaştan sonra, hak eden bir askerin yoldaşın olup olmayacağı sana sorulur. Varsayılan: açık." />
+    <string id="LS_S_Kills" text="Yoldaş Olmak İçin Öldürülen Düşman" />
+    <string id="LS_S_Kills_H" text="Bir askeri yoldaş yapmanın sana sorulması için askerin öldürmüş olması gereken düşman sayısı. Varsayılan: 10." />
+    <string id="LS_S_Battles" text="Yoldaş Olmak İçin Savaş" />
+    <string id="LS_S_Battles_H" text="Bir askeri yoldaş yapmanın sana sorulması için askerin katılmış olması gereken savaş sayısı. Varsayılan: 5." />
+    <string id="LS_S_PerBattle" text="Savaş Başına Sorulan Asker" />
+    <string id="LS_S_PerBattle_H" text="Tek bir savaştan sonra sana en fazla kaç askerin sorulacağı. 0: hiçbiri sorulmaz. Varsayılan: 1." />
+    <string id="LS_G_Companions" text="Yoldaşlar" />
+    <string id="LS_S_Slots" text="Klan Kademesi Başına Ek Yoldaş Yeri" />
+    <string id="LS_S_Slots_H" text="Her klan kademesi için bu kadar yoldaş yeri ekler. 0: oyunun kendi sınırı geçerlidir. Varsayılan: 0." />
+    <string id="LS_S_Shared" text="Birlikte Savaşmaktan İlişki" />
+    <string id="LS_S_Shared_H" text="Yanında savaşan yoldaşların seninle ilişkisi artar. Varsayılan: açık." />
+    <string id="LS_S_RelBattle" text="Ortak Savaş Başına İlişki" />
+    <string id="LS_S_RelBattle_H" text="Bir yoldaşın, yanında katıldığı her savaş için kazandığı ilişki. Varsayılan: 1." />
+    <string id="LS_S_Family" text="Aile ve Klanlar" />
+    <string id="LS_S_Family_H" text="Bir yoldaşı evlat edin, kardeşin yap veya krallığında bir klan kurmasını sağla. Varsayılan: açık." />
+    <string id="LS_S_Relation" text="Evlat Edinme veya Klan Kurma İçin İlişki" />
+    <string id="LS_S_Relation_H" text="Bir yoldaşı evlat edinmen, kardeşin yapman veya ona klan kurdurman için seninle olması gereken ilişkisi. -100: şart aranmaz. Varsayılan: -100." />
+    <string id="LS_S_AgeGap" text="Evlat Edinme İçin Yaş Farkı" />
+    <string id="LS_S_AgeGap_H" text="Bir yoldaşı evlat edinmek için ondan en az kaç yaş büyük olman gerektiği. Varsayılan: 16." />
+    <string id="LS_S_ClanFam" text="Akrabalar Yeni Klana Katılır" />
+    <string id="LS_S_ClanFam_H" text="Klan kuran bir yoldaş ailesini de getirir: anne baba, erkek ve kız kardeşler, amcalar, dayılar, halalar, teyzeler ve kuzenler. Klanındaki eşi ve çocukları da onunla gider. Daha önce kurulmuş ve lideri yalnız olan bir klan onlara bir gün içinde kavuşur. Varsayılan: açık." />
+    <string id="LS_S_ClanRel" text="Yeni Klandaki Akrabalar" />
+    <string id="LS_S_ClanRel_H" text="Bir yoldaşın kurduğu klana kaç akraba getireceği. Önce anne baba gelir. Varsayılan: 6." />
+    <string id="LS_S_Offers" text="Altın Teklifleri" />
+    <string id="LS_S_Offers_H" text="Lordlara olduğu gibi yoldaşlara ve gezginlere de altın teklif et. Varsayılan: açık." />
+    <string id="LS_S_Growth" text="Savaşlardan Beceri Gelişimi" />
+    <string id="LS_S_Growth_H" text="Savaşa katılan her kahraman bundan beceri kazanır. Varsayılan: açık." />
+    <string id="LS_S_Xp" text="Savaş Başına Beceri Deneyimi" />
+    <string id="LS_S_Xp_H" text="Bir kahramanın savaştan sonra kazandığı, en iyi üç savaş becerisine paylaştırılan deneyim. Varsayılan: 600." />
+    <string id="LS_G_Wanderers" text="Gezginler" />
+    <string id="LS_S_More" text="Daha Fazla Gezgin" />
+    <string id="LS_S_More_H" text="Kentlerdeki gezgin sayısını aşağıdaki en az ve en çok değerleri arasında tutar. Kapalı: oyunun kendi sayısı. Varsayılan: açık." />
+    <string id="LS_S_WMin" text="Kent Başına En Az Gezgin" />
+    <string id="LS_S_WMin_H" text="Geldiğinde bir kentte en az kaç işe alınmamış gezgin bulunacağı. Varsayılan: 1." />
+    <string id="LS_S_WMax" text="Kent Başına En Çok Gezgin" />
+    <string id="LS_S_WMax_H" text="Bu mod bir kente yalnızca oradaki gezgin sayısı bundan azken gezgin ekler. En az değerinin altına inmez. Varsayılan: 3." />
+    <string id="LS_S_Center" text="Gezginin Kent Merkezinde Bekleme Şansı" />
+    <string id="LS_S_Center_H" text="İşe alınmamış bir gezginin handa değil kent merkezinde beklemesinin yüzde olarak günlük şansı. 0: hepsi handa kalır. Varsayılan: 50." />
+    <string id="LS_S_Join" text="Gezginler Katılmak İster" />
+    <string id="LS_S_Join_H" text="Yoldaş yerin ve birliğinde boş yer varken gezginler sana ücretsiz katılmak ister. Varsayılan: açık." />
+    <string id="LS_S_JoinBase" text="Gezginin Katılmak İsteme Şansı" />
+    <string id="LS_S_JoinBase_H" text="Bir gezginin sana katılmak istemesinin, nam eklenmeden önceki yüzde olarak günlük şansı. Henüz tanışmadığın bir gezgin önce hikâyesini anlatır, sonra sorar. Varsayılan: 10." />
+    <string id="LS_S_JoinMax" text="Gezginin Katılmak İstemesinin En Yüksek Şansı" />
+    <string id="LS_S_JoinMax_H" text="Namın ne kadar yüksek olursa olsun şans bunun üzerine çıkmaz. Her 100 nam 1 ekler. Varsayılan: 60." />
+    <string id="LS_S_Skilled" text="Asla Ücretsiz Katılmayan Gezgin Oranı" />
+    <string id="LS_S_Skilled_H" text="Gezginlerin en becerikli olan bu yüzdesi her zaman ücretini ister. Diğerleri ücretsiz katılmak isteyebilir. Varsayılan: 30." />
+    <string id="LS_S_Seek" text="Gezginler Seni Arar" />
+    <string id="LS_S_Seek_H" text="Namın yüksekken, girdiğin kentteki bir gezgin seninle konuşmak ister. Varsayılan: açık." />
+    <string id="LS_S_SeekRenown" text="Gezginlerin Seni Araması İçin Nam" />
+    <string id="LS_S_SeekRenown_H" text="Gezginlerin seni aramaya başlaması için klanının sahip olması gereken nam. Varsayılan: 300." />
+    <string id="LS_S_Update" text="Güncelleme Bildirimi" />
+    <string id="LS_S_Update_H" text="Oyun her başlatıldığında bir kez alkeari.com adresine Living Soldiers'ın en yeni sürümünü sorar ve daha yenisi varsa bir mesaj gösterir. Siz veya oyununuz hakkında hiçbir şey göndermez. Varsayılan: açık." />
+    <string id="LS_Update" text="Living Soldiers {NEWER} yayınlandı. Kullandığınız sürüm: {CURRENT}." />
+    <string id="LS_Fallen" text="{NAME} öldü. Sancağın altında {BATTLES} savaşa katıldı ve {KILLS} düşman öldürdü." />
+    <string id="LS_Seek_Body" text="{NAME}, {TOWN} kentinde olduğunu duymuş ve seninle konuşmak istiyor." />
+    <string id="LS_Seek_Title" text="Bir Gezgin Seni Arıyor" />
+    <string id="LS_Seek_Yes" text="Onunla konuş" />
+    <string id="LS_Seek_No" text="Geri çevir" />
+    <string id="LS_L_Recognize_0" text="Siz {CLAN} klanından {PLAYER.NAME} değil misiniz?" />
+    <string id="LS_L_Recognize_1" text="{PLAYER.NAME}! Yanılmıyorsam {CLAN} klanından." />
+    <string id="LS_L_Recognize_2" text="Bu sancağı tanıyorum. {CLAN}. Siz de {PLAYER.NAME} olmalısınız." />
+    <string id="LS_L_Recognize_3" text="Demek {PLAYER.NAME} dedikleri {?PLAYER.GENDER}kadın{?}adam{\?} sizsiniz. {CLAN}, değil mi?" />
+    <string id="LS_L_Recognize_4" text="Bağışlayın, siz {PLAYER.NAME} misiniz? {CLAN} klanından?" />
+    <string id="LS_L_Recognize_5" text="{CLAN} klanından {PLAYER.NAME} kente gelmiş dediler. Doğru olmasını umuyordum." />
+    <string id="LS_L_Recognize_6" text="{CLAN}. O renkleri nerede görsem tanırım. {PLAYER.NAME}, değil mi?" />
+    <string id="LS_L_Recognize_7" text="Hoş geldiniz, {CLAN} klanından {PLAYER.NAME}. Adınız sizden önce geliyor." />
+    <string id="LS_L_Victory_0" text="Daha {DAYS} gün olmadan {ENEMY} karşısında zafer kazandığınız söyleniyor." />
+    <string id="LS_L_Victory_1" text="{ENEMY} karşısındaki zaferiniz hâlâ dillerde." />
+    <string id="LS_L_Victory_2" text="{ENEMY} ile savaşınızda neler yaptığınızı duydum. Bütün han duydu." />
+    <string id="LS_L_Victory_3" text="Buradan geçen bir adam {ENEMY} hakkında haber getirdi. Yenilmişler, hem de size." />
+    <string id="LS_L_Tournament_0" text="{PLACE} turnuvasını kazandığınızı gördüm. Daha doğrusu, bir düzine ağızdan duydum." />
+    <string id="LS_L_Tournament_1" text="{PLACE} turnuvasının şampiyonu, tam karşımda duruyor." />
+    <string id="LS_L_Tournament_2" text="{PLACE} arenasında kimsenin size dokunamadığını söylüyorlar." />
+    <string id="LS_L_Tournament_3" text="Herkes {PLACE} turnuvasındaki zaferinizden başka bir şey konuşmuyordu." />
+    <string id="LS_L_Conquest_0" text="{PLACE}'{.i} aldınız. Az iş değil bu." />
+    <string id="LS_L_Conquest_1" text="{PLACE} üzerindeki sancak artık sizinmiş, öyle diyorlar." />
+    <string id="LS_L_Conquest_2" text="{PLACE} surlarının size dayanamadığını duydum." />
+    <string id="LS_L_Conquest_3" text="{PLACE} elinize geçti. İnsanlar böyle şeyleri fark eder." />
+    <string id="LS_L_Renown_0" text="Klanınız hakkında olağanüstü hikâyeler duydum." />
+    <string id="LS_L_Renown_1" text="Buradan kıyıya kadar her handa adınız geçiyor." />
+    <string id="LS_L_Renown_2" text="Birliğiniz için şarkılar söyleniyor. Çoğu kötü, ama yine de şarkı." />
+    <string id="LS_L_Renown_3" text="İnsanlar klanınızdan saygıyla söz ediyor. Bazıları da korkuyla." />
+    <string id="LS_L_Renown_4" text="Adınızı tüccarlar bile biliyor, ki onların paradan başka derdi yoktur." />
+    <string id="LS_L_Equal_0" text="Ben de kendi savaşlarımı verdim. Bence yan yana iyi iş çıkarırız." />
+    <string id="LS_L_Equal_1" text="Ben acemi değilim. Arkanızda değil, yanınızda dururum." />
+    <string id="LS_L_Equal_2" text="Sanırım ikimiz de benzer yollardan geçtik. Bu yolu birlikte yürüyelim." />
+    <string id="LS_L_Equal_3" text="Bana efendi gerekmez. Adının hakkını veren bir ortak isterim." />
+    <string id="LS_L_Superior_0" text="Emrinizde hizmet etmekten onur duyarım." />
+    <string id="LS_L_Superior_1" text="Yerimi bilirim, o yerin de sizin birliğiniz olmasını isterim." />
+    <string id="LS_L_Superior_2" text="Sizin gibi birine hizmet etmek beni adam eder." />
+    <string id="LS_L_Superior_3" text="Adamlarınızın arasında bana bir yer verin, buna değdiğimi göstereyim." />
+    <string id="LS_L_Ticket_0" text="Bu kentte fazlasıyla takılıp kaldım. Siz buradan çıkış yolu gibi görünüyorsunuz." />
+    <string id="LS_L_Ticket_1" text="Nereye gidiyorsanız gidin, buradan daha ilginç olduğu kesin." />
+    <string id="LS_L_Ticket_2" text="Dünyayı görmek istiyorum, siz de her yerini görüyor gibisiniz." />
+    <string id="LS_L_Ticket_3" text="Hikâyeler peşinizden geliyor. Birkaçında ben de olmak isterim." />
+    <string id="LS_L_Promise_0" text="Size katılabilir miyim? Söz, sizi yavaşlatmam." />
+    <string id="LS_L_Promise_1" text="Beni de yanınıza alın. Ücret istemem." />
+    <string id="LS_L_Promise_2" text="Bırakın sizinle geleyim. Pişman olmazsınız." />
+    <string id="LS_L_Promise_3" text="Kabul ederseniz size katılırım. Para gerekmez." />
+    <string id="LS_L_Promise_4" text="Bir kişilik daha yeriniz var mı? Ekmeğimi hak ederim." />
+    <string id="LS_L_Promise_5" text="Siz yeter ki söyleyin, emrinizdeyim. Bir yerden başka şey istemem." />
+    <string id="LS_L_SoldierDeed_0" text="{ENEMY} önümüzden kaçtı, komutanım. Çocuklar hâlâ bunu konuşuyor." />
+    <string id="LS_L_SoldierDeed_1" text="{ENEMY} ile savaştan sonra, peşinizden duvarın içinden bile geçerim." />
+    <string id="LS_L_SoldierDeed_2" text="{ENEMY} ile dövüşün acısı hâlâ üzerimde. Ama değdi." />
+    <string id="LS_L_SoldierDeed_3" text="Sizi {PLACE} arenasında gördüm, komutanım. Birliğin yarısı size bahis oynadı. Akıllı yarısı." />
+    <string id="LS_L_SoldierDeed_4" text="{PLACE} şampiyonu! Adamlar arkanızda yürümekten gurur duyuyor." />
+    <string id="LS_L_SoldierDeed_5" text="{PLACE} artık bizim. O surların üstünde duracağım hiç aklıma gelmezdi." />
+    <string id="LS_L_SoldierDeed_6" text="{PLACE}'{.i} aldığımıza inanmak zor. Dönüp dönüp sancağa bakıyorum." />
+    <string id="LS_Talk_Greeting_6" text="Ben {NAME}, komutanım. Üzerinizde ekmek yoktur herhalde?" />
+    <string id="LS_Talk_Greeting_6_1" text="Komutanım. Ben {NAME}. Gürültüyü bağışlayın. Karnımdan geliyor." />
+    <string id="LS_Talk_Greeting_6_2" text="Ben {NAME}. Konu akşam yemeğiyse, komutanım, dinliyorum." />
+    <string id="LS_Talk_Greeting_6_3" text="Ben {NAME}, komutanım. Yemek yemiş olsam daha dik dururdum." />
+    <string id="LS_Talk_Greeting_6_4" text="Ben {NAME}, komutanım. Bugün hepimizde bir eksik var. Yemek de eksik, sabır da." />
+    <string id="LS_Talk_Arm_0" text="Saflar çarpışınca iş omuzla ayağa kalırmış, öyle diyorlar." />
+    <string id="LS_Talk_Arm_0_1" text="Beni yaya olarak ortaya koydular, eskiler yakamdan tutabilsin diye." />
+    <string id="LS_Talk_Arm_0_2" text="Yaya savaşmanın sırrı, geri adım atan ilk kişi olmamakmış." />
+    <string id="LS_Talk_Arm_0_3" text="Ben savaşa yürüyerek gireceğim, komutanım. Bu insana düşünecek zaman veriyor. Fazla zaman." />
+    <string id="LS_Talk_Arm_0_4" text="Bacaklarım titreyene kadar safı kapatma talimi yapıyoruz." />
+    <string id="LS_Talk_Arm_1" text="O sıkışıklıkta kolunu zor kaldırırsın, adam devirmek şöyle dursun." />
+    <string id="LS_Talk_Arm_1_1" text="Ben iterim, onlar iter. Yaya savaşmak çoğunlukla bu." />
+    <string id="LS_Talk_Arm_1_2" text="Solumdaki biri hep benden önce yetişiyor." />
+    <string id="LS_Talk_Arm_1_3" text="Ben vuruyorum, onlar çekiliyor. Öğreneceğim." />
+    <string id="LS_Talk_Arm_1_4" text="Yayayken bir miğferin arkasını, bir de tek bir adamın gözlerinin akını görürsün." />
+    <string id="LS_Talk_Arm_2" text="Yaya savaş burun buruna iştir. Yanlarına varmadan kokularını alırsın." />
+    <string id="LS_Talk_Arm_2_1" text="Yanındakine yakın dur, o da sana yakın dursun. Bütün bildiğim bu." />
+    <string id="LS_Talk_Arm_2_2" text="Yaya savaşta, nefesi hâlâ yeten kazanır." />
+    <string id="LS_Talk_Arm_2_3" text="Şarkılar atlılara yazılır. Toprak bize kalır." />
+    <string id="LS_Talk_Arm_2_4" text="Hücuma kalktıklarında ayağını yere basar, öne yaslanırsın. Ondan sonrası şans ve gürültü." />
+    <string id="LS_Talk_Arm_3" text="Talim hedeflerinde nişan aldığımı vuruyorum. Talim hedefleri üstüne koşmuyor." />
+    <string id="LS_Talk_Arm_3_1" text="Önce nefesini ver, sonra at diyorlar. Ben çoğunlukla nefesi unutuyorum." />
+    <string id="LS_Talk_Arm_3_2" text="Safın arkasında durup üstünden atacakmışım. Tek dileğim safı vurmamak." />
+    <string id="LS_Talk_Arm_3_3" text="Nişanımı geliştiriyorum. Çavuş artık eğilmiyor." />
+    <string id="LS_Talk_Arm_3_4" text="Artık her şeye kaç adım var diye sayıyorum. Şu ağaç seksen adım derim." />
+    <string id="LS_Talk_Arm_4" text="Ben atıyorum, onlar çekiliyor." />
+    <string id="LS_Talk_Arm_4_1" text="İnsanların yakınına epey atış yaptım, komutanım. Yakınına." />
+    <string id="LS_Talk_Arm_4_2" text="Herkes aynı anda atarken hangisi benimkiydi kim bilir? Ne yazık ki ben de bilmiyorum." />
+    <string id="LS_Talk_Arm_4_3" text="Fazla erken atıyorum. Yer sarsılmaya başlayınca herkes öyle yaparmış." />
+    <string id="LS_Talk_Arm_4_4" text="Attıklarımın çoğunu rüzgâr aldı. Suçu rüzgâra atıyorum." />
+    <string id="LS_Talk_Arm_5" text="Kalabalıktan birini seçersin, sonra bakarsın yok. İnsanlarla tanışmanın tuhaf bir yolu." />
+    <string id="LS_Talk_Arm_5_1" text="Oradan, geriden bütün meydan görünür. Bazı günler görmesem daha iyi." />
+    <string id="LS_Talk_Arm_5_2" text="Olduğu yere değil, gittiği yere nişan al. Bunu öğrenmem biraz sürdü." />
+    <string id="LS_Talk_Arm_5_3" text="Bize ulaşana kadar sessiz iştir. Ondan sonra hiç değil." />
+    <string id="LS_Talk_Arm_5_4" text="Bana biraz yüksek yer ve açık görüş verin, komutanım, paramı hak edeyim." />
+    <string id="LS_Talk_Arm_6" text="Atım benden akıllı. İlk hücumu ona bırakıyorum." />
+    <string id="LS_Talk_Arm_6_1" text="Bütün gün at sürerim. Birinin üstüne sürmek başka işmiş, öyle diyorlar." />
+    <string id="LS_Talk_Arm_6_2" text="Her fırsatta hücum talimi yapıyoruz. Zor olan kısmı durmak." />
+    <string id="LS_Talk_Arm_6_3" text="Dürüst olayım, kendimden çok atım için endişeleniyorum." />
+    <string id="LS_Talk_Arm_6_4" text="Topuklarını aşağıda tut, yere de bakma diyorlar." />
+    <string id="LS_Talk_Arm_7" text="Dörtnala giderken bir adama tek şansın olur, sonra yanından geçip gitmişsindir." />
+    <string id="LS_Talk_Arm_7_1" text="Aralarından geçip gittim, kimseye dokunamadım. Atım benden çok adam devirdi." />
+    <string id="LS_Talk_Arm_7_2" text="Ben atı çevirene kadar ötekiler işi bitirmiş oluyor." />
+    <string id="LS_Talk_Arm_7_3" text="Fazla hızlı giriyorum, komutanım. At bunu seviyor. Nişanım sevmiyor." />
+    <string id="LS_Talk_Arm_7_4" text="Eyerden düşmedim. Bu da bir şeydir." />
+    <string id="LS_Talk_Arm_8" text="Vur, aralarından geç, dön, yine yap. Ortada asla durma. Atlılar orada ölür." />
+    <string id="LS_Talk_Arm_8_1" text="Yer sarsılır, geldiğimizi anlarlar. Savaşın yarısı orada kazanılır." />
+    <string id="LS_Talk_Arm_8_2" text="İşin yarısını atım yapar. Ben yalnızca yönünü gösteririm." />
+    <string id="LS_Talk_Arm_8_3" text="Bana düz, kuru toprak verin, komutanım. Çamur, herhangi bir adamdan çok atlı öldürmüştür." />
+    <string id="LS_Talk_Arm_8_4" text="Dörtnalda pek bir şey duymazsın. Yalnızca nallar ve kendi nefesin." />
+    <string id="LS_Talk_Arm_9" text="Hem sür hem at diyorlar, sanki insanın dört eli varmış gibi." />
+    <string id="LS_Talk_Arm_9_1" text="At sürerim, atış da yaparım. İkisini birden yapmaya daha biraz yolum var." />
+    <string id="LS_Talk_Arm_9_2" text="Atım talim hedeflerinden nefret ediyor. Sanırım bir keresinde kulağını sıyırdım." />
+    <string id="LS_Talk_Arm_9_3" text="Yaklaş, at, kaç diyorlar. Kaçma kısmını öğrendim." />
+    <string id="LS_Talk_Arm_9_4" text="Dört nal da yerden kesilince atarsın. Ben hâlâ nal sayıyorum." />
+    <string id="LS_Talk_Arm_10" text="Her şey hareket ediyor, komutanım. Ben, at, onlar. Attıklarım arada bir yere gidiyor." />
+    <string id="LS_Talk_Arm_10_1" text="Bütün meydanda adam kovaladım, hep korkutmakla kaldım." />
+    <string id="LS_Talk_Arm_10_2" text="Dururken iyi atarım. At ise bir kez olsun durmadı." />
+    <string id="LS_Talk_Arm_10_3" text="Onları olduğu yerde döndürüp durduk. Devirense başkasıydı." />
+    <string id="LS_Talk_Arm_10_4" text="Savaşın yarısını dönecek yer aramakla geçiriyorum." />
+    <string id="LS_Talk_Arm_11" text="Onlar kovalar, biz kaçarız, kaçarken de atarız. Hiç akıllanmıyorlar." />
+    <string id="LS_Talk_Arm_11_1" text="Tam erişemeyecekleri yerde dur ve onları kızdır. Kızgın adam safta boşluk açar." />
+    <string id="LS_Talk_Arm_11_2" text="Her şey ata bakar. Benimki dengeli gider, gerisini ben yaparım." />
+    <string id="LS_Talk_Arm_11_3" text="En kötüsü ağaçlar, komutanım. Bana açık arazi verin, kimse bize dokunamaz." />
+    <string id="LS_Talk_Arm_11_4" text="Bırakırım yayalar onları yerinde tutsun. Sonra ben arkadan dolanırım." />
+    <string id="LS_Talk_Camp_0" text="Tam teçhizat aç karna iki kat ağır gelir." />
+    <string id="LS_Talk_Camp_0_1" text="Bunu önce yayalar hisseder, bacaklarında." />
+    <string id="LS_Talk_Camp_0_2" text="Teçhizatımın yarısını bir somuna değişirdim, yüküm de hafiflerdi." />
+    <string id="LS_Talk_Camp_0_3" text="Dizlerin açlıktan titrerken yerini koruyamazsın." />
+    <string id="LS_Talk_Camp_1" text="Kimse konuşmayınca ayakta geçen gün uzun oluyor." />
+    <string id="LS_Talk_Camp_1_1" text="Biz yayalar ayaklarımızı sürüyoruz. Görmüşsünüzdür." />
+    <string id="LS_Talk_Camp_1_2" text="Ayaklarımın canına yetti, yüreğim de pek geride değil." />
+    <string id="LS_Talk_Camp_1_3" text="Asıl yayalar şikâyeti bırakınca endişelenin, komutanım." />
+    <string id="LS_Talk_Camp_2" text="Ayaklarım nal gibi sertleşti, onlarla gurur duyuyorum." />
+    <string id="LS_Talk_Camp_2_1" text="Çavuş bizi uygun adım yürütüyor, yarımızın hoşuna bile gidiyor." />
+    <string id="LS_Talk_Camp_2_2" text="İki yanımda da iyi adamlar var. Bir yayaya başka ne lazım." />
+    <string id="LS_Talk_Camp_2_3" text="Ayağıma uyan çizme buldum. Bu çizmeler için bütün dünyayla dövüşürüm." />
+    <string id="LS_Talk_Camp_3" text="Yemek yemeyince ellerim titriyor, titreyen el de nişan alamaz." />
+    <string id="LS_Talk_Camp_3_1" text="Bu sabah bir yaban tavşanı vurmayı denedim. Iskaladım, o zamandan beri başka şey düşünemiyorum." />
+    <string id="LS_Talk_Camp_3_2" text="Açlık gözüne vurur. Artık her şeye gözümü kısarak bakıyorum." />
+    <string id="LS_Talk_Camp_3_3" text="Okçuları av bulmaya yolladılar. Bir karga bulduk." />
+    <string id="LS_Talk_Camp_4" text="Oturup teçhizatımı kontrol ediyorum, tekrar tekrar. Düşünmekten iyidir." />
+    <string id="LS_Talk_Camp_4_1" text="Bu aralar aklımı hedefte tutamıyorum." />
+    <string id="LS_Talk_Camp_4_2" text="Biz okçular son zamanlarda kendi halimizdeyiz. Kimsenin diyecek pek sözü yok." />
+    <string id="LS_Talk_Camp_4_3" text="Yüreğim işte olmayınca nişanım kaçıyor, yüreğim de işte değil." />
+    <string id="LS_Talk_Camp_5" text="Ellerim titremiyor, gözlerim net. Bir okçu daha iyisini isteyemez." />
+    <string id="LS_Talk_Camp_5_1" text="Okçular sabahları yarışıyor. Sonuncu değilim." />
+    <string id="LS_Talk_Camp_5_2" text="Teçhizatım temiz ve hazır. Bunun insanı ne kadar rahatlattığına şaşarsınız." />
+    <string id="LS_Talk_Camp_5_3" text="İyi uyuyorum, gözüm de keskin. İyi bir atışa başka şey gerekmez." />
+    <string id="LS_Talk_Camp_6" text="Elmamın son parçasını atıma verdim. Yine de bana onu soymuşum gibi baktı." />
+    <string id="LS_Talk_Camp_6_1" text="Atlar hiç değilse ot buluyor. Onları kıskanmaya başladım." />
+    <string id="LS_Talk_Camp_6_2" text="Ötekilerden bazıları atıma hoşuma gitmeyen bir gözle bakıyor, komutanım." />
+    <string id="LS_Talk_Camp_6_3" text="Aç atlı eyerde kötü oturur, at da bunu anlar." />
+    <string id="LS_Talk_Camp_7" text="Atımın başı önünde. Bunu bizden kapıyorlar." />
+    <string id="LS_Talk_Camp_7_1" text="Bu aralar adamlardan çok atla konuşuyorum." />
+    <string id="LS_Talk_Camp_7_2" text="Onu günde iki kez tımar ediyorum, yolunda giden bir şey olsun diye." />
+    <string id="LS_Talk_Camp_7_3" text="Kendimi yola bakarken yakaladım, atım da hızlıdır. Yalnızca dürüst oluyorum." />
+    <string id="LS_Talk_Camp_8" text="Atım sağlam, ben de sağlamım. Önem sırasıyla söylüyorum." />
+    <string id="LS_Talk_Camp_8_1" text="Ata yeni nal, kuru saman, biraz güneş. Güzel hayat." />
+    <string id="LS_Talk_Camp_8_2" text="İyi yiyor, ötekilere de çifte atıyor. Mutlu at budur." />
+    <string id="LS_Talk_Camp_8_3" text="Bu sabah onu dörtnala koşturdum, hiç sebep yokken." />
+    <string id="LS_Talk_Camp_9" text="Karnın guruldarken at üstünde oturup nişan almak zor." />
+    <string id="LS_Talk_Camp_9_1" text="Ava çıktık, yorgun bir at dışında elimiz boş döndük." />
+    <string id="LS_Talk_Camp_9_2" text="Ata ot düşüyor. Bana da onu yerken seyretmek." />
+    <string id="LS_Talk_Camp_9_3" text="Eyerden bir kuşa attım. Kuş iyi. Ben değilim." />
+    <string id="LS_Talk_Camp_10" text="Akşamları tek başıma atla çıkıyorum. Kampta oturmaktan kolay." />
+    <string id="LS_Talk_Camp_10_1" text="Moralim düşükken at bunu dizlerimden hissediyor, o zaman da düz koşmuyor." />
+    <string id="LS_Talk_Camp_10_2" text="Biz atlılar eskiden birbirimizle yarışırdık. Bir süredir soran yok." />
+    <string id="LS_Talk_Camp_10_3" text="Atıma ve teçhizatıma bakıyorum, çenemi de tutuyorum." />
+    <string id="LS_Talk_Camp_11" text="Atım dinç, nişanım iyi. Bana canını sıkacak birini bulun." />
+    <string id="LS_Talk_Camp_11_1" text="Bu sabah yarıştık, dörtnala giderken hedefi vurdum. Kime isterseniz sorun." />
+    <string id="LS_Talk_Camp_11_2" text="Sağlam bir at ve titremeyen bir el, komutanım. Bugün ikisi de bende." />
+    <string id="LS_Talk_Camp_11_3" text="Buradan denize kadar at sürer, varınca da martılara atış yapardım." />
+    <string id="LS_Talk_Food_0" text="Ama erzakın azaldığını fark ettiler. Birkaç günlük daha var derim." />
+    <string id="LS_Talk_Food_0_1" text="Çuvalları da sayıyorlar. Artık uzun sürmüyor." />
+    <string id="LS_Talk_Food_0_2" text="Aşçı artık porsiyonları sayıyor. Henüz kimse bunu yüksek sesle söylemedi." />
+    <string id="LS_Talk_Food_0_3" text="Yakında yiyecek almamız gerekecek, komutanım. Bana aşçının kendisi söyledi." />
+    <string id="LS_Talk_Food_1" text="Yiyecek yeterince var, ama her akşam aynı şey." />
+    <string id="LS_Talk_Food_1_1" text="Yemek karın doyuruyor. Kimse ondan fazlasını beklemiyor." />
+    <string id="LS_Talk_Food_1_2" text="Aşçı, çeşit lordlar içindir diyor. Adamlar da aşçı için bir şeyler diyor." />
+    <string id="LS_Talk_Food_1_3" text="Tencerede yeni bir şey görmek isterlerdi, komutanım. Ne olursa." />
+    <string id="LS_Talk_Food_2" text="Yemek de iyi. Çoğu akşam tencerede başka bir şey var." />
+    <string id="LS_Talk_Food_2_1" text="Aşçıyı övmeye bile başladılar. Adam nereye bakacağını bilemiyor." />
+    <string id="LS_Talk_Food_2_2" text="Akşam yemeğinden şikâyet eden duymadım, kulak da kabarttım." />
+    <string id="LS_Talk_Food_2_3" text="Bazı kentlerden iyi yiyoruz, komutanım. Adamlar kime teşekkür edeceklerini biliyor." />
+    <string id="LS_Talk_Food_3" text="Karınları tok, kimsenin de aşçıya diyecek sözü yok." />
+    <string id="LS_Talk_Food_3_1" text="Yemek fena değil, o yüzden şikâyet edecek başka şeyler bulmaları gerekti." />
+    <string id="LS_Talk_Food_3_2" text="Yiyorlar ve söylenmiyorlar. Bu da övgü sayılır." />
+    <string id="LS_Talk_Food_3_3" text="Kimse aç yatmıyor, komutanım. Bu da sinirleri yatıştırıyor." />
+    <string id="LS_Talk_Mood_0" text="Yürekleri de mideleri kadar boş. Dikkatli olun, komutanım." />
+    <string id="LS_Talk_Mood_0_1" text="Gece gizlice kaçma lafları dolaşıyor." />
+    <string id="LS_Talk_Mood_0_2" text="Kimse bunun şakasını yapmıyor. Kötü olduğunu oradan anlıyorum." />
+    <string id="LS_Talk_Mood_0_3" text="Açlığa katlanacak sabırları kalmadı." />
+    <string id="LS_Talk_Mood_1" text="Bir süre daha katlanırlar. Sonsuza kadar değil." />
+    <string id="LS_Talk_Mood_1_1" text="Söyleniyorlar, ama hâlâ görevlerinin başındalar." />
+    <string id="LS_Talk_Mood_1_2" text="İş henüz çirkinleşmedi. Çirkinleşmeden bir çaresine bakın derim." />
+    <string id="LS_Talk_Mood_1_3" text="Çoğu bir planınız olduğunu düşünüyor. Ben de var dedim." />
+    <string id="LS_Talk_Mood_2" text="İyi karşılıyorlar, hakkını vereyim. Size güveniyorlar." />
+    <string id="LS_Talk_Mood_2_1" text="Yine de şakasını yapıyorlar. İyi adamlar." />
+    <string id="LS_Talk_Mood_2_2" text="Başkası olsa şimdiye yarısını kaybetmişti. Onlar kalıyor." />
+    <string id="LS_Talk_Mood_2_3" text="Başkasıyla tok olmaktansa sizinle aç kalırız diyorlar." />
+    <string id="LS_Talk_World_0" text="Daha çok azını gördüm." />
+    <string id="LS_Talk_World_0_1" text="Dürüst olayım, şimdiye kadar daha fazlasını görürüm sanıyordum." />
+    <string id="LS_Talk_World_0_2" text="Şimdilik dünya bizim oralara çok benziyor, çamuru daha bol." />
+    <string id="LS_Talk_World_0_3" text="Şimdilik pek azını gördüm. Beklerim." />
+    <string id="LS_Talk_World_1" text="Artık birazını gördüm. Gerisini de görmek isterim." />
+    <string id="LS_Talk_World_1_1" text="Ne için geldiysem onu da alıyorum, her seferinde bir yol." />
+    <string id="LS_Talk_World_1_2" text="Her yol bana yeni, buna da seviniyorum." />
+    <string id="LS_Talk_World_1_3" text="Sandığımdan büyükmüş, biz de daha bir köşesini gördük." />
+    <string id="LS_Talk_World_2" text="Gördüm de. Yolları saymayı bıraktım." />
+    <string id="LS_Talk_World_2_1" text="Siz üstünüze düşeni yaptınız, komutanım. Anlatabileceğimden çoğunu gördüm." />
+    <string id="LS_Talk_World_2_2" text="Çok yol yürüdük, tek adımını bile geri vermem." />
+    <string id="LS_Talk_World_2_3" text="Bizim orada kimse bunun yarısına bile inanmaz." />
+    <string id="LS_Talk_Travel_0" text="Henüz pek bir şey yok, komutanım. Çizmelerim hâlâ temiz." />
+    <string id="LS_Talk_Travel_0_1" text="Çok az. Ben katıldığımdan beri neredeyse hiçbir yere gitmedik." />
+    <string id="LS_Talk_Travel_0_2" text="Kısa bir yol parçası, fazlası değil." />
+    <string id="LS_Talk_Travel_0_3" text="Sonra yine sorun. Henüz anlatacak pek bir şey yok." />
+    <string id="LS_Talk_Travel_0_4" text="Şimdilik yok denecek kadar az. Dert etmiyorum." />
+    <string id="LS_Talk_Travel_1" text="Benim gibi biri için epey yer." />
+    <string id="LS_Talk_Travel_1_1" text="Bir çift çizmeyi eskitecek kadar." />
+    <string id="LS_Talk_Travel_1_2" text="Beklediğimden çok. İsimlerini aklımda tutmaya çalışıyorum." />
+    <string id="LS_Talk_Travel_1_3" text="Bazı iyi yollar, bazı kötü yollar. Çoğu kötü." />
+    <string id="LS_Talk_Travel_1_4" text="Yolun bir kısmını yine yürürdüm, bir kısmını yürümezdim." />
+    <string id="LS_Talk_Travel_2" text="Aklımda tutabileceğimden çok, komutanım. Kentler birbirine karışıyor." />
+    <string id="LS_Talk_Travel_2_1" text="Yolların sayısını unuttum. Ayaklarım unutmadı." />
+    <string id="LS_Talk_Travel_2_2" text="Çizmeyi bilsem size ezberden harita çizerdim." />
+    <string id="LS_Talk_Travel_2_3" text="Calradia'nın yarısını gibi geliyor, çoğunu da yağmur altında." />
+    <string id="LS_Talk_Travel_2_4" text="Hiçbir yerde uzun kalmıyoruz, değil mi? Zamanla bunu sevdim." />
+    <string id="LS_Talk_Travel_3" text="Hiç saymadım, komutanım. Birlik nereye giderse oraya giderim." />
+    <string id="LS_Talk_Travel_3_1" text="Hesabını tutmam. Bir günün yolu, sonra ertesi günün." />
+    <string id="LS_Talk_Travel_3_2" text="Bilemem. Haritalara hiç kafam basmadı." />
+    <string id="LS_Talk_Travel_3_3" text="Çoğunlukla önümdeki yola bakarım." />
+    <string id="LS_Talk_Travel_3_4" text="Siz benden iyi bilirsiniz. Yolu siz seçiyorsunuz." />
+    <string id="LS_Talk_Been_0" text="Birlikle gittiğim yer: {WHERE}. Liste bu kadar." />
+    <string id="LS_Talk_Been_0_1" text="Adını verebileceğim tek yer {WHERE}." />
+    <string id="LS_Talk_Been_0_2" text="{WHERE}'{.i} gördüm. O başkaydı işte." />
+    <string id="LS_Talk_Been_0_3" text="Bir {WHERE} var. Orayı iyi hatırlıyorum." />
+    <string id="LS_Talk_Been_1" text="Son zamanlarda gittiklerimiz: {WHERE}." />
+    <string id="LS_Talk_Been_1_1" text="En iyi {WHERE} aklımda, ama en son onlara gittik." />
+    <string id="LS_Talk_Been_1_2" text="Son gittiklerimiz {WHERE}." />
+    <string id="LS_Talk_Been_1_3" text="En sonuncuları sayarsam, {WHERE}." />
+    <string id="LS_Talk_HomeSeen_0" text="Ben katıldıktan sonra oraya gittik. Gözüme daha küçük göründü." />
+    <string id="LS_Talk_HomeSeen_0_1" text="Birlikle oraya döndüm, biliyor musunuz. Başlığımı indirmedim." />
+    <string id="LS_Talk_HomeSeen_0_2" text="Orada durduğumuzda yaşlı bir komşu, doğru dürüst yemek yiyor musun diye sordu." />
+    <string id="LS_Talk_HomeSeen_0_3" text="Eski yeri çevremde birlikle görmek tuhaf geldi." />
+    <string id="LS_Talk_HomeSeen_0_4" text="Yolumuz düştüğünde oraya asker olarak girmek garipti." />
+    <string id="LS_Talk_Ask_Road" text="Bizimle ülkenin ne kadarını gördün?" />
+    <string id="LS_Talk_And" text="{FIRST} ve {LAST}" />
+    <string id="LS_Talk_Comma" text="{FIRST}, {LAST}" />
+    <string id="LS_Talk_Shared_0" text="Henüz birlikte bir savaş meydanına girmedik, {?PLAYER.GENDER}hanımefendi{?}efendim{\?}. Yolculuğumuz boyunca herhangi bir çatışma yaşamadık." />
+    <string id="LS_Talk_Shared_0_1" text="Henüz sizinle bir savaş olmadı, {?PLAYER.GENDER}hanımefendi{?}efendim{\?}. Birlikte kan döktüğümüzde bana tekrar sorun." />
+    <string id="LS_Talk_Shared_0_2" text="Biz aynı yolda ilerledik, bir savaş değil. Ancak bu durum yakında değişecek." />
+    <string id="LS_Talk_Shared_1" text="Şimdiye kadar birlikte yaşadığımız bir savaş oldu. O anların her birini hatırlıyorum." />
+    <string id="LS_Talk_Shared_1_1" text="Bir kez birlikte savaştık. Bir kez yeterliydi, bir komutanı tanımak için." />
+    <string id="LS_Talk_Shared_1_2" text="Şimdiye kadar sadece bir kez karşılaştık, ve ben onu unutmadım." />
+    <string id="LS_Talk_Shared_2" text="Şimdi yanınızda {BATTLES} savaş yaşadım. Her birinden, sizin nasıl savaştığınız hakkında bir şeyler öğrendim." />
+    <string id="LS_Talk_Shared_2_1" text="Sizinle {BATTLES} kez savaştığımızı tahmin ediyorum. Birlikte geçirdiğimiz süre düşünüldüğünde, bu hiç de azımsanacak bir sayı değil." />
+    <string id="LS_Talk_Shared_2_2" text="Yanınızda {BATTLES} savaş yaşadım ve hala ayakta, bunları anlatabiliyorum." />
+    <string id="LS_Talk_Shared_3" text="Birlikte {BATTLES} savaşa katıldık. Artık onları sizin veya benim savaşlarım olarak düşünmüyorum. Onlar hepimizin savaşları." />
+    <string id="LS_Talk_Shared_3_1" text="Sizinle {BATTLES} savaş yaşadık. Böylesine çok sayıda savaşa katıldığını söyleyebilecek pek çok kişi yok." />
+    <string id="LS_Talk_Shared_3_2" text="{BATTLES} savaşta sizinle birlikte oldum. Hiçbirini başka bir şeyle değişmem." />
+    <string id="LS_Talk_SharedKills_0" text="Henüz sizinle birlikte hiçbir düşmanı yenmedim." />
+    <string id="LS_Talk_SharedKills_0_1" text="Şunu itiraf etmeliyim ki, sizden başka kimse benim için henüz bu kadar önemli olmadı." />
+    <string id="LS_Talk_SharedKills_0_2" text="Henüz sizinle birlikte bir can almadım." />
+    <string id="LS_Talk_SharedKills_1" text="Yanınızda, bir düşmanımı yere serdim." />
+    <string id="LS_Talk_SharedKills_1_1" text="Yanınızdayken bir can aldım. O yüzü hatırlıyorum." />
+    <string id="LS_Talk_SharedKills_1_2" text="Bir düşman, sizin yanınızda benim yanıma geldi." />
+    <string id="LS_Talk_SharedKills_2" text="Yanınızda, benim elimden {KILLS} düşman öldürüldü." />
+    <string id="LS_Talk_SharedKills_2_1" text="Yanınızda, düşman saflarından {KILLS} kişiyi etkisiz hale getirdim." />
+    <string id="LS_Talk_SharedKills_2_2" text="Düşmanın {KILLS} kişisi, benimle karşılaştıktan sonra ayağa kalkamadı." />
+    <string id="LS_Talk_SharedKills_3" text="Yanınızda, {KILLS} düşman benim elimden öldü. Onların sayısını tutuyorum, böylece hiçbirini unutmamış olurum." />
+    <string id="LS_Talk_SharedKills_3_1" text="Yanınızda, düşman saflarından {KILLS} kişiyi etkisiz hale getirdim. Bu, düşünmek bile istemediğim bir sayı." />
+    <string id="LS_Talk_SharedKills_3_2" text="Yanınızda, düşman saflarından {KILLS} kişi benim tarafıma geçti. Bu sayı, bazı geceler beni üzüyor." />
+    <string id="LS_Talk_SharedSince_0" text="Saymayımaya başladığımdan beri:" />
+    <string id="LS_Talk_SharedSince_0_1" text="Birkaç zaman önce saymaya başladım, bu yüzden bunu hikayenin bir parçası olarak kabul edin:" />
+    <string id="LS_Court_Open" text="Bir komutanın olması gerektiğinden daha sık sizinle ilgili düşüncelere dalıyorum." />
+    <string id="LS_Court_Reply" text="Umarım böyle düşünüyorsunuzdur. Öyleyse, birbirimizi daha yakından tanıyalım." />
+    <string id="LS_Court_Wed" text="O zaman sormak için başka kimse kalmıyor. Evlenelim." />
+    <string id="LS_S_Marry" text="Marry, rütbeleri yükseltilen askerlerle evlendi" />
+    <string id="LS_S_Marry_H" text="Oyun içindeki etkileşimler aracılığıyla, bir arkadaşınız olarak gördüğünüz bir askeri, bir lord veya hanımefendi gibi evlenebilirsiniz. Aynı cinsiyetten veya birden fazla kişiyle evlenmek için, bu özelliği sağlayan bir modun kullanılması gerekir. &quot;Kapalı&quot; konumdaysa, evlenemezler. Varsayılan: açık." />
+    <string id="LS_S_Travels" text="Birlikte yapacağınız seyahatler hakkında bilgi alın" />
+    <string id="LS_S_Travels_H" text="Birlikte yolculuk ettiğiniz bir arkadaşınıza, veya sizinle birlikte savaşan bir lorda veya hanıma, seyahatleriniz hakkında sorular sorabilirsiniz. Size, sizinle kaç savaşta bulunduklarını ve kaç düşmanı yenildiklerini anlatacaklardır. Varsayılan: açık." />
+    <string id="LS_Shared_Ask" text="Birlikte yaptığımız seyahatlerle ilgili bana bilgi verin." />
+  </strings>
+</base>
